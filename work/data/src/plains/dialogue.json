@@ -1,0 +1,3953 @@
+[
+  {
+    "id": "1002",
+    "source": "work/research/闪光平原/dialogue.tsv:2",
+    "time": "00:00.25",
+    "speaker": "系统公告",
+    "text": "●龙魂奖励活动 活动时间06月22日至06月28日，活动期间所有使用元宝进化获得的龙魂的经验将加倍！方便玩家快速提升龙魂等级，增加人物属性[开心] ●近期热门[图标]：消费送好礼依然火热进行中，大家不要错过哦。[笑] 口袋精灵全体员工，06月22日",
+    "frame": "frames/ev_00m00s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1003",
+    "source": "work/research/闪光平原/dialogue.tsv:3",
+    "time": "00:02.15",
+    "speaker": "系统升级",
+    "text": "恭喜你等级升到 9 级 最大生命增加: 114 / 攻击增加: 21 / 速度增加: 6",
+    "frame": "frames/ev_00m02s_15.png",
+    "status": "确认"
+  },
+  {
+    "id": "1004",
+    "source": "work/research/闪光平原/dialogue.tsv:4",
+    "time": "00:03.25",
+    "speaker": "系统解锁",
+    "text": "恭喜您达到 7 级，你现在可以使用：[图标] 原地挂机 [图标] 在 3键菜单中可开启与关闭挂机功能，开始挂机后会每隔一段时间自动遇到怪。",
+    "frame": "frames/ev_00m03s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1005",
+    "source": "work/research/闪光平原/dialogue.tsv:5",
+    "time": "00:04.85",
+    "speaker": "技能升级",
+    "text": "恭喜您达到 8 级，你感觉自己的技能升级了：[剑图标] 剑气.闪耀 +3 (1)",
+    "frame": "frames/ev_00m04s_85.png",
+    "status": "确认"
+  },
+  {
+    "id": "1006",
+    "source": "work/research/闪光平原/dialogue.tsv:6",
+    "time": "00:05.75",
+    "speaker": "系统提示",
+    "text": "恭喜您达到 9 级…… 咦？你的背包里面似乎多了一本奇怪的 [书图标] 锻皇的笔记 这是什么书呢？按 1 1 2 查看一下吧。",
+    "frame": "frames/ev_00m05s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1007",
+    "source": "work/research/闪光平原/dialogue.tsv:7",
+    "time": "00:06.75",
+    "speaker": "系统提示(上线有礼)",
+    "text": "你累积的下线时间为39小时42分钟，得到3811点经验，10级以后，就可以去精灵迷宫活动区的珠宝商人处换取5倍下线经验了。",
+    "frame": "frames/ev_00m06s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1008",
+    "source": "work/research/闪光平原/dialogue.tsv:8",
+    "time": "00:09.75",
+    "speaker": "系统提示",
+    "text": "你现在的游戏流程还不能使用这个功能，随着游戏的进程，在 10 级之前就会开启全部菜单，请不要着急哦^^ 如果你的手机在切换人物时没有自动刷新菜单，导致了菜单错误的话，请按 0 4 3 手动刷新菜单。",
+    "frame": "frames/ev_00m09s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1009",
+    "source": "work/research/闪光平原/dialogue.tsv:9",
+    "time": "00:13.85",
+    "speaker": "系统提示",
+    "text": "你领取了300个灵魂粉末，下次领取时间为:2020-06-24 02:47:16。",
+    "frame": "frames/ev_00m13s_85.png",
+    "status": "确认"
+  },
+  {
+    "id": "1010",
+    "source": "work/research/闪光平原/dialogue.tsv:10",
+    "time": "00:29.25",
+    "speaker": "系统提示",
+    "text": "镶嵌精灵宝石可以提高宠物的能力，镶嵌的宝石无法取出重复使用。宝石镶嵌后会增加并刷新宠物数值，所以对宠物而言，早点镶嵌还是升级后再镶嵌都是完全一样的。请问您是否确定要镶嵌？",
+    "frame": "frames/ev_00m29s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1011",
+    "source": "work/research/闪光平原/dialogue.tsv:11",
+    "time": "00:30.25",
+    "speaker": "系统结算(镶嵌成功)",
+    "text": "小猪佩奇 变化后的属性：攻击资质：772 +75 / 宝石镶嵌：1/3",
+    "frame": "frames/ev_00m30s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1012",
+    "source": "work/research/闪光平原/dialogue.tsv:12",
+    "time": "00:44.75",
+    "speaker": "系统提示(计时效果)",
+    "text": "坐骑权限 (剩余 27 天 13 小时)",
+    "frame": "frames/ev_00m44s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1013",
+    "source": "work/research/闪光平原/dialogue.tsv:13",
+    "time": "00:55.85",
+    "speaker": "系统提示(抽取符文)",
+    "text": "可以消耗灵魂粉末进行一次抽奖，有几率获得各种符文和充能石。每日的前三次抽奖需要的灵魂粉末数量较少。本次抽奖需要消耗灵魂粉末数量: 300。开始抽奖么？",
+    "frame": "frames/ev_00m55s_85.png",
+    "status": "确认"
+  },
+  {
+    "id": "1014",
+    "source": "work/research/闪光平原/dialogue.tsv:14",
+    "time": "00:57.75",
+    "speaker": "系统提示(抽取符文)",
+    "text": "元方曰：大人，此事有待商议啊。。。。",
+    "frame": "frames/ev_00m57s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1015",
+    "source": "work/research/闪光平原/dialogue.tsv:15",
+    "time": "01:00.75",
+    "speaker": "系统提示(宠物之魂)",
+    "text": "你获得了1个灵魂粉末。每日第一次使用捕捉器，是完全免费的哦~快来试试运气吧。",
+    "frame": "frames/ev_01m00s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1016",
+    "source": "work/research/闪光平原/dialogue.tsv:16",
+    "time": "01:01.75",
+    "speaker": "系统提示(宠物之魂)",
+    "text": "你获得了1个宠物之魂：生命I。",
+    "frame": "frames/ev_01m01s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1017",
+    "source": "work/research/闪光平原/dialogue.tsv:17",
+    "time": "01:04.25",
+    "speaker": "系统提示(宠物之魂)",
+    "text": "你获得了1个灵魂粉末。",
+    "frame": "frames/ev_01m04s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1018",
+    "source": "work/research/闪光平原/dialogue.tsv:18",
+    "time": "01:04.95",
+    "speaker": "系统提示(宠物之魂)",
+    "text": "你获得了1个宠物之魂：速度I。",
+    "frame": "frames/ev_01m04s_95.png",
+    "status": "确认"
+  },
+  {
+    "id": "1019",
+    "source": "work/research/闪光平原/dialogue.tsv:19",
+    "time": "01:06.25",
+    "speaker": "系统提示(宠物之魂)",
+    "text": "你获得了1个宠物之魂：攻击II。",
+    "frame": "frames/ev_01m06s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1020",
+    "source": "work/research/闪光平原/dialogue.tsv:20",
+    "time": "01:09.75",
+    "speaker": "镇长.西斯",
+    "text": "快来参加武林大会，有丰厚的奖…奖品[图标]，还有本…本镇最美丽的姑娘们的舞蹈表演[心][开心]。",
+    "frame": "frames/ev_01m09s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1021",
+    "source": "work/research/闪光平原/dialogue.tsv:21",
+    "time": "01:22.75",
+    "speaker": "系统提示(新兵报到)",
+    "text": "新兵报到奖励每天只能领取一次，你确定要选择：[图标] 宠物诱饵 / 900 点经验 / [图标] 3小时技能挂机魂 奖励吗？",
+    "frame": "frames/ev_01m22s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1022",
+    "source": "work/research/闪光平原/dialogue.tsv:22",
+    "time": "01:23.25",
+    "speaker": "奖励结算",
+    "text": "你得到：[图标] 宠物诱饵 / 你得到：900 点经验 / 你得到：[图标] 3小时技能挂机魂",
+    "frame": "frames/ev_01m23s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1023",
+    "source": "work/research/闪光平原/dialogue.tsv:23",
+    "time": "01:30.80",
+    "speaker": "罗克萨斯",
+    "text": "李白100，最近没怎么见着你呢，是不是不经常上线啊？[笑] [叹号]接受此任务后在线1小时就可以完成任务获得：[图标]500赠送银币。",
+    "frame": "frames/ev_01m30s_80.png",
+    "status": "确认"
+  },
+  {
+    "id": "1024",
+    "source": "work/research/闪光平原/dialogue.tsv:24",
+    "time": "01:31.50",
+    "speaker": "罗克萨斯",
+    "text": "李白100，如果在下一个小时我还能见到你，我就会给你奖励哦！[笑]",
+    "frame": "frames/ev_01m31s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1025",
+    "source": "work/research/闪光平原/dialogue.tsv:25",
+    "time": "01:32.25",
+    "speaker": "任务提示(1小时在线奖励)",
+    "text": "从现在开始今天的在线时间超过1小时后，可以到闪光镇找罗克萨斯领取额外奖励。[叹号]此任务每天只能做一次哦，领取任务后最迟可以在第2天还任务。任务等级：1 / 本任务共2步，当前做到第1步",
+    "frame": "frames/ev_01m32s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1026",
+    "source": "work/research/闪光平原/dialogue.tsv:26",
+    "time": "01:44.25",
+    "speaker": "系统提示(仓库)",
+    "text": "你在箱中存了一个新手工资卡。",
+    "frame": "frames/ev_01m44s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1027",
+    "source": "work/research/闪光平原/dialogue.tsv:27",
+    "time": "01:50.60",
+    "speaker": "系统提示(宠物转生大师)",
+    "text": "你得到了2个练宠区门票 (低级)。",
+    "frame": "frames/ev_01m50s_60.png",
+    "status": "确认"
+  },
+  {
+    "id": "1028",
+    "source": "work/research/闪光平原/dialogue.tsv:28",
+    "time": "01:56.75",
+    "speaker": "系统提示(活跃奖励)",
+    "text": "你当前的活跃度是：20 / 活跃度达到以下值时，可以领取奖励：50：灵魂粉末X200 修复宝石(绑定)X1；100：灵魂粉末X200 修复宝石(绑定)X3；200：灵魂粉末X200 修复宝石(绑定)X5；300：灵魂粉末X200 神秘颜料X5；400：灵魂粉末X200 神秘颜料X10；500：灵魂粉末X200 仙丹X1；600：灵魂粉末X200 仙丹X2；700：灵魂粉末X200 仙丹X3",
+    "frame": "frames/ev_01m56s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1029",
+    "source": "work/research/闪光平原/dialogue.tsv:29",
+    "time": "02:12.25",
+    "speaker": "系统提示(灵魂进化)",
+    "text": "每次灵魂进化需要消耗灵魂粉末 50 个，今日剩余的灵魂进化次数为 10 次。开始灵魂进化么？",
+    "frame": "frames/ev_02m12s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1030",
+    "source": "work/research/闪光平原/dialogue.tsv:30",
+    "time": "02:12.90",
+    "speaker": "系统提示(灵魂进化)",
+    "text": "灵魂进化成功！你的龙魂获得了1000经验。每次灵魂进化需要消耗灵魂粉末 50 个，今日剩余的灵魂进化次数为 9 次。要继续灵魂进化么？",
+    "frame": "frames/ev_02m12s_90.png",
+    "status": "确认"
+  },
+  {
+    "id": "1031",
+    "source": "work/research/闪光平原/dialogue.tsv:31",
+    "time": "02:13.50",
+    "speaker": "系统提示(灵魂进化)",
+    "text": "灵魂进化大成功！你的龙魂获得了5000经验，这次进化不会消耗今日的进化次数。每次灵魂进化需要消耗灵魂粉末 50 个，今日剩余的灵魂进化次数为 9 次。要继续灵魂进化么？",
+    "frame": "frames/ev_02m13s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1032",
+    "source": "work/research/闪光平原/dialogue.tsv:32",
+    "time": "02:14.05",
+    "speaker": "系统提示(灵魂进化)",
+    "text": "灵魂进化成功！你的龙魂获得了1000经验。每次灵魂进化需要消耗灵魂粉末 50 个，今日剩余的灵魂进化次数为 8 次。要继续灵魂进化么？",
+    "frame": "frames/ev_02m14s_05.png",
+    "status": "确认"
+  },
+  {
+    "id": "1033",
+    "source": "work/research/闪光平原/dialogue.tsv:33",
+    "time": "02:14.55",
+    "speaker": "系统提示(灵魂进化)",
+    "text": "灵魂进化成功！你的龙魂获得了1000经验。每次灵魂进化需要消耗灵魂粉末 50 个，今日剩余的灵魂进化次数为 7 次。要继续灵魂进化么？",
+    "frame": "frames/ev_02m14s_55.png",
+    "status": "确认"
+  },
+  {
+    "id": "1034",
+    "source": "work/research/闪光平原/dialogue.tsv:34",
+    "time": "02:15.05",
+    "speaker": "系统提示(灵魂进化)",
+    "text": "灵魂粉末不够了~",
+    "frame": "frames/ev_02m15s_05.png",
+    "status": "确认"
+  },
+  {
+    "id": "1035",
+    "source": "work/research/闪光平原/dialogue.tsv:35",
+    "time": "02:23.25",
+    "speaker": "系统提示(仓库)",
+    "text": "你在箱子里存了一些灵魂粉末。",
+    "frame": "frames/ev_02m23s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1036",
+    "source": "work/research/闪光平原/dialogue.tsv:36",
+    "time": "02:42.75",
+    "speaker": "每日奖励引导精灵",
+    "text": "领取每日奖励成功！你获得了 10,000 赠送银币[笑] 明天可以继续选取奖励哦[笑]",
+    "frame": "frames/ev_02m42s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1037",
+    "source": "work/research/闪光平原/dialogue.tsv:37",
+    "time": "02:43.15",
+    "speaker": "每日奖励引导精灵",
+    "text": "如果您是付费用户，可以在闪光镇东 通往闪光平原的地方找指引员.清青领取称号【金币精灵贵宾】或者【元宝精灵贵宾】，以后就可以每天领取两次物品了[笑]",
+    "frame": "frames/ev_02m43s_15.png",
+    "status": "确认"
+  },
+  {
+    "id": "1038",
+    "source": "work/research/闪光平原/dialogue.tsv:38",
+    "time": "02:54.33",
+    "speaker": "助手小美",
+    "text": "传说三大陆的中央有一块神秘的陆地，那里被人称为迷失国度，也许你不会相信，我曾经到过那里。",
+    "frame": "frames/ev_02m54s_33.png",
+    "status": "确认"
+  },
+  {
+    "id": "1039",
+    "source": "work/research/闪光平原/dialogue.tsv:39",
+    "time": "02:55.00",
+    "speaker": "助手小美",
+    "text": "我来闪光平原工作之前，曾经周游世界旅行，机缘巧合，我见识到了传说中的岛国-迷失国度，如果你想去冒险的话，我可以告诉你去迷失国度的办法。",
+    "frame": "frames/ev_02m55s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1040",
+    "source": "work/research/闪光平原/dialogue.tsv:40",
+    "time": "02:55.17",
+    "speaker": "李白100",
+    "text": "听你这么一说，我也想见识一下这个神秘的地方。",
+    "frame": "frames/ev_02m55s_17.png",
+    "status": "确认"
+  },
+  {
+    "id": "1041",
+    "source": "work/research/闪光平原/dialogue.tsv:41",
+    "time": "02:55.50",
+    "speaker": "助手小美",
+    "text": "我带你们去，我曾经有个小犀鸟宠物精灵，在岛上遗失了，你顺便帮我去找找它。",
+    "frame": "frames/ev_02m55s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1042",
+    "source": "work/research/闪光平原/dialogue.tsv:42",
+    "time": "02:55.92",
+    "speaker": "助手小美",
+    "text": "不过迷失国度生活着很多邪恶而且强大的黑暗一族精灵，要是我的小犀鸟已被黑暗精灵们教化为奴，请帮我结束它的生命。",
+    "frame": "frames/ev_02m55s_92.png",
+    "status": "确认"
+  },
+  {
+    "id": "1043",
+    "source": "work/research/闪光平原/dialogue.tsv:43",
+    "time": "02:56.40",
+    "speaker": "任务提示(遗迹5级)",
+    "text": "前往古代遗迹击杀小犀鸟，并回到办公区的助手小美处，建议玩家人数少于2人前往~ 下一步需要击败 小犀鸟1个 已击败0个 / 任务等级：5 / 奖励经验：600 / 奖励银币：700 / 奖励物品：赠品.新手锻造宝石×2 / 本任务共2步，当前做到第1步",
+    "frame": "frames/ev_02m56s_40.png",
+    "status": "确认"
+  },
+  {
+    "id": "1044",
+    "source": "work/research/闪光平原/dialogue.tsv:44",
+    "time": "02:58.15",
+    "speaker": "区域地图简介(迷失国度-古代遗迹)",
+    "text": "Boss(8级) 古代的遗迹，据说来这里探险的人会受到远古的召唤，变得精神异常。",
+    "frame": "frames/ev_02m58s_15.png",
+    "status": "确认"
+  },
+  {
+    "id": "1045",
+    "source": "work/research/闪光平原/dialogue.tsv:45",
+    "time": "02:59.25",
+    "speaker": "系统提示",
+    "text": "你到了古代遗迹(5级)",
+    "frame": "frames/ev_02m59s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1046",
+    "source": "work/research/闪光平原/dialogue.tsv:46",
+    "time": "03:00.00",
+    "speaker": "BOSS地图提示栏",
+    "text": "! 若敌人等级低于自身6级以上，不能获得敌人掉落的宝物。此BOSS场景不掉落龙珠，25级以下BOSS不掉落附魔/注魔宝石。",
+    "frame": "frames/ev_03m00s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1047",
+    "source": "work/research/闪光平原/dialogue.tsv:47",
+    "time": "03:16.75",
+    "speaker": "系统提示(舞镜)",
+    "text": "你需要到达 10 级才能接下这个任务，目前你的等级是9级",
+    "frame": "frames/ev_03m16s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1048",
+    "source": "work/research/闪光平原/dialogue.tsv:48",
+    "time": "03:35.65",
+    "speaker": "系统结算(新手礼盒)",
+    "text": "恭喜你获得了一把上好的武器、[剑图标]神品.邂逅之剑(5级武器)，当你等级达到5级的时候，你可以按 1 1 1 装备它。你得到：[剑图标]神品.邂逅之剑(5) 恭喜你获得了1个二品.生命球，按 1 1 1 装备后，每场战斗结束后会自动补满生命和精力。[叹号]可以在神秘商店的宝石和其他道具菜单中购买容量巨大的高级生命球 你得到：[球图标]二品.生命球(1)",
+    "frame": "frames/ev_03m35s_65.png",
+    "status": "确认"
+  },
+  {
+    "id": "1049",
+    "source": "work/research/闪光平原/dialogue.tsv:49",
+    "time": "04:19.85",
+    "speaker": "李白100",
+    "text": "这是什么书？让我看看……",
+    "frame": "frames/ev_04m19s_85.png",
+    "status": "确认"
+  },
+  {
+    "id": "1050",
+    "source": "work/research/闪光平原/dialogue.tsv:50",
+    "time": "04:22.00",
+    "speaker": "锻皇的笔记",
+    "text": "这本书里写着：这个世上所有的装备，都需要在锻造之后才能发挥它的威力。说起锻造，那可是一门深奥的学问……",
+    "frame": "frames/ev_04m22s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1051",
+    "source": "work/research/闪光平原/dialogue.tsv:51",
+    "time": "04:24.50",
+    "speaker": "锻皇的笔记",
+    "text": "你知道吗？如果锻造得好，一件 10 级的黑曜剑，攻击力会比锻造得不好的 40 级装备优雅的凶刃更加强大。",
+    "frame": "frames/ev_04m24s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1052",
+    "source": "work/research/闪光平原/dialogue.tsv:52",
+    "time": "04:27.00",
+    "speaker": "李白100",
+    "text": "胡说八道，怎么可能会这么夸张……",
+    "frame": "frames/ev_04m27s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1053",
+    "source": "work/research/闪光平原/dialogue.tsv:53",
+    "time": "04:28.25",
+    "speaker": "锻皇的笔记",
+    "text": "我就知道你肯定不信，怎么样，要不要亲自来体验一下这乐趣无穷的锻造？",
+    "frame": "frames/ev_04m28s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1054",
+    "source": "work/research/闪光平原/dialogue.tsv:54",
+    "time": "04:29.50",
+    "speaker": "李白100",
+    "text": "好啊！我倒要看看你这大忽悠说得是真是假。哼哼，那我应该怎么来试试你说的这个什么锻造呢？",
+    "frame": "frames/ev_04m29s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1055",
+    "source": "work/research/闪光平原/dialogue.tsv:55",
+    "time": "04:30.75",
+    "speaker": "锻皇的笔记",
+    "text": "因为我已经去了迷失国度，所以没法亲手指点你了。不过你可以去闪光镇找我妻子卖报女孩.笛子，她会教你锻造的。",
+    "frame": "frames/ev_04m30s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1056",
+    "source": "work/research/闪光平原/dialogue.tsv:56",
+    "time": "04:31.85",
+    "speaker": "锻皇的笔记",
+    "text": "我是[图标]锻皇.柳柳，记住我的名字，终有一天我们会相遇的。",
+    "frame": "frames/ev_04m31s_85.png",
+    "status": "确认"
+  },
+  {
+    "id": "1057",
+    "source": "work/research/闪光平原/dialogue.tsv:57",
+    "time": "04:33.25",
+    "speaker": "任务提示(锻造的手艺1/3)",
+    "text": "前往闪光镇中心的光芒广场，找卖报女孩.笛子，询问有关锻造的事情。下一步需要物品 [书图标]锻皇的笔记(领取任务) √(1/1) / 任务等级：1 / 奖励经验：1100 / 奖励银币：800 / 奖励物品：1.5倍经验卡×1 / 本任务共3步，当前做到第1步",
+    "frame": "frames/ev_04m33s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1058",
+    "source": "work/research/闪光平原/dialogue.tsv:58",
+    "time": "04:45.20",
+    "speaker": "卖报女孩.笛子",
+    "text": "嗯？你找我有什么事吗？ [书图标]锻皇的笔记(领取任务) √(1/1)",
+    "frame": "frames/ev_04m45s_20.png",
+    "status": "确认"
+  },
+  {
+    "id": "1059",
+    "source": "work/research/闪光平原/dialogue.tsv:59",
+    "time": "04:46.00",
+    "speaker": "卖报女孩.笛子",
+    "text": "[心]喵，你说你找到了锻皇.柳柳的笔记？所以……想和我学有关锻造的事情喵？",
+    "frame": "frames/ev_04m46s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1060",
+    "source": "work/research/闪光平原/dialogue.tsv:60",
+    "time": "04:46.47",
+    "speaker": "卖报女孩.笛子",
+    "text": "[心]喵，呵呵，锻造很简单的说~ 你有没有在旅途路上捡到一些叫做“锻造宝石”的东西呢？",
+    "frame": "frames/ev_04m46s_47.png",
+    "status": "确认"
+  },
+  {
+    "id": "1061",
+    "source": "work/research/闪光平原/dialogue.tsv:61",
+    "time": "04:47.25",
+    "speaker": "李白100",
+    "text": "呃？锻造宝石？[发呆]好像有……又好像没有……",
+    "frame": "frames/ev_04m47s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1062",
+    "source": "work/research/闪光平原/dialogue.tsv:62",
+    "time": "04:47.85",
+    "speaker": "卖报女孩.笛子",
+    "text": "[心]喵嗯，按 1 1 你可以看到有一个功能叫 [图标] 装备强化 [图标] 在这里你可以使用锻造宝石，来锻造你背包里面的装备。",
+    "frame": "frames/ev_04m47s_85.png",
+    "status": "确认"
+  },
+  {
+    "id": "1063",
+    "source": "work/research/闪光平原/dialogue.tsv:63",
+    "time": "04:48.75",
+    "speaker": "卖报女孩.笛子",
+    "text": "[心]喵呜，我教你不如你自己去做。这样吧，你设法将你自己的武器锻造 3次，达到 +3级，然后装备上来找我，我就给你一些好东西，如何？",
+    "frame": "frames/ev_04m48s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1064",
+    "source": "work/research/闪光平原/dialogue.tsv:64",
+    "time": "04:49.50",
+    "speaker": "李白100",
+    "text": "呃……好吧，我试试看吧。",
+    "frame": "frames/ev_04m49s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1065",
+    "source": "work/research/闪光平原/dialogue.tsv:65",
+    "time": "04:51.15",
+    "speaker": "任务提示(锻造的手艺2/3)",
+    "text": "按 1 1 3 进入装备强化，使用锻造宝石将任意武器锻造到 +3 级或更高，然后装备上这个武器去找卖报女孩.笛子。任务等级：1 / 奖励经验：1100 / 奖励银币：800 / 奖励物品：1.5倍经验卡×1 / 本任务共3步，当前做到第2步",
+    "frame": "frames/ev_04m51s_15.png",
+    "status": "确认"
+  },
+  {
+    "id": "1066",
+    "source": "work/research/闪光平原/dialogue.tsv:66",
+    "time": "04:57.75",
+    "speaker": "卖报女孩",
+    "text": "[心]喵，你已经锻造成功了？真不错。以后也要记得经常锻造装备哦~~",
+    "frame": "frames/ev_04m57s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1067",
+    "source": "work/research/闪光平原/dialogue.tsv:67",
+    "time": "04:58.50",
+    "speaker": "卖报女孩.笛子",
+    "text": "[心]喵，以后你也可以不断挖掘一下锻造的变化，说不定有一天你也能像[图标]锻皇.柳柳一样成为传说中的人物呢。听说在人多的地图锻造的话，成功会稍微容易百分之零点几喵……",
+    "frame": "frames/ev_04m58s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1068",
+    "source": "work/research/闪光平原/dialogue.tsv:68",
+    "time": "04:59.50",
+    "speaker": "任务结算(锻造的手艺)",
+    "text": "你得到了 1100 经验值 / 你得到了 800 银币 / 你得到：[图标] 1.5倍经验卡",
+    "frame": "frames/ev_04m59s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1069",
+    "source": "work/research/闪光平原/dialogue.tsv:69",
+    "time": "05:02.75",
+    "speaker": "物品说明(1.5倍经验卡)",
+    "text": "使用后可以获得 60 分钟的 1.5倍战斗经验 时间，时间可累加，但最多累加到 8 个小时。",
+    "frame": "frames/ev_05m02s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1070",
+    "source": "work/research/闪光平原/dialogue.tsv:70",
+    "time": "05:25.75",
+    "speaker": "区域地图简介(闪光镇-罗克萨斯家)",
+    "text": "和善的长辈罗克萨斯住的地方。",
+    "frame": "frames/ev_05m25s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1071",
+    "source": "work/research/闪光平原/dialogue.tsv:71",
+    "time": "05:39.75",
+    "speaker": "系统提示(宝箱#1)",
+    "text": "这个宝箱没有上锁，打开它吗？",
+    "frame": "frames/ev_05m39s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1072",
+    "source": "work/research/闪光平原/dialogue.tsv:72",
+    "time": "05:40.45",
+    "speaker": "系统提示(宝箱#1)",
+    "text": "为了纪念你与宝箱美丽的邂逅，所以你把宝箱中的200银币拿走了。",
+    "frame": "frames/ev_05m40s_45.png",
+    "status": "确认"
+  },
+  {
+    "id": "1073",
+    "source": "work/research/闪光平原/dialogue.tsv:73",
+    "time": "05:41.25",
+    "speaker": "系统提示(宝箱#1)",
+    "text": "本地区总共有 13 个宝箱，你已经找到了其中的 1 个",
+    "frame": "frames/ev_05m41s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1074",
+    "source": "work/research/闪光平原/dialogue.tsv:74",
+    "time": "05:41.75",
+    "speaker": "奖励结算(宝箱#1)",
+    "text": "你得到了 200 银币 / 你得到：[图标]神秘精灵宝箱",
+    "frame": "frames/ev_05m41s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1075",
+    "source": "work/research/闪光平原/dialogue.tsv:75",
+    "time": "05:44.75",
+    "speaker": "系统提示(精彩公证员)",
+    "text": "对不起你目前的等级小于10级，还不能参与口袋精灵的抽奖活动",
+    "frame": "frames/ev_05m44s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1076",
+    "source": "work/research/闪光平原/dialogue.tsv:76",
+    "time": "05:49.25",
+    "speaker": "镇长.西斯",
+    "text": "快来参加武林大会，有丰厚的奖…奖品[图标]，还有本…本镇最美丽的姑娘们的舞蹈表演[心][开心]。",
+    "frame": "frames/ev_05m49s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1077",
+    "source": "work/research/闪光平原/dialogue.tsv:77",
+    "time": "05:50.75",
+    "speaker": "镇长.西斯",
+    "text": "武…武…武…武林大会即日就…就开始了，我看你风…风尘仆仆的样子，想必是来…来参加比赛的吧。",
+    "frame": "frames/ev_05m50s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1078",
+    "source": "work/research/闪光平原/dialogue.tsv:78",
+    "time": "05:51.75",
+    "speaker": "李白100",
+    "text": "您猜得没错，听说这次奖品是一块[玉]神玉对吗？",
+    "frame": "frames/ev_05m51s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1079",
+    "source": "work/research/闪光平原/dialogue.tsv:79",
+    "time": "05:52.75",
+    "speaker": "镇长.西斯",
+    "text": "对…对…对…对！确实是一块[玉]神玉，虽然是…是我无意中捡到的，可它确…确实是稀罕物。",
+    "frame": "frames/ev_05m52s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1080",
+    "source": "work/research/闪光平原/dialogue.tsv:80",
+    "time": "05:53.50",
+    "speaker": "李白100",
+    "text": "我一定要赢得比赛，获得这块[玉]神玉，请您告诉我报名方法吧！",
+    "frame": "frames/ev_05m53s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1081",
+    "source": "work/research/闪光平原/dialogue.tsv:81",
+    "time": "05:54.25",
+    "speaker": "镇长.西斯",
+    "text": "好…好的！你去比武区找…找报名员.约翰报名吧。",
+    "frame": "frames/ev_05m54s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1082",
+    "source": "work/research/闪光平原/dialogue.tsv:82",
+    "time": "05:55.00",
+    "speaker": "任务提示(海神与混沌1/6-1)",
+    "text": "去右边的报名区找[图标]报名员.约翰。任务等级：5 / 奖励经验：根据等级计算 / 奖励银币：142 / 本任务共3步，当前做到第1步",
+    "frame": "frames/ev_05m55s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1083",
+    "source": "work/research/闪光平原/dialogue.tsv:83",
+    "time": "06:00.25",
+    "speaker": "报名员.约翰",
+    "text": "你也是来报名的吗?哼，最近为什么都是些弱不禁风的家伙来我这里捣乱。",
+    "frame": "frames/ev_06m00s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1084",
+    "source": "work/research/闪光平原/dialogue.tsv:84",
+    "time": "06:01.50",
+    "speaker": "李白100",
+    "text": "你好，我是来报名的。",
+    "frame": "frames/ev_06m01s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1085",
+    "source": "work/research/闪光平原/dialogue.tsv:85",
+    "time": "06:02.25",
+    "speaker": "报名员.约翰",
+    "text": "你…？那好，一边排队去？",
+    "frame": "frames/ev_06m02s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1086",
+    "source": "work/research/闪光平原/dialogue.tsv:86",
+    "time": "06:02.75",
+    "speaker": "李白100",
+    "text": "可是，这里的报名的人只有我一个而已啊？！[惊愕]",
+    "frame": "frames/ev_06m02s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1087",
+    "source": "work/research/闪光平原/dialogue.tsv:87",
+    "time": "06:03.25",
+    "speaker": "报名员.约翰",
+    "text": "哼，真是没有自知之明啊。你这么弱不禁风，难道妄想赢得比赛？[鄙视]",
+    "frame": "frames/ev_06m03s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1088",
+    "source": "work/research/闪光平原/dialogue.tsv:88",
+    "time": "06:03.75",
+    "speaker": "李白100",
+    "text": "这是侮辱，我不能接受！为了我最亲的人，我必须赢得比赛。",
+    "frame": "frames/ev_06m03s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1089",
+    "source": "work/research/闪光平原/dialogue.tsv:89",
+    "time": "06:04.25",
+    "speaker": "报名员.约翰",
+    "text": "光凭决心是不能赢得比赛的！如果你有本事打败我身边的精灵邪火儿的话，我就让你参赛！",
+    "frame": "frames/ev_06m04s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1090",
+    "source": "work/research/闪光平原/dialogue.tsv:90",
+    "time": "06:05.55",
+    "speaker": "任务提示(海神与混沌1/6-2)",
+    "text": "战斗挑战报名员.约翰右边的精灵邪火儿，之后找报名员.约翰谈谈。下一步需要击败 邪火儿1个 已击败0个 / 任务等级：5 / 奖励经验：根据等级计算 / 奖励银币：142 / 本任务共3步，当前做到第2步",
+    "frame": "frames/ev_06m05s_55.png",
+    "status": "确认"
+  },
+  {
+    "id": "1091",
+    "source": "work/research/闪光平原/dialogue.tsv:91",
+    "time": "06:11.00",
+    "speaker": "邪火儿(战斗气泡)",
+    "text": "看什么看，当心我咬你~",
+    "frame": "frames/ev_06m11s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1092",
+    "source": "work/research/闪光平原/dialogue.tsv:92",
+    "time": "06:13.75",
+    "speaker": "战斗结算(邪火儿)",
+    "text": "你得到 8 经验 / 你的宠物得到 10 经验",
+    "frame": "frames/ev_06m13s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1093",
+    "source": "work/research/闪光平原/dialogue.tsv:93",
+    "time": "06:14.25",
+    "speaker": "任务进度",
+    "text": "主线任务海神与混沌 (1/6)：需要击败邪火儿：1/1",
+    "frame": "frames/ev_06m14s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1094",
+    "source": "work/research/闪光平原/dialogue.tsv:94",
+    "time": "06:15.83",
+    "speaker": "报名员.约翰",
+    "text": "去打赢我右边的邪火儿[图标]吧，嘿嘿，它可不好对付哦！ 需要击败1个邪火儿，已击败1个",
+    "frame": "frames/ev_06m15s_83.png",
+    "status": "确认"
+  },
+  {
+    "id": "1095",
+    "source": "work/research/闪光平原/dialogue.tsv:95",
+    "time": "06:16.50",
+    "speaker": "报名员.约翰",
+    "text": "哼，邪火儿是战力最低的精灵，而你打败它却使出了全部的实力。看你遍体鳞伤的，快按33快速补血吧！",
+    "frame": "frames/ev_06m16s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1096",
+    "source": "work/research/闪光平原/dialogue.tsv:96",
+    "time": "06:16.97",
+    "speaker": "李白100",
+    "text": "虽然我现在实力有限，但我有必须赢得比赛获得[玉]神玉的缘由，我不能输！请告诉我该怎样才能提高自己的能力？",
+    "frame": "frames/ev_06m16s_97.png",
+    "status": "确认"
+  },
+  {
+    "id": "1097",
+    "source": "work/research/闪光平原/dialogue.tsv:97",
+    "time": "06:17.37",
+    "speaker": "报名员.约翰",
+    "text": "镇子里有一个优秀的精灵训练师，你可以去找他帮你进行赛前的训练。[笑]",
+    "frame": "frames/ev_06m17s_37.png",
+    "status": "确认"
+  },
+  {
+    "id": "1098",
+    "source": "work/research/闪光平原/dialogue.tsv:98",
+    "time": "06:17.75",
+    "speaker": "李白100",
+    "text": "那好，我现在就去找他。",
+    "frame": "frames/ev_06m17s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1099",
+    "source": "work/research/闪光平原/dialogue.tsv:99",
+    "time": "06:18.50",
+    "speaker": "系统升级",
+    "text": "恭喜你等级升到 10 级 / 最大生命增加：38 / 攻击增加：7 / 速度增加：2",
+    "frame": "frames/ev_06m18s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1100",
+    "source": "work/research/闪光平原/dialogue.tsv:100",
+    "time": "06:19.25",
+    "speaker": "系统解锁",
+    "text": "恭喜您达到 10 级，你现在可以使用：[图标] 生活技能 [图标] 在 3 键菜单中可使用消耗活力值的生活技能。活力值会随着真实时间每分钟增加 1 到 2 点。并且得到了两张离线经验卡哦！按 1 1 2 查看一下吧。",
+    "frame": "frames/ev_06m19s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1101",
+    "source": "work/research/闪光平原/dialogue.tsv:101",
+    "time": "06:19.75",
+    "speaker": "任务结算(海神与混沌1/6)",
+    "text": "你得到了 810 经验值 / 你得到了 142 银币",
+    "frame": "frames/ev_06m19s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1102",
+    "source": "work/research/闪光平原/dialogue.tsv:102",
+    "time": "06:20.80",
+    "speaker": "任务提示(闪光平原主线索引1/6)",
+    "text": "前往宠物学校找精灵训练师.阿尔谈谈。宠物学校在闪耀广场右上房间，利用任务的飞行坐标过去会比较快捷！任务等级：1 / 本任务共6步，当前做到第1步",
+    "frame": "frames/ev_06m20s_80.png",
+    "status": "确认"
+  },
+  {
+    "id": "1103",
+    "source": "work/research/闪光平原/dialogue.tsv:103",
+    "time": "06:21.75",
+    "speaker": "系统提示(口袋推广员)",
+    "text": "亲爱的李白100，已经10级了哦~[笑]口袋精灵是否已吸引了你？去邀请朋友们也来玩这个有趣的游戏吧！[笑] 如果你是好友推荐来的，请按确定飞到口袋推广员处进行激活并获得推广礼包！按确定后会飞行到口袋推广员旁边，可以通过她向你的好友发送邀请信息，若好友进入当前服务器进行激活了的话，他/她在游戏中升级和在线都会给你带来收益哦！",
+    "frame": "frames/ev_06m21s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1104",
+    "source": "work/research/闪光平原/dialogue.tsv:104",
+    "time": "06:25.25",
+    "speaker": "系统提示(采集花束)",
+    "text": "制造花束成功[笑] 你得到：[图标]花束 / 将花束送给朋友，可以增加两人的友好度哦。目前本技能等级：[心图标] / 技能经验：1 / 5",
+    "frame": "frames/ev_06m25s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1105",
+    "source": "work/research/闪光平原/dialogue.tsv:105",
+    "time": "06:42.25",
+    "speaker": "系统提示(好友)",
+    "text": "你把『瓦的卡』加入口袋好友列表[笑]请按76 查看你的口袋好友。",
+    "frame": "frames/ev_06m42s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1106",
+    "source": "work/research/闪光平原/dialogue.tsv:106",
+    "time": "06:48.75",
+    "speaker": "系统提示(宝箱#2)",
+    "text": "这个宝箱没有上锁，打开它吗？",
+    "frame": "frames/ev_06m48s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1107",
+    "source": "work/research/闪光平原/dialogue.tsv:107",
+    "time": "06:49.25",
+    "speaker": "系统提示(宝箱#2)",
+    "text": "为了纪念你与宝箱美丽的邂逅，所以你把宝箱中的“攻击宝石碎片”拿走了。",
+    "frame": "frames/ev_06m49s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1108",
+    "source": "work/research/闪光平原/dialogue.tsv:108",
+    "time": "06:49.75",
+    "speaker": "系统提示(宝箱#2)",
+    "text": "本地区总共有 13 个宝箱，你已经找到了其中的 2 个",
+    "frame": "frames/ev_06m49s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1109",
+    "source": "work/research/闪光平原/dialogue.tsv:109",
+    "time": "06:49.90",
+    "speaker": "奖励结算(宝箱#2)",
+    "text": "你得到：[图标]一品.攻击宝石碎片 / 你得到：[图标]神秘精灵宝箱",
+    "frame": "frames/ev_06m49s_90.png",
+    "status": "确认"
+  },
+  {
+    "id": "1110",
+    "source": "work/research/闪光平原/dialogue.tsv:110",
+    "time": "06:54.75",
+    "speaker": "系统结算(镶嵌成功)",
+    "text": "小猪佩奇 变化后的属性：攻击资质：772 +125 / 宝石镶嵌：2/3",
+    "frame": "frames/ev_06m54s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1111",
+    "source": "work/research/闪光平原/dialogue.tsv:111",
+    "time": "07:00.10",
+    "speaker": "系统结算(10级新手礼盒)",
+    "text": "恭喜你获得了一张一天VIP金卡，可以按 112 使用此道具，得到一天的VIP金卡效果【1.2倍经验/技能挂机/无限次染发/漫画对话框/无消耗飞行/VIP专享活动】。[叹号]请留意您的元宝道具中的礼包内还有30天免费VIP卡哦。你得到：[图标]一天VIP金卡 / 恭喜你获得了一本二品.宠物经验书，对宠物使用该道具可以将立刻得到宠物经验，从而使宠物升级哦。你得到：[图标]二品.宠物经验宝典",
+    "frame": "frames/ev_07m00s_10.png",
+    "status": "确认"
+  },
+  {
+    "id": "1112",
+    "source": "work/research/闪光平原/dialogue.tsv:112",
+    "time": "07:14.25",
+    "speaker": "世界地图简介(闪光平原)",
+    "text": "经常会举办各种活动的草原，适合5-10级玩家。",
+    "frame": "frames/ev_07m14s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1113",
+    "source": "work/research/闪光平原/dialogue.tsv:113",
+    "time": "07:15.25",
+    "speaker": "区域地图简介(闪光镇-闪光镇北)",
+    "text": "漂亮的原野，经常有人在这里约会。",
+    "frame": "frames/ev_07m15s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1114",
+    "source": "work/research/闪光平原/dialogue.tsv:114",
+    "time": "07:41.25",
+    "speaker": "世界地图简介(闪光镇)",
+    "text": "绿树成荫的新手区域，适合5级以下的玩家。",
+    "frame": "frames/ev_07m41s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1115",
+    "source": "work/research/闪光平原/dialogue.tsv:115",
+    "time": "07:43.75",
+    "speaker": "系统提示(新手礼盒)",
+    "text": "领取下一次礼盒的奖励需要等级为:11级哦~[笑] 下一次礼盒的奖励为：小卖部银会员卡",
+    "frame": "frames/ev_07m43s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1116",
+    "source": "work/research/闪光平原/dialogue.tsv:116",
+    "time": "07:46.25",
+    "speaker": "区域地图简介(闪光平原-闪光南路)",
+    "text": "风景秀丽、阳光充沛的大路。",
+    "frame": "frames/ev_07m46s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1117",
+    "source": "work/research/闪光平原/dialogue.tsv:117",
+    "time": "07:57.75",
+    "speaker": "训练师.阿尔",
+    "text": "哎~~哎~~哎~~~~",
+    "frame": "frames/ev_07m57s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1118",
+    "source": "work/research/闪光平原/dialogue.tsv:118",
+    "time": "07:58.25",
+    "speaker": "训练师.阿尔",
+    "text": "(这人好像全然没听见，依然在唉声叹气。) 哎~~",
+    "frame": "frames/ev_07m58s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1119",
+    "source": "work/research/闪光平原/dialogue.tsv:119",
+    "time": "07:58.75",
+    "speaker": "李白100",
+    "text": "(大声地) 请问！！！",
+    "frame": "frames/ev_07m58s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1120",
+    "source": "work/research/闪光平原/dialogue.tsv:120",
+    "time": "07:59.25",
+    "speaker": "训练师.阿尔",
+    "text": "(惊醒过来) 啊！我这里歇业了，你到别处玩去吧。",
+    "frame": "frames/ev_07m59s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1121",
+    "source": "work/research/闪光平原/dialogue.tsv:121",
+    "time": "07:59.85",
+    "speaker": "李白100",
+    "text": "不是来玩的哟——我想请你帮我做武林大会的赛前训练！",
+    "frame": "frames/ev_07m59s_85.png",
+    "status": "确认"
+  },
+  {
+    "id": "1122",
+    "source": "work/research/闪光平原/dialogue.tsv:122",
+    "time": "08:00.75",
+    "speaker": "训练师.阿尔",
+    "text": "不好意思啊，我最近发生了一些事情，暂时不给人训练了。",
+    "frame": "frames/ev_08m00s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1123",
+    "source": "work/research/闪光平原/dialogue.tsv:123",
+    "time": "08:01.25",
+    "speaker": "李白100",
+    "text": "你能告诉我发生了什么事吗？也许我能帮你？",
+    "frame": "frames/ev_08m01s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1124",
+    "source": "work/research/闪光平原/dialogue.tsv:124",
+    "time": "08:01.75",
+    "speaker": "训练师.阿尔",
+    "text": "不要管了，你是帮不了我的，我亲爱的彩儿要离开我了……哎~~哎！",
+    "frame": "frames/ev_08m01s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1125",
+    "source": "work/research/闪光平原/dialogue.tsv:125",
+    "time": "08:02.25",
+    "speaker": "李白100",
+    "text": "他根本听不进我的说话，干脆去找他说的那个彩儿了解一下情况吧。",
+    "frame": "frames/ev_08m02s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1126",
+    "source": "work/research/闪光平原/dialogue.tsv:126",
+    "time": "08:03.55",
+    "speaker": "任务提示(海神与混沌2/6-1)",
+    "text": "出宠物学校，在闪耀广场西南方找到彩儿了解阿尔的烦恼。任务等级：5 / 奖励经验：根据等级计算 / 奖励银币：142 / 本任务共3步，当前做到第1步",
+    "frame": "frames/ev_08m03s_55.png",
+    "status": "确认"
+  },
+  {
+    "id": "1127",
+    "source": "work/research/闪光平原/dialogue.tsv:127",
+    "time": "08:10.75",
+    "speaker": "李白100",
+    "text": "你好，请问你知道阿尔这个人吗？",
+    "frame": "frames/ev_08m10s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1128",
+    "source": "work/research/闪光平原/dialogue.tsv:128",
+    "time": "08:11.25",
+    "speaker": "彩儿",
+    "text": "你找他，他是我男朋友，……哦不，他是我“前”男友！[愤怒]有事吗？",
+    "frame": "frames/ev_08m11s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1129",
+    "source": "work/research/闪光平原/dialogue.tsv:129",
+    "time": "08:11.85",
+    "speaker": "李白100",
+    "text": "呵呵，我找的不是他，其实我找的是你。",
+    "frame": "frames/ev_08m11s_85.png",
+    "status": "确认"
+  },
+  {
+    "id": "1130",
+    "source": "work/research/闪光平原/dialogue.tsv:130",
+    "time": "08:12.75",
+    "speaker": "彩儿",
+    "text": "找我？！可我不认识你啊！[惊讶]",
+    "frame": "frames/ev_08m12s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1131",
+    "source": "work/research/闪光平原/dialogue.tsv:131",
+    "time": "08:13.50",
+    "speaker": "李白100",
+    "text": "其实是这样的，阿尔说你避他不见，委托我来向你道歉。",
+    "frame": "frames/ev_08m13s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1132",
+    "source": "work/research/闪光平原/dialogue.tsv:132",
+    "time": "08:14.00",
+    "speaker": "彩儿",
+    "text": "哼，找个旁人来道歉就想让我原谅他[生气]，阿尔你是混蛋！",
+    "frame": "frames/ev_08m14s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1133",
+    "source": "work/research/闪光平原/dialogue.tsv:133",
+    "time": "08:14.85",
+    "speaker": "彩儿",
+    "text": "(哭泣着说道) ……他最近像完全变了一个人，一个劲地说一些有没有的事情，我感到好陌生……",
+    "frame": "frames/ev_08m14s_85.png",
+    "status": "确认"
+  },
+  {
+    "id": "1134",
+    "source": "work/research/闪光平原/dialogue.tsv:134",
+    "time": "08:15.75",
+    "speaker": "彩儿",
+    "text": "要是他真的想得到我的原谅，就实现上次给我做的承诺吧。",
+    "frame": "frames/ev_08m15s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1135",
+    "source": "work/research/闪光平原/dialogue.tsv:135",
+    "time": "08:16.50",
+    "speaker": "李白100",
+    "text": "承诺……嗯，得回去问问阿尔。",
+    "frame": "frames/ev_08m16s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1136",
+    "source": "work/research/闪光平原/dialogue.tsv:136",
+    "time": "08:17.50",
+    "speaker": "任务提示(海神与混沌2/6-2)",
+    "text": "回宠物学校找训练师.阿尔询问承诺的详情。任务等级：5 / 奖励经验：根据等级计算 / 奖励银币：142 / 本任务共3步，当前做到第2步",
+    "frame": "frames/ev_08m17s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1137",
+    "source": "work/research/闪光平原/dialogue.tsv:137",
+    "time": "08:24.50",
+    "speaker": "训练师.阿尔",
+    "text": "(在写信，口里喃喃有声) 亲爱的彩儿，真的对不起，把你的生日记错了，我错了，但请不要为了这件事和我分手，我真的很爱……",
+    "frame": "frames/ev_08m24s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1138",
+    "source": "work/research/闪光平原/dialogue.tsv:138",
+    "time": "08:25.75",
+    "speaker": "李白100",
+    "text": "阿尔师傅~！",
+    "frame": "frames/ev_08m25s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1139",
+    "source": "work/research/闪光平原/dialogue.tsv:139",
+    "time": "08:26.25",
+    "speaker": "训练师.阿尔",
+    "text": "(吓了一大跳) 你……你好，你怎么还在这里，没看到我在写信吗？",
+    "frame": "frames/ev_08m26s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1140",
+    "source": "work/research/闪光平原/dialogue.tsv:140",
+    "time": "08:26.75",
+    "speaker": "李白100",
+    "text": "我见到彩儿了，她并不是真的想和你分手，只是生你的气而已。",
+    "frame": "frames/ev_08m26s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1141",
+    "source": "work/research/闪光平原/dialogue.tsv:141",
+    "time": "08:27.50",
+    "speaker": "训练师.阿尔",
+    "text": "真的吗？那真是太好了，你把她说的话都传达给我吧！",
+    "frame": "frames/ev_08m27s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1142",
+    "source": "work/research/闪光平原/dialogue.tsv:142",
+    "time": "08:28.25",
+    "speaker": "自动换装",
+    "text": "自动使用装备 五品.镶银长裤(6) 代替旧装备 三品.镶银长裤(6) / 你当前的属性：防御：40 (提升 2) / 最大生命：752 (提升 5)",
+    "frame": "frames/ev_08m28s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1143",
+    "source": "work/research/闪光平原/dialogue.tsv:143",
+    "time": "08:29.25",
+    "speaker": "任务结算(海神与混沌2/6)",
+    "text": "您得到了 600 经验值 / 你得到了 142 银币",
+    "frame": "frames/ev_08m29s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1144",
+    "source": "work/research/闪光平原/dialogue.tsv:144",
+    "time": "08:30.15",
+    "speaker": "任务提示(闪光平原主线索引2/6)",
+    "text": "与宠物学校的训练师.阿尔谈谈。任务等级：1 / 本任务共6步，当前做到第2步",
+    "frame": "frames/ev_08m30s_15.png",
+    "status": "确认"
+  },
+  {
+    "id": "1145",
+    "source": "work/research/闪光平原/dialogue.tsv:145",
+    "time": "08:34.25",
+    "speaker": "训练师.阿尔",
+    "text": "你现在和我讲讲彩儿到底说了什么好吗？",
+    "frame": "frames/ev_08m34s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1146",
+    "source": "work/research/闪光平原/dialogue.tsv:146",
+    "time": "08:35.75",
+    "speaker": "训练师.阿尔",
+    "text": "你快和我说说，她要我怎样才能原谅我？我快急疯了……",
+    "frame": "frames/ev_08m35s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1147",
+    "source": "work/research/闪光平原/dialogue.tsv:147",
+    "time": "08:36.25",
+    "speaker": "李白100",
+    "text": "她说你需要实现之前对她的承诺，就会原谅你。",
+    "frame": "frames/ev_08m36s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1148",
+    "source": "work/research/闪光平原/dialogue.tsv:148",
+    "time": "08:37.00",
+    "speaker": "训练师.阿尔",
+    "text": "承诺啊……我记得前不久讨她开心，给她的承诺是…… 唔，我突然什么都想不起来了……",
+    "frame": "frames/ev_08m37s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1149",
+    "source": "work/research/闪光平原/dialogue.tsv:149",
+    "time": "08:38.25",
+    "speaker": "李白100",
+    "text": "冷……，你们有够浪漫的说~",
+    "frame": "frames/ev_08m38s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1150",
+    "source": "work/research/闪光平原/dialogue.tsv:150",
+    "time": "08:38.85",
+    "speaker": "训练师.阿尔",
+    "text": "[灯泡]对了！！明天是彩儿的生日，我记得我说还要送珍贵的五彩郁金香花环给她的。",
+    "frame": "frames/ev_08m38s_85.png",
+    "status": "确认"
+  },
+  {
+    "id": "1151",
+    "source": "work/research/闪光平原/dialogue.tsv:151",
+    "time": "08:39.85",
+    "speaker": "训练师.阿尔",
+    "text": "为了亲爱的彩儿，我现在就去采集五彩郁金香花朵！（阿尔跨出一步就差点跌倒）",
+    "frame": "frames/ev_08m39s_85.png",
+    "status": "确认"
+  },
+  {
+    "id": "1152",
+    "source": "work/research/闪光平原/dialogue.tsv:152",
+    "time": "08:40.75",
+    "speaker": "训练师.阿尔",
+    "text": "唔……我受了爱情的煎熬，已经有三天茶饭不思了，现在是走路也没力气了……[心碎]",
+    "frame": "frames/ev_08m40s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1153",
+    "source": "work/research/闪光平原/dialogue.tsv:153",
+    "time": "08:41.25",
+    "speaker": "李白100",
+    "text": "你还是歇会吧，我去帮你收集五彩郁金香，不过记得要帮我训练精灵！",
+    "frame": "frames/ev_08m41s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1154",
+    "source": "work/research/闪光平原/dialogue.tsv:154",
+    "time": "08:41.75",
+    "speaker": "训练师.阿尔",
+    "text": "我先休息一下，五彩郁金香可以在五彩湖采到，不过你要小心五彩蜂，它们不是很友好。",
+    "frame": "frames/ev_08m41s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1155",
+    "source": "work/research/闪光平原/dialogue.tsv:155",
+    "time": "08:43.25",
+    "speaker": "任务提示(海神与混沌3/6-1)",
+    "text": "在五彩湖与五彩蜂战斗，收集3朵五彩郁金香交给宠物学校的训练师.阿尔。请用任务带的飞行引导到怪区战斗收集任务道具。下一步需要物品 ◇五彩郁金香(现有0/需要3) / 任务等级：1 / 奖励经验：根据等级计算 / 奖励银币：284 / 本任务共4步，当前做到第1步",
+    "frame": "frames/ev_08m43s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1156",
+    "source": "work/research/闪光平原/dialogue.tsv:156",
+    "time": "08:45.00",
+    "speaker": "区域地图简介(闪光平原-五彩湖)",
+    "text": "闪光平原上美丽的湖泊，湖边盛开着五彩郁金香。",
+    "frame": "frames/ev_08m45s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1157",
+    "source": "work/research/闪光平原/dialogue.tsv:157",
+    "time": "08:52.75",
+    "speaker": "系统提示(宝箱#3)",
+    "text": "宝箱里光芒闪烁，你发现这里有一颗[球图标]生命球，太好了。[叹号]提示：装备上生命球之后，战斗结束之后可以自动恢复生命和精力。",
+    "frame": "frames/ev_08m52s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1158",
+    "source": "work/research/闪光平原/dialogue.tsv:158",
+    "time": "08:52.95",
+    "speaker": "系统提示(宝箱#3)",
+    "text": "本地区总共有 13 个宝箱，你已经找到了其中的 3 个",
+    "frame": "frames/ev_08m52s_95.png",
+    "status": "确认"
+  },
+  {
+    "id": "1159",
+    "source": "work/research/闪光平原/dialogue.tsv:159",
+    "time": "08:53.85",
+    "speaker": "自动换装(宝箱#3)",
+    "text": "成功自动装备防具：一品.生命球(1) / 你当前的属性：防御：41 (提升 1) / 最大生命：757 (提升 5) / 药囊存量：提升 6000 点",
+    "frame": "frames/ev_08m53s_85.png",
+    "status": "确认"
+  },
+  {
+    "id": "1160",
+    "source": "work/research/闪光平原/dialogue.tsv:160",
+    "time": "09:13.00",
+    "speaker": "五彩蜂(战斗气泡)",
+    "text": "不要打我们郁金香的主意！",
+    "frame": "frames/ev_09m13s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1161",
+    "source": "work/research/闪光平原/dialogue.tsv:161",
+    "time": "09:15.50",
+    "speaker": "战斗结算(五彩蜂#1)",
+    "text": "你得到 6 经验 / 你的宠物得到 10 经验 / 你得到：◇五彩郁金香(需要：1/3) / 财宝.祖母绿",
+    "frame": "frames/ev_09m15s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1162",
+    "source": "work/research/闪光平原/dialogue.tsv:162",
+    "time": "09:25.35",
+    "speaker": "系统提示(原地挂机)",
+    "text": "您已经开始挂机，每隔一段时间您会自动遇到怪进入战斗。建议长时间挂机时开启省流量状态(按0、3键设置)！[笑] [叹号]再次按 3 5 可以关闭挂机功能。",
+    "frame": "frames/ev_09m25s_35.png",
+    "status": "确认"
+  },
+  {
+    "id": "1163",
+    "source": "work/research/闪光平原/dialogue.tsv:163",
+    "time": "09:30.25",
+    "speaker": "主角/宠物(战斗气泡)",
+    "text": "死吧！",
+    "frame": "frames/ev_09m30s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1164",
+    "source": "work/research/闪光平原/dialogue.tsv:164",
+    "time": "09:31.35",
+    "speaker": "战斗结算(五彩蜂#2)",
+    "text": "你得到 6 经验 / 你的宠物得到 10 经验 / 你得到：◇五彩郁金香(需要：2/3) / 财宝.祖母绿",
+    "frame": "frames/ev_09m31s_35.png",
+    "status": "确认"
+  },
+  {
+    "id": "1165",
+    "source": "work/research/闪光平原/dialogue.tsv:165",
+    "time": "09:44.75",
+    "speaker": "系统提示(原地挂机)",
+    "text": "挂机功能已关闭~ 战斗中如果受了伤，可以按 3 3 消耗少量银币进行快速补血。",
+    "frame": "frames/ev_09m44s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1166",
+    "source": "work/research/闪光平原/dialogue.tsv:166",
+    "time": "09:57.42",
+    "speaker": "战斗结算(五彩蜂#3)",
+    "text": "你得到 6 经验 / 你的宠物得到 10 经验 / 你得到：◇五彩郁金香 √ 需要：3/3",
+    "frame": "frames/ev_09m57s_42.png",
+    "status": "确认"
+  },
+  {
+    "id": "1167",
+    "source": "work/research/闪光平原/dialogue.tsv:167",
+    "time": "10:06.85",
+    "speaker": "系统提示(宝箱#4)",
+    "text": "珍贵的锻造宝石在宝箱中闪闪发光。按113使用这些宝石，可以强化背包里面的武器和防具。",
+    "frame": "frames/ev_10m06s_85.png",
+    "status": "确认"
+  },
+  {
+    "id": "1168",
+    "source": "work/research/闪光平原/dialogue.tsv:168",
+    "time": "10:07.40",
+    "speaker": "系统提示(宝箱#4)",
+    "text": "尤其是防具，用锻造宝石强化后，防御力倍增哦！多多锻造吧，这是成长的必经之路。",
+    "frame": "frames/ev_10m07s_40.png",
+    "status": "确认"
+  },
+  {
+    "id": "1169",
+    "source": "work/research/闪光平原/dialogue.tsv:169",
+    "time": "10:08.25",
+    "speaker": "奖励结算(宝箱#4)",
+    "text": "你得到：[图标]赠品.新手锻造宝石",
+    "frame": "frames/ev_10m08s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1170",
+    "source": "work/research/闪光平原/dialogue.tsv:170",
+    "time": "10:08.75",
+    "speaker": "系统提示(宝箱#4)",
+    "text": "本地区总共有 13 个宝箱，你已经找到了其中的 4 个",
+    "frame": "frames/ev_10m08s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1171",
+    "source": "work/research/闪光平原/dialogue.tsv:171",
+    "time": "10:12.75",
+    "speaker": "系统提示(锻造确认)",
+    "text": "四品.黑曜剑(10) 锻造的成功几率是 100%，失败后装备将损坏。请问是否确定要开始锻造？",
+    "frame": "frames/ev_10m12s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1172",
+    "source": "work/research/闪光平原/dialogue.tsv:172",
+    "time": "10:17.75",
+    "speaker": "系统结算(黑曜剑+1)",
+    "text": "锻造成功！装备锻造等级加 1。攻击增加 10。该装备当前属性如下：可用的潜力：1。攻击：+109 / 锻造等级：+1 ★ / 继续锻造的成功几率是 100%。",
+    "frame": "frames/ev_10m17s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1173",
+    "source": "work/research/闪光平原/dialogue.tsv:173",
+    "time": "10:21.25",
+    "speaker": "系统结算(黑曜剑+2)",
+    "text": "锻造成功！装备锻造等级加 1。攻击增加 23。该装备当前属性如下：可用的潜力：4。攻击：+122 / 锻造等级：+2 ★★ / 继续锻造的成功几率是 100%。",
+    "frame": "frames/ev_10m21s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1174",
+    "source": "work/research/闪光平原/dialogue.tsv:174",
+    "time": "10:24.92",
+    "speaker": "系统结算(黑曜剑+3)",
+    "text": "锻造成功！装备锻造等级加 1。攻击增加 32。该装备当前属性如下：可用的潜力：10。攻击：+131 / 锻造等级：+3 ★★★ / 继续锻造的成功几率是 100%。",
+    "frame": "frames/ev_10m24s_92.png",
+    "status": "确认"
+  },
+  {
+    "id": "1175",
+    "source": "work/research/闪光平原/dialogue.tsv:175",
+    "time": "10:28.75",
+    "speaker": "系统结算(黑曜剑+4)",
+    "text": "锻造成功！装备锻造等级加 1。攻击增加 47。该装备当前属性如下：可用的潜力：18。攻击：+146 / 锻造等级：+4 ★★★★ / 继续锻造的成功几率是 95%。",
+    "frame": "frames/ev_10m28s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1176",
+    "source": "work/research/闪光平原/dialogue.tsv:176",
+    "time": "10:32.42",
+    "speaker": "系统结算(黑曜剑+5)",
+    "text": "锻造成功！装备锻造等级加 1。攻击增加 58。该装备当前属性如下：可用的潜力：28。攻击：+157 / 锻造等级：+5 ★★★★★ / 继续锻造的成功几率是 89%。",
+    "frame": "frames/ev_10m32s_42.png",
+    "status": "确认"
+  },
+  {
+    "id": "1177",
+    "source": "work/research/闪光平原/dialogue.tsv:177",
+    "time": "10:36.25",
+    "speaker": "系统结算(黑曜剑+6)",
+    "text": "锻造成功！装备锻造等级加 1。攻击增加 70。该装备当前属性如下：可用的潜力：41。攻击：+169 / 锻造等级：+6 ★★★★★★ / 继续锻造的成功几率是 83%。",
+    "frame": "frames/ev_10m36s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1178",
+    "source": "work/research/闪光平原/dialogue.tsv:178",
+    "time": "10:51.00",
+    "speaker": "系统提示(锻造确认)",
+    "text": "三品.闪光剑 +3 (1) 锻造的成功几率是 100%，失败后装备将损坏。请问是否确定要开始锻造？",
+    "frame": "frames/ev_10m51s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1179",
+    "source": "work/research/闪光平原/dialogue.tsv:179",
+    "time": "10:54.75",
+    "speaker": "系统结算(闪光剑+4)",
+    "text": "锻造成功！装备锻造等级加 1。攻击增加 28。该装备当前属性如下：可用的潜力：4。攻击：+70 / 锻造等级：+4 ★★★★ / 继续锻造的成功几率是 100%。",
+    "frame": "frames/ev_10m54s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1180",
+    "source": "work/research/闪光平原/dialogue.tsv:180",
+    "time": "10:58.75",
+    "speaker": "系统结算(闪光剑+5)",
+    "text": "锻造成功！装备锻造等级加 1。攻击增加 35。该装备当前属性如下：可用的潜力：7。攻击：+77 / 锻造等级：+5 ★★★★★",
+    "frame": "frames/ev_10m58s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1181",
+    "source": "work/research/闪光平原/dialogue.tsv:181",
+    "time": "11:11.85",
+    "speaker": "系统提示(宝箱#5)",
+    "text": "你打开了宝箱，里面居然有整整1000银币，简直要被亮闪闪的银币迷花了眼。",
+    "frame": "frames/ev_11m11s_85.png",
+    "status": "确认"
+  },
+  {
+    "id": "1182",
+    "source": "work/research/闪光平原/dialogue.tsv:182",
+    "time": "11:12.75",
+    "speaker": "系统提示(宝箱#5)",
+    "text": "本地区总共有 13 个宝箱，你已经找到了其中的 5 个",
+    "frame": "frames/ev_11m12s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1183",
+    "source": "work/research/闪光平原/dialogue.tsv:183",
+    "time": "11:13.25",
+    "speaker": "奖励结算(宝箱#5)",
+    "text": "你得到了 1000 银币 / 你得到：[图标]神秘精灵宝箱",
+    "frame": "frames/ev_11m13s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1184",
+    "source": "work/research/闪光平原/dialogue.tsv:184",
+    "time": "11:19.50",
+    "speaker": "训练师.阿尔",
+    "text": "五彩郁金香都收集齐了么？请按 91 查看任务，用任务带的飞行引导到怪区战斗收集任务道具。◇五彩郁金香 √(3/3)",
+    "frame": "frames/ev_11m19s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1185",
+    "source": "work/research/闪光平原/dialogue.tsv:185",
+    "time": "11:20.25",
+    "speaker": "李白100",
+    "text": "呼呼，郁金香都采集好了，这下可以开始我们的训练了吧。",
+    "frame": "frames/ev_11m20s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1186",
+    "source": "work/research/闪光平原/dialogue.tsv:186",
+    "time": "11:20.93",
+    "speaker": "训练师.阿尔",
+    "text": "光有郁金香还不行啊，要挽回爱人的心，我得把美丽的花瓣做成五彩花环，然后佩戴在彩儿如玉般的粉颈上……",
+    "frame": "frames/ev_11m20s_93.png",
+    "status": "确认"
+  },
+  {
+    "id": "1187",
+    "source": "work/research/闪光平原/dialogue.tsv:187",
+    "time": "11:21.33",
+    "speaker": "李白100",
+    "text": "行了你，我鸡皮疙瘩都掉了一地了，反正我花都拿来了，现在应该你实现对我的承诺了！",
+    "frame": "frames/ev_11m21s_33.png",
+    "status": "确认"
+  },
+  {
+    "id": "1188",
+    "source": "work/research/闪光平原/dialogue.tsv:188",
+    "time": "11:22.00",
+    "speaker": "训练师.阿尔",
+    "text": "我尚需要休息，不如帮人帮到底，去商业区找花匠.糖糖制成花环送给彩儿好吗？",
+    "frame": "frames/ev_11m22s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1189",
+    "source": "work/research/闪光平原/dialogue.tsv:189",
+    "time": "11:22.75",
+    "speaker": "李白100",
+    "text": "嗯……行吧，不然还能怎么办呢，谁让我摊上这码子事呢……",
+    "frame": "frames/ev_11m22s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1190",
+    "source": "work/research/闪光平原/dialogue.tsv:190",
+    "time": "11:23.75",
+    "speaker": "任务提示(海神与混沌3/6-2)",
+    "text": "前往商业区找花匠.糖糖谈谈。利用任务的飞行坐标飞过去会比较快捷！任务等级：1 / 奖励经验：根据等级计算 / 奖励银币：284 / 本任务共4步，当前做到第2步",
+    "frame": "frames/ev_11m23s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1191",
+    "source": "work/research/闪光平原/dialogue.tsv:191",
+    "time": "11:24.50",
+    "speaker": "区域地图简介(闪光平原-商业区)",
+    "text": "人头涌动的商业区，你可以在这里买到任何你想要的货物。",
+    "frame": "frames/ev_11m24s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1192",
+    "source": "work/research/闪光平原/dialogue.tsv:192",
+    "time": "11:28.50",
+    "speaker": "李白100",
+    "text": "你好，请将我把这些郁金香花朵加工成五彩花环好吗？",
+    "frame": "frames/ev_11m28s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1193",
+    "source": "work/research/闪光平原/dialogue.tsv:193",
+    "time": "11:29.50",
+    "speaker": "花匠.糖糖",
+    "text": "[微笑]好啊，不过事先说好，我的手工费很昂贵的哦！~",
+    "frame": "frames/ev_11m29s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1194",
+    "source": "work/research/闪光平原/dialogue.tsv:194",
+    "time": "11:30.25",
+    "speaker": "李白100",
+    "text": "很贵？什么概念？",
+    "frame": "frames/ev_11m30s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1195",
+    "source": "work/research/闪光平原/dialogue.tsv:195",
+    "time": "11:30.75",
+    "speaker": "花匠.糖糖",
+    "text": "[心]这可是技术活，说多也不多，也就几千银币而已~",
+    "frame": "frames/ev_11m30s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1196",
+    "source": "work/research/闪光平原/dialogue.tsv:196",
+    "time": "11:31.50",
+    "speaker": "李白100",
+    "text": "天啊！那么贵啊，你记在阿尔的账上吧，这是他要送给他女朋友彩儿的生日礼物。",
+    "frame": "frames/ev_11m31s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1197",
+    "source": "work/research/闪光平原/dialogue.tsv:197",
+    "time": "11:31.93",
+    "speaker": "花匠.糖糖",
+    "text": "原来是阿尔啊，呵呵，没问题，他都是老主顾了，我早就猜到了，他真是个浪漫的家伙啊HOHOHOHO~~~",
+    "frame": "frames/ev_11m31s_93.png",
+    "status": "确认"
+  },
+  {
+    "id": "1198",
+    "source": "work/research/闪光平原/dialogue.tsv:198",
+    "time": "11:32.75",
+    "speaker": "花匠.糖糖",
+    "text": "好了，花环做好了，记得代我向阿尔问好~",
+    "frame": "frames/ev_11m32s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1199",
+    "source": "work/research/闪光平原/dialogue.tsv:199",
+    "time": "11:33.75",
+    "speaker": "奖励结算",
+    "text": "你得到：◇五彩花环",
+    "frame": "frames/ev_11m33s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1200",
+    "source": "work/research/闪光平原/dialogue.tsv:200",
+    "time": "11:34.75",
+    "speaker": "任务提示(海神与混沌3/6-3)",
+    "text": "将五彩花环送给闪耀广场的彩儿。利用任务的飞行坐标飞过去会比较快捷！下一步需要物品 ◇五彩花环 √(1/1) / 任务等级：1 / 奖励经验：根据等级计算 / 奖励银币：284 / 本任务共4步，当前做到第3步",
+    "frame": "frames/ev_11m34s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1201",
+    "source": "work/research/闪光平原/dialogue.tsv:201",
+    "time": "11:36.00",
+    "speaker": "区域地图简介(闪光平原-闪耀广场)",
+    "text": "熙熙攘攘的广场，到处可见异国风情的游客。",
+    "frame": "frames/ev_11m36s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1202",
+    "source": "work/research/闪光平原/dialogue.tsv:202",
+    "time": "11:51.50",
+    "speaker": "彩儿",
+    "text": "嗯？你找我有什么事情吗？ ◇五彩花环 √(1/1)",
+    "frame": "frames/ev_11m51s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1203",
+    "source": "work/research/闪光平原/dialogue.tsv:203",
+    "time": "11:52.25",
+    "speaker": "彩儿",
+    "text": "哇，好美的花环啊~[心]我亲爱的阿尔果然没有变心，我的担心是多余的了。[开心]我好爱你啊，阿尔~~",
+    "frame": "frames/ev_11m52s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1204",
+    "source": "work/research/闪光平原/dialogue.tsv:204",
+    "time": "11:53.00",
+    "speaker": "李白100",
+    "text": "这不是全是我在跑龙套吗？阿尔这个家伙……",
+    "frame": "frames/ev_11m53s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1205",
+    "source": "work/research/闪光平原/dialogue.tsv:205",
+    "time": "11:53.75",
+    "speaker": "彩儿",
+    "text": "[开心]我决定原谅他了，啊~阿尔，我的爱~我迫不及待要扑进你的温暖的怀抱中啊~[心]",
+    "frame": "frames/ev_11m53s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1206",
+    "source": "work/research/闪光平原/dialogue.tsv:206",
+    "time": "11:54.25",
+    "speaker": "任务结算(海神与混沌3/6)",
+    "text": "您得到了 1200 经验值 / 你得到了 284 银币",
+    "frame": "frames/ev_11m54s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1207",
+    "source": "work/research/闪光平原/dialogue.tsv:207",
+    "time": "11:55.00",
+    "speaker": "任务提示(闪光平原主线索引3/6)",
+    "text": "闪耀广场的彩儿戴上五彩花环后好像中毒了，和她谈谈！任务等级：1 / 本任务共6步，当前做到第3步",
+    "frame": "frames/ev_11m55s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1208",
+    "source": "work/research/闪光平原/dialogue.tsv:208",
+    "time": "11:56.50",
+    "speaker": "彩儿",
+    "text": "哈欠！哈欠！！哈欠！！！",
+    "frame": "frames/ev_11m56s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1209",
+    "source": "work/research/闪光平原/dialogue.tsv:209",
+    "time": "11:57.23",
+    "speaker": "彩儿",
+    "text": "哈欠！我好像过敏症复发了。哈欠！你给我的花环是用什么材料做的？[惊恐]哈欠！",
+    "frame": "frames/ev_11m57s_23.png",
+    "status": "确认"
+  },
+  {
+    "id": "1210",
+    "source": "work/research/闪光平原/dialogue.tsv:210",
+    "time": "11:57.75",
+    "speaker": "李白100",
+    "text": "当然是你最喜欢的五彩郁金香啊，这是阿尔点名要我帮他去采的。",
+    "frame": "frames/ev_11m57s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1211",
+    "source": "work/research/闪光平原/dialogue.tsv:211",
+    "time": "11:58.50",
+    "speaker": "彩儿",
+    "text": "（像被蜜蜂蛰了似的把花环丢在了地上）郁…郁金香？！！我曾经告诉过阿尔，我对这种花严重过敏。",
+    "frame": "frames/ev_11m58s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1212",
+    "source": "work/research/闪光平原/dialogue.tsv:212",
+    "time": "11:59.25",
+    "speaker": "彩儿",
+    "text": "[难过]没想到我深爱的阿尔，居然想置我于死地……[难过] 刚说完，彩儿就晕倒了",
+    "frame": "frames/ev_11m59s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1213",
+    "source": "work/research/闪光平原/dialogue.tsv:213",
+    "time": "12:00.00",
+    "speaker": "李白100",
+    "text": "大事不好，得赶快找阿尔去！",
+    "frame": "frames/ev_12m00s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1214",
+    "source": "work/research/闪光平原/dialogue.tsv:214",
+    "time": "12:01.00",
+    "speaker": "任务提示(海神与混沌4/6-1)",
+    "text": "去宠物学校找训练师.阿尔救治因过敏症晕倒的彩儿。任务等级：1 / 奖励经验：根据等级计算 / 奖励银币：152 / 本任务共5步，当前做到第1步",
+    "frame": "frames/ev_12m01s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1215",
+    "source": "work/research/闪光平原/dialogue.tsv:215",
+    "time": "12:07.75",
+    "speaker": "训练师.阿尔",
+    "text": "怎么样，彩儿是不是被这份礼物乐坏了，我记得她最喜欢的是郁金香花了。[心]",
+    "frame": "frames/ev_12m07s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1216",
+    "source": "work/research/闪光平原/dialogue.tsv:216",
+    "time": "12:08.25",
+    "speaker": "李白100",
+    "text": "什么啊，彩儿她对郁金香花严重过敏！！你为什么想要害她？！！",
+    "frame": "frames/ev_12m08s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1217",
+    "source": "work/research/闪光平原/dialogue.tsv:217",
+    "time": "12:08.75",
+    "speaker": "训练师.阿尔",
+    "text": "我怎么可能想害她呢，彩儿她可是我一生的珍爱，是我人生的瑰宝啊……[委屈]",
+    "frame": "frames/ev_12m08s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1218",
+    "source": "work/research/闪光平原/dialogue.tsv:218",
+    "time": "12:09.25",
+    "speaker": "训练师.阿尔",
+    "text": "我不知道怎么向你解释，我记得她所有会过敏的物质，不该是郁金香啊，彩儿怎么样了？",
+    "frame": "frames/ev_12m09s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1219",
+    "source": "work/research/闪光平原/dialogue.tsv:219",
+    "time": "12:09.75",
+    "speaker": "李白100",
+    "text": "她晕倒在广场的草地边，我来就是找你来帮忙的。",
+    "frame": "frames/ev_12m09s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1220",
+    "source": "work/research/闪光平原/dialogue.tsv:220",
+    "time": "12:10.25",
+    "speaker": "训练师.阿尔",
+    "text": "我得赶紧过去救护彩儿，朋友，这件事很蹊跷，快去闪耀广场找牧师.罗伯特先生求助。",
+    "frame": "frames/ev_12m10s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1221",
+    "source": "work/research/闪光平原/dialogue.tsv:221",
+    "time": "12:11.25",
+    "speaker": "任务提示(海神与混沌4/6-2)",
+    "text": "去闪耀广场找 牧师.罗伯特 求助。任务等级：1 / 奖励经验：根据等级计算 / 奖励银币：152 / 本任务共5步，当前做到第2步",
+    "frame": "frames/ev_12m11s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1222",
+    "source": "work/research/闪光平原/dialogue.tsv:222",
+    "time": "12:20.75",
+    "speaker": "牧师.罗伯特",
+    "text": "你好，请问我可以帮你什么吗？",
+    "frame": "frames/ev_12m20s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1223",
+    "source": "work/research/闪光平原/dialogue.tsv:223",
+    "time": "12:21.50",
+    "speaker": "李白100",
+    "text": "我刚刚碰到了一件奇怪的事情，大家都说罗伯特先生知识渊博，无所不知，特来请教您。",
+    "frame": "frames/ev_12m21s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1224",
+    "source": "work/research/闪光平原/dialogue.tsv:224",
+    "time": "12:22.75",
+    "speaker": "牧师.罗伯特",
+    "text": "无所不知倒不敢当，本人对精灵世界倒是有过一定钻研，你不妨说给我听听。",
+    "frame": "frames/ev_12m22s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1225",
+    "source": "work/research/闪光平原/dialogue.tsv:225",
+    "time": "12:23.50",
+    "speaker": "李白100",
+    "text": "（你将刚才的事情一五一十地告诉了牧师先生。）阿尔为什么会出现这种记忆混乱的呢？",
+    "frame": "frames/ev_12m23s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1226",
+    "source": "work/research/闪光平原/dialogue.tsv:226",
+    "time": "12:24.75",
+    "speaker": "牧师.罗伯特",
+    "text": "（沉思片刻）你说的怪事是一种叫混沌小精灵的精灵造成的，他们喜欢篡改人们的记忆，然后在暗处看笑话。",
+    "frame": "frames/ev_12m24s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1227",
+    "source": "work/research/闪光平原/dialogue.tsv:227",
+    "time": "12:27.25",
+    "speaker": "李白100",
+    "text": "那有没有解决的办法，我还需要阿尔帮我训练精灵呢。",
+    "frame": "frames/ev_12m27s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1228",
+    "source": "work/research/闪光平原/dialogue.tsv:228",
+    "time": "12:29.50",
+    "speaker": "牧师.罗伯特",
+    "text": "这个不难，你将我配制的净化圣水喷在阿尔身上，你就能看到这个捣蛋鬼了。",
+    "frame": "frames/ev_12m29s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1229",
+    "source": "work/research/闪光平原/dialogue.tsv:229",
+    "time": "12:31.25",
+    "speaker": "奖励结算",
+    "text": "你得到：◇净化圣水",
+    "frame": "frames/ev_12m31s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1230",
+    "source": "work/research/闪光平原/dialogue.tsv:230",
+    "time": "12:32.65",
+    "speaker": "任务提示(海神与混沌4/6-3)",
+    "text": "找到宠物学校的训练师.阿尔，将净化圣水喷在他的身上。下一步需要物品 ◇净化圣水 √(1/1) / 任务等级：1 / 奖励经验：根据等级计算 / 奖励银币：152 / 本任务共5步，当前做到第3步",
+    "frame": "frames/ev_12m32s_65.png",
+    "status": "确认"
+  },
+  {
+    "id": "1231",
+    "source": "work/research/闪光平原/dialogue.tsv:231",
+    "time": "12:38.75",
+    "speaker": "训练师.阿尔",
+    "text": "不要挡住我的路，我要去看彩儿了！ ◇净化圣水 √(1/1)",
+    "frame": "frames/ev_12m38s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1232",
+    "source": "work/research/闪光平原/dialogue.tsv:232",
+    "time": "12:40.25",
+    "speaker": "旁白",
+    "text": "你将净化圣水一股脑喷在了阿尔的身上。",
+    "frame": "frames/ev_12m40s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1233",
+    "source": "work/research/闪光平原/dialogue.tsv:233",
+    "time": "12:41.25",
+    "speaker": "训练师.阿尔",
+    "text": "彩儿正在住院呢，我现在收拾点洗漱用品，到医院去陪她。[心]",
+    "frame": "frames/ev_12m41s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1234",
+    "source": "work/research/闪光平原/dialogue.tsv:234",
+    "time": "12:44.50",
+    "speaker": "训练师.阿尔",
+    "text": "哈欠！~~~什么东西啊，这么臭！[恶心]",
+    "frame": "frames/ev_12m44s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1235",
+    "source": "work/research/闪光平原/dialogue.tsv:235",
+    "time": "12:45.25",
+    "speaker": "旁白",
+    "text": "一个黑影突然从阿尔的背后串出，又躲进了屋子的角落里。",
+    "frame": "frames/ev_12m45s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1236",
+    "source": "work/research/闪光平原/dialogue.tsv:236",
+    "time": "12:47.00",
+    "speaker": "训练师.阿尔",
+    "text": "我刚好像看到什么东西一闪而过？！",
+    "frame": "frames/ev_12m47s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1237",
+    "source": "work/research/闪光平原/dialogue.tsv:237",
+    "time": "12:47.75",
+    "speaker": "李白100",
+    "text": "[汗]我也看见了……",
+    "frame": "frames/ev_12m47s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1238",
+    "source": "work/research/闪光平原/dialogue.tsv:238",
+    "time": "12:48.80",
+    "speaker": "任务提示(海神与混沌4/6-4)",
+    "text": "往上走，打败阿尔的房间里的混沌精灵，并回到宠物学校的阿尔处。下一步需要击败 混沌精灵1个 已击败0个 / 任务等级：1 / 奖励经验：根据等级计算 / 奖励银币：152 / 本任务共5步，当前做到第4步",
+    "frame": "frames/ev_12m48s_80.png",
+    "status": "确认"
+  },
+  {
+    "id": "1239",
+    "source": "work/research/闪光平原/dialogue.tsv:239",
+    "time": "13:01.00",
+    "speaker": "混沌精灵(战斗气泡)",
+    "text": "失忆了，失忆了~",
+    "frame": "frames/ev_13m01s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1240",
+    "source": "work/research/闪光平原/dialogue.tsv:240",
+    "time": "13:05.80",
+    "speaker": "宠物升级",
+    "text": "恭喜你的宠物升到 4 级 / 攻击增加：3 / 速度增加：1 / 法力增加：1 / 防御增加：4 / 最大生命增加：32 / 亲密度增加：30",
+    "frame": "frames/ev_13m05s_80.png",
+    "status": "确认"
+  },
+  {
+    "id": "1241",
+    "source": "work/research/闪光平原/dialogue.tsv:241",
+    "time": "13:06.75",
+    "speaker": "战斗结算(混沌精灵)",
+    "text": "你得到 11 经验 / 你的宠物得到 13 经验 / 你得到：[图标]财宝.浩沙石",
+    "frame": "frames/ev_13m06s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1242",
+    "source": "work/research/闪光平原/dialogue.tsv:242",
+    "time": "13:07.50",
+    "speaker": "任务进度",
+    "text": "主线任务海神与混沌(4/6)：需要击败混沌精灵：1/1",
+    "frame": "frames/ev_13m07s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1243",
+    "source": "work/research/闪光平原/dialogue.tsv:243",
+    "time": "13:11.75",
+    "speaker": "训练师.阿尔",
+    "text": "混沌精灵在上面的房间里，往上走就能看到它了。需要击败1个混沌精灵，已击败1个",
+    "frame": "frames/ev_13m11s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1244",
+    "source": "work/research/闪光平原/dialogue.tsv:244",
+    "time": "13:12.25",
+    "speaker": "李白100",
+    "text": "那只小精灵被我打败跑掉了。",
+    "frame": "frames/ev_13m12s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1245",
+    "source": "work/research/闪光平原/dialogue.tsv:245",
+    "time": "13:12.75",
+    "speaker": "训练师.阿尔",
+    "text": "[惊讶]原来是混沌精灵在搞鬼啊，这小家伙可把我害苦了。",
+    "frame": "frames/ev_13m12s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1246",
+    "source": "work/research/闪光平原/dialogue.tsv:246",
+    "time": "13:13.25",
+    "speaker": "李白100",
+    "text": "你也知道这种精灵吗？！",
+    "frame": "frames/ev_13m13s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1247",
+    "source": "work/research/闪光平原/dialogue.tsv:247",
+    "time": "13:14.00",
+    "speaker": "训练师.阿尔",
+    "text": "这是一种很稀少的古老精灵，喜欢篡改人的记忆。有着强大的魔力。刚才它只是和你玩玩，并不是真正想和你战斗。",
+    "frame": "frames/ev_13m14s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1248",
+    "source": "work/research/闪光平原/dialogue.tsv:248",
+    "time": "13:14.75",
+    "speaker": "任务结算(海神与混沌4/6)",
+    "text": "您得到了 800 经验值 / 你得到了 152 银币",
+    "frame": "frames/ev_13m14s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1249",
+    "source": "work/research/闪光平原/dialogue.tsv:249",
+    "time": "13:15.75",
+    "speaker": "任务提示(闪光平原主线索引4/6)",
+    "text": "宠物学校的训练师.阿尔好像发现了点什么，和他谈谈吧！任务等级：1 / 本任务共6步，当前做到第4步",
+    "frame": "frames/ev_13m15s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1250",
+    "source": "work/research/闪光平原/dialogue.tsv:250",
+    "time": "13:18.75",
+    "speaker": "训练师.阿尔",
+    "text": "前不久在古书上正好看到混沌精灵的传说，让我来给你讲讲吧。",
+    "frame": "frames/ev_13m18s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1251",
+    "source": "work/research/闪光平原/dialogue.tsv:251",
+    "time": "13:19.25",
+    "speaker": "训练师.阿尔",
+    "text": "混沌精灵最初的主人是一位被大海吞噬的少女，它十分想念主人，每天都会变成主人的形态，在海边等候主人的归来。",
+    "frame": "frames/ev_13m19s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1252",
+    "source": "work/research/闪光平原/dialogue.tsv:252",
+    "time": "13:19.75",
+    "speaker": "李白100",
+    "text": "好像是个很感人的故事——",
+    "frame": "frames/ev_13m19s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1253",
+    "source": "work/research/闪光平原/dialogue.tsv:253",
+    "time": "13:20.50",
+    "speaker": "训练师.阿尔",
+    "text": "这种精灵有着无穷的潜在魔力，要是能将他它作为召唤精灵，想必是非常强大了。",
+    "frame": "frames/ev_13m20s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1254",
+    "source": "work/research/闪光平原/dialogue.tsv:254",
+    "time": "13:21.03",
+    "speaker": "李白100",
+    "text": "嗯，我现在的精灵魔力微弱，如果能和混沌精灵达成契约的话，或许能赢得武林大会。",
+    "frame": "frames/ev_13m21s_03.png",
+    "status": "确认"
+  },
+  {
+    "id": "1255",
+    "source": "work/research/闪光平原/dialogue.tsv:255",
+    "time": "13:21.35",
+    "speaker": "训练师.阿尔",
+    "text": "那是肯定地~",
+    "frame": "frames/ev_13m21s_35.png",
+    "status": "确认"
+  },
+  {
+    "id": "1256",
+    "source": "work/research/闪光平原/dialogue.tsv:256",
+    "time": "13:22.25",
+    "speaker": "李白100",
+    "text": "嗯，那我现在就去说服它。",
+    "frame": "frames/ev_13m22s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1257",
+    "source": "work/research/闪光平原/dialogue.tsv:257",
+    "time": "13:23.25",
+    "speaker": "任务提示(海神与混沌5/6-1)",
+    "text": "前往闪光海岸寻找变化为少女的混沌精灵谈谈。利用任务的飞行坐标飞过去会比较快捷！任务等级：1 / 奖励经验：根据等级计算 / 奖励银币：324 / 本任务共5步，当前做到第1步",
+    "frame": "frames/ev_13m23s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1258",
+    "source": "work/research/闪光平原/dialogue.tsv:258",
+    "time": "13:25.50",
+    "speaker": "区域地图简介(闪光平原-闪光海岸)",
+    "text": "听着阵阵的涛声，迎面吹来咸咸的海风，真是惬意。",
+    "frame": "frames/ev_13m25s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1259",
+    "source": "work/research/闪光平原/dialogue.tsv:259",
+    "time": "13:46.25",
+    "speaker": "系统提示(宝箱#6)",
+    "text": "为了表示对宝箱的尊重，你将里面的宝物搜刮一空，你得到了记忆之笛。",
+    "frame": "frames/ev_13m46s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1260",
+    "source": "work/research/闪光平原/dialogue.tsv:260",
+    "time": "13:47.35",
+    "speaker": "系统提示(宝箱#6)",
+    "text": "本地区总共有 13 个宝箱，你已经找到了其中的 6 个",
+    "frame": "frames/ev_13m47s_35.png",
+    "status": "确认"
+  },
+  {
+    "id": "1261",
+    "source": "work/research/闪光平原/dialogue.tsv:261",
+    "time": "13:50.75",
+    "speaker": "系统提示(记忆之笛)",
+    "text": "你的记忆力提升了，现在你可以同时掌握的配方数量为：11 种。",
+    "frame": "frames/ev_13m50s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1262",
+    "source": "work/research/闪光平原/dialogue.tsv:262",
+    "time": "13:55.25",
+    "speaker": "少女",
+    "text": "你要听我讲故事吗？",
+    "frame": "frames/ev_13m55s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1263",
+    "source": "work/research/闪光平原/dialogue.tsv:263",
+    "time": "13:55.75",
+    "speaker": "李白100",
+    "text": "我听说你天天守在海边，碰到人就和他讲一个古老的故事，对吗？",
+    "frame": "frames/ev_13m55s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1264",
+    "source": "work/research/闪光平原/dialogue.tsv:264",
+    "time": "13:56.25",
+    "speaker": "少女",
+    "text": "呵呵，你既然知道我是谁，那就请便吧~[微笑]",
+    "frame": "frames/ev_13m56s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1265",
+    "source": "work/research/闪光平原/dialogue.tsv:265",
+    "time": "13:57.00",
+    "speaker": "李白100",
+    "text": "我需要你的帮助。桃子是我最重要的人，我需要你的力量帮我赢得武林大会，获得能复活桃子的[玉]神玉。你能帮我吗？",
+    "frame": "frames/ev_13m57s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1266",
+    "source": "work/research/闪光平原/dialogue.tsv:266",
+    "time": "13:58.25",
+    "speaker": "少女",
+    "text": "可是我还需要等候我的主人。",
+    "frame": "frames/ev_13m58s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1267",
+    "source": "work/research/闪光平原/dialogue.tsv:267",
+    "time": "13:58.75",
+    "speaker": "李白100",
+    "text": "可是你在这里已经等了几百年了，也许你的主人早就死去了。",
+    "frame": "frames/ev_13m58s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1268",
+    "source": "work/research/闪光平原/dialogue.tsv:268",
+    "time": "14:00.00",
+    "speaker": "少女",
+    "text": "不会的，我的主人苏菲早晚会和她的爱人一起回来见我的。",
+    "frame": "frames/ev_14m00s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1269",
+    "source": "work/research/闪光平原/dialogue.tsv:269",
+    "time": "14:00.75",
+    "speaker": "李白100",
+    "text": "看来只有到海底去找海之精灵询问混沌精灵的主人的下落，让混沌精灵知道真相。",
+    "frame": "frames/ev_14m00s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1270",
+    "source": "work/research/闪光平原/dialogue.tsv:270",
+    "time": "14:02.80",
+    "speaker": "任务提示(海神与混沌5/6-2)",
+    "text": "前往海道，找海精灵.丫丫探寻真相。闪光海岸往下走就是海道了。任务等级：1 / 奖励经验：根据等级计算 / 奖励银币：324 / 本任务共5步，当前做到第2步",
+    "frame": "frames/ev_14m02s_80.png",
+    "status": "确认"
+  },
+  {
+    "id": "1271",
+    "source": "work/research/闪光平原/dialogue.tsv:271",
+    "time": "14:11.50",
+    "speaker": "海精灵丫丫",
+    "text": "救命呀，救命呀！！~[大哭]",
+    "frame": "frames/ev_14m11s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1272",
+    "source": "work/research/闪光平原/dialogue.tsv:272",
+    "time": "14:13.85",
+    "speaker": "海牛",
+    "text": "使劲喊吧，用力喊吧，喊破嗓子也不会有人来搭救你的，海精灵一族已经被我们海牛大军打败了，哈哈！",
+    "frame": "frames/ev_14m13s_85.png",
+    "status": "确认"
+  },
+  {
+    "id": "1273",
+    "source": "work/research/闪光平原/dialogue.tsv:273",
+    "time": "14:15.75",
+    "speaker": "海精灵丫丫",
+    "text": "你们这些强盗，不好好治理自己的领地，跑来我们海精灵的领地来做什么，可恶！[生气]",
+    "frame": "frames/ev_14m15s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1274",
+    "source": "work/research/闪光平原/dialogue.tsv:274",
+    "time": "14:17.00",
+    "speaker": "海牛",
+    "text": "……说起来，我们就是喜欢占领别人的领地嘛，这是我们的天性。乖乖地过来——",
+    "frame": "frames/ev_14m17s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1275",
+    "source": "work/research/闪光平原/dialogue.tsv:275",
+    "time": "14:18.00",
+    "speaker": "海神.苏菲",
+    "text": "丫丫，躲到我身后去，海牛我来对付。",
+    "frame": "frames/ev_14m18s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1276",
+    "source": "work/research/闪光平原/dialogue.tsv:276",
+    "time": "14:20.80",
+    "speaker": "海神.苏菲",
+    "text": "冰焰招来！！——",
+    "frame": "frames/ev_14m20s_80.png",
+    "status": "确认"
+  },
+  {
+    "id": "1277",
+    "source": "work/research/闪光平原/dialogue.tsv:277",
+    "time": "14:24.75",
+    "speaker": "海精灵丫丫",
+    "text": "苏菲大人好帅呀~！",
+    "frame": "frames/ev_14m24s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1278",
+    "source": "work/research/闪光平原/dialogue.tsv:278",
+    "time": "14:26.25",
+    "speaker": "海神.苏菲",
+    "text": "丫丫你不要到处乱晃了，这里很危险，赶紧回精灵大厅吧！",
+    "frame": "frames/ev_14m26s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1279",
+    "source": "work/research/闪光平原/dialogue.tsv:279",
+    "time": "14:30.75",
+    "speaker": "系统提示",
+    "text": "与左边的海精灵丫丫谈谈。",
+    "frame": "frames/ev_14m30s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1280",
+    "source": "work/research/闪光平原/dialogue.tsv:280",
+    "time": "14:31.75",
+    "speaker": "系统横幅",
+    "text": "剧情动画【海牛的侵袭】播放完毕。",
+    "frame": "frames/ev_14m31s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1281",
+    "source": "work/research/闪光平原/dialogue.tsv:281",
+    "time": "14:33.75",
+    "speaker": "李白100",
+    "text": "看你长着长长的嘴巴，想必是海精灵吧[微笑]？",
+    "frame": "frames/ev_14m33s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1282",
+    "source": "work/research/闪光平原/dialogue.tsv:282",
+    "time": "14:35.00",
+    "speaker": "海精灵丫丫",
+    "text": "[心]长嘴巴怎么啦！难道不性感吗？！对了，你跑到这种危险的地方来做啥？",
+    "frame": "frames/ev_14m35s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1283",
+    "source": "work/research/闪光平原/dialogue.tsv:283",
+    "time": "14:38.00",
+    "speaker": "李白100",
+    "text": "我是来打听一个叫苏菲的姑娘的下落，几百年前的事情了。",
+    "frame": "frames/ev_14m38s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1284",
+    "source": "work/research/闪光平原/dialogue.tsv:284",
+    "time": "14:40.00",
+    "speaker": "海精灵丫丫",
+    "text": "几百年对我们来说并不是很久远了，我倒认识一位叫苏菲的海神。不过不知道是不是你说的那个苏菲。",
+    "frame": "frames/ev_14m40s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1285",
+    "source": "work/research/闪光平原/dialogue.tsv:285",
+    "time": "14:44.00",
+    "speaker": "李白100",
+    "text": "可能就是她，请告诉我怎么找到苏菲吧。",
+    "frame": "frames/ev_14m44s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1286",
+    "source": "work/research/闪光平原/dialogue.tsv:286",
+    "time": "14:45.25",
+    "speaker": "海精灵丫丫",
+    "text": "她就在前面的精灵大厅里，不过最近海道很不安全哦。",
+    "frame": "frames/ev_14m45s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1287",
+    "source": "work/research/闪光平原/dialogue.tsv:287",
+    "time": "14:46.80",
+    "speaker": "任务提示(海神与混沌5/6-3)",
+    "text": "前往精灵大厅询问海神.苏菲。任务等级：1 / 奖励经验：根据等级计算 / 奖励银币：324 / 本任务共5步，当前做到第3步",
+    "frame": "frames/ev_14m46s_80.png",
+    "status": "确认"
+  },
+  {
+    "id": "1288",
+    "source": "work/research/闪光平原/dialogue.tsv:288",
+    "time": "14:50.50",
+    "speaker": "海道野生蜗牛怪(战斗气泡)",
+    "text": "不准说我像蜗牛~",
+    "frame": "frames/ev_14m50s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1289",
+    "source": "work/research/闪光平原/dialogue.tsv:289",
+    "time": "14:53.25",
+    "speaker": "战斗结算(海道暗怪)",
+    "text": "你得到 10 经验 / 你的宠物得到 12 经验",
+    "frame": "frames/ev_14m53s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1290",
+    "source": "work/research/闪光平原/dialogue.tsv:290",
+    "time": "15:00.75",
+    "speaker": "海神.苏菲",
+    "text": "人类？很久没见到这种生物了，感觉是那么熟悉和陌生啊……",
+    "frame": "frames/ev_15m00s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1291",
+    "source": "work/research/闪光平原/dialogue.tsv:291",
+    "time": "15:02.00",
+    "speaker": "李白100",
+    "text": "请问你是不是苏菲？",
+    "frame": "frames/ev_15m02s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1292",
+    "source": "work/research/闪光平原/dialogue.tsv:292",
+    "time": "15:02.75",
+    "speaker": "海神.苏菲",
+    "text": "是的，这是我们海精灵的禁地，特别冒险来找我？",
+    "frame": "frames/ev_15m02s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1293",
+    "source": "work/research/闪光平原/dialogue.tsv:293",
+    "time": "15:03.50",
+    "speaker": "李白100",
+    "text": "没错，我有很重要的事情找你！",
+    "frame": "frames/ev_15m03s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1294",
+    "source": "work/research/闪光平原/dialogue.tsv:294",
+    "time": "15:04.25",
+    "speaker": "海神.苏菲",
+    "text": "不要说话，你来的正好，先帮我办点事情吧。然后再和我讲你的事情。",
+    "frame": "frames/ev_15m04s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1295",
+    "source": "work/research/闪光平原/dialogue.tsv:295",
+    "time": "15:05.25",
+    "speaker": "李白100",
+    "text": "[汗]………………",
+    "frame": "frames/ev_15m05s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1296",
+    "source": "work/research/闪光平原/dialogue.tsv:296",
+    "time": "15:06.00",
+    "speaker": "海神.苏菲",
+    "text": "我们海神是不能上岸的，我现在急需4束鹅黄草做伤药，最近很多精灵受伤，药材短缺，这种药草通常长在沼泽地里。",
+    "frame": "frames/ev_15m06s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1297",
+    "source": "work/research/闪光平原/dialogue.tsv:297",
+    "time": "15:08.30",
+    "speaker": "任务提示(海神与混沌5/6-4)",
+    "text": "前往沼泽地与尘泥精灵战斗，收集4个鹅黄草交给精灵大厅的海神.苏菲。用任务飞行引导飞地图会很方便。下一步需要物品 ◇鹅黄草(现有0/需要4) / 任务等级：1 / 奖励经验：根据等级计算 / 奖励银币：324 / 本任务共5步，当前做到第4步",
+    "frame": "frames/ev_15m08s_30.png",
+    "status": "确认"
+  },
+  {
+    "id": "1298",
+    "source": "work/research/闪光平原/dialogue.tsv:298",
+    "time": "15:14.25",
+    "speaker": "系统提示(宝箱#7)",
+    "text": "你打开了宝箱，里面有一颗奇异果，你将它吃下后觉得自己变更好看了。你获得经验200。",
+    "frame": "frames/ev_15m14s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1299",
+    "source": "work/research/闪光平原/dialogue.tsv:299",
+    "time": "15:15.25",
+    "speaker": "系统提示(宝箱#7)",
+    "text": "本地区总共有 13 个宝箱，你已经找到了其中的 7 个",
+    "frame": "frames/ev_15m15s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1300",
+    "source": "work/research/闪光平原/dialogue.tsv:300",
+    "time": "15:20.25",
+    "speaker": "海神.菲尔德",
+    "text": "最近海精灵的区域老是不安宁。",
+    "frame": "frames/ev_15m20s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1301",
+    "source": "work/research/闪光平原/dialogue.tsv:301",
+    "time": "15:20.75",
+    "speaker": "海神.菲尔德",
+    "text": "最近海牛们一族看中了海精灵的领地，妄想把我们的领地变为他们的栖息地，去教训它们吧！",
+    "frame": "frames/ev_15m20s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1302",
+    "source": "work/research/闪光平原/dialogue.tsv:302",
+    "time": "15:21.80",
+    "speaker": "任务提示(海牛的侵袭)",
+    "text": "前去海道收拾6只海牛，并回到精灵大厅的海神.菲尔德处。下一步需要击败 海牛6个 已击败0个 / 任务等级：7 / 奖励经验：560 / 本任务共2步，当前做到第1步",
+    "frame": "frames/ev_15m21s_80.png",
+    "status": "确认"
+  },
+  {
+    "id": "1303",
+    "source": "work/research/闪光平原/dialogue.tsv:303",
+    "time": "15:28.75",
+    "speaker": "区域地图简介(闪光平原-精灵大厅)",
+    "text": "海底精灵的集会所。",
+    "frame": "frames/ev_15m28s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1304",
+    "source": "work/research/闪光平原/dialogue.tsv:304",
+    "time": "15:31.25",
+    "speaker": "区域地图简介(闪光平原-阿尔的房间)",
+    "text": "精灵训练师.阿尔用来休息的房间。",
+    "frame": "frames/ev_15m31s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1305",
+    "source": "work/research/闪光平原/dialogue.tsv:305",
+    "time": "15:32.75",
+    "speaker": "区域地图简介(闪光平原-比武区)",
+    "text": "武林大会的比赛地点。",
+    "frame": "frames/ev_15m32s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1306",
+    "source": "work/research/闪光平原/dialogue.tsv:306",
+    "time": "15:33.25",
+    "speaker": "区域地图简介(闪光平原-报名区)",
+    "text": "武林大会的报名地点。",
+    "frame": "frames/ev_15m33s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1307",
+    "source": "work/research/闪光平原/dialogue.tsv:307",
+    "time": "15:42.75",
+    "speaker": "镇长.西斯",
+    "text": "糟…糟…糟…糟糕了！！[惊恐]我的怀…怀…怀…怀表丢…丢了！",
+    "frame": "frames/ev_15m42s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1308",
+    "source": "work/research/闪光平原/dialogue.tsv:308",
+    "time": "15:43.20",
+    "speaker": "镇长.西斯",
+    "text": "那块怀……表是祖祖辈辈传下来的传……传……传……传家之宝。",
+    "frame": "frames/ev_15m43s_20.png",
+    "status": "确认"
+  },
+  {
+    "id": "1309",
+    "source": "work/research/闪光平原/dialogue.tsv:309",
+    "time": "15:43.53",
+    "speaker": "李白100",
+    "text": "不要急慢慢讲。",
+    "frame": "frames/ev_15m43s_53.png",
+    "status": "确认"
+  },
+  {
+    "id": "1310",
+    "source": "work/research/闪光平原/dialogue.tsv:310",
+    "time": "15:43.93",
+    "speaker": "镇长.西斯",
+    "text": "我一心忙着接……接待游客，我居然把珍贵的怀表弄…弄…弄丢了，你能帮我找找吗？",
+    "frame": "frames/ev_15m43s_93.png",
+    "status": "确认"
+  },
+  {
+    "id": "1311",
+    "source": "work/research/闪光平原/dialogue.tsv:311",
+    "time": "15:44.80",
+    "speaker": "任务提示(西斯的怀表1/3)",
+    "text": "从广场往南走，到闪光南路附近到处找找，看看有没有谁拾到了西斯的怀表。任务等级：5 / 奖励经验：180 / 奖励银币：105 / 本任务共3步，当前做到第1步",
+    "frame": "frames/ev_15m44s_80.png",
+    "status": "确认"
+  },
+  {
+    "id": "1312",
+    "source": "work/research/闪光平原/dialogue.tsv:312",
+    "time": "15:50.25",
+    "speaker": "系统提示(牧师.罗伯特)",
+    "text": "你需要到达 30 级才能接下这个任务，目前你的等级是10级",
+    "frame": "frames/ev_15m50s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1313",
+    "source": "work/research/闪光平原/dialogue.tsv:313",
+    "time": "16:06.50",
+    "speaker": "系统提示(宝箱#8)",
+    "text": "为了表示对宝箱的尊重，你将里面的宝物搜刮一空，你得到了一堆可以用来卖钱的财宝。",
+    "frame": "frames/ev_16m06s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1314",
+    "source": "work/research/闪光平原/dialogue.tsv:314",
+    "time": "16:06.90",
+    "speaker": "系统提示(宝箱#8)",
+    "text": "[叹号]财宝可以卖给商人们，他们会高价收购的。[笑]",
+    "frame": "frames/ev_16m06s_90.png",
+    "status": "确认"
+  },
+  {
+    "id": "1315",
+    "source": "work/research/闪光平原/dialogue.tsv:315",
+    "time": "16:07.50",
+    "speaker": "奖励结算(宝箱#8)",
+    "text": "你得到：[20]财宝.紫水晶 / 你得到：[20]财宝.祖母绿",
+    "frame": "frames/ev_16m07s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1316",
+    "source": "work/research/闪光平原/dialogue.tsv:316",
+    "time": "16:08.20",
+    "speaker": "系统提示(宝箱#8)",
+    "text": "本地区总共有 13 个宝箱，你已经找到了其中的 8 个",
+    "frame": "frames/ev_16m08s_20.png",
+    "status": "确认"
+  },
+  {
+    "id": "1317",
+    "source": "work/research/闪光平原/dialogue.tsv:317",
+    "time": "16:25.00",
+    "speaker": "系统说明(比武冠军宠幻境寻宝)",
+    "text": "精灵使者经常会回到精灵幻境中去，听说那里有着数不尽的宝物。不过它只喜欢和比武大会冠军宠一起回到幻境。[i]可将比武大会冠军宠交付给精灵使者，之后每天可领取一次高额财宝。每交1只冠军宠可免费领取1次元宝道具哦。",
+    "frame": "frames/ev_16m25s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1318",
+    "source": "work/research/闪光平原/dialogue.tsv:318",
+    "time": "16:55.00",
+    "speaker": "系统说明(今天宠物找到了什么)",
+    "text": "你现在的寻宝积分为 0，你要先交付冠军宠去寻宝，宠物给你找到的宝物哦，每交付一只冠军宠，寻宝积分会增加1000，每天寻找一次宝藏消耗50点积分。你每多交付1只冠军宠，可以免费领取一次元宝道具哦。",
+    "frame": "frames/ev_16m55s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1319",
+    "source": "work/research/闪光平原/dialogue.tsv:319",
+    "time": "17:15.00",
+    "speaker": "系统说明(积分换元宝奖励说明)",
+    "text": "你每交付1只冠军宠，可以获得1000总积分。每当总积分达到一定数量，你都可以找精灵使者领取一次元宝道具。1000分：魂品.宠物进化书*2；2000分：里世界潜力1000*2；3000分：精灵腰包*2；4000分：宠物启魂书；5000分：宠物 A 级主动技 兑换券*6；6000分：轻锻宝石*20；7000分：宠物 S 级主动技兑换券*3；8000分：精炼宝石*20；9000分：大活力无双饮料*2；全服第一个到达10000分：天空套装（唯一）",
+    "frame": "frames/ev_17m15s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1320",
+    "source": "work/research/闪光平原/dialogue.tsv:320",
+    "time": "17:57.75",
+    "speaker": "精灵使者",
+    "text": "有好礼送哦，快来抢啊！",
+    "frame": "frames/ev_17m57s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1321",
+    "source": "work/research/闪光平原/dialogue.tsv:321",
+    "time": "17:58.50",
+    "speaker": "精灵使者",
+    "text": "我是会穿越的啊！在你的旅途中会一直遇到我！碰到我说明你就会走运哦～",
+    "frame": "frames/ev_17m58s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1322",
+    "source": "work/research/闪光平原/dialogue.tsv:322",
+    "time": "17:59.25",
+    "speaker": "精灵使者",
+    "text": "妹妹，日后在其他地方见到我时，也要撞我，因为我是可以给你惊喜的精灵使者！",
+    "frame": "frames/ev_17m59s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1323",
+    "source": "work/research/闪光平原/dialogue.tsv:323",
+    "time": "18:00.00",
+    "speaker": "系统提示",
+    "text": "精灵使者是《口袋精灵》的活动大使，只要它出现，就会有惊喜哦。",
+    "frame": "frames/ev_18m00s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1324",
+    "source": "work/research/闪光平原/dialogue.tsv:324",
+    "time": "18:02.00",
+    "speaker": "系统提示(账号注册)",
+    "text": "注册的作用：1.获得优秀新手装备；2.可以参加活动；3.可以交友聊天。请记得保管好您的账号。",
+    "frame": "frames/ev_18m02s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1325",
+    "source": "work/research/闪光平原/dialogue.tsv:325",
+    "time": "18:05.67",
+    "speaker": "系统升级",
+    "text": "恭喜你等级升到 11 级 / 最大生命增加：38 / 攻击增加：7 / 速度增加：2 / 法力增加：1",
+    "frame": "frames/ev_18m05s_67.png",
+    "status": "确认"
+  },
+  {
+    "id": "1326",
+    "source": "work/research/闪光平原/dialogue.tsv:326",
+    "time": "18:06.20",
+    "speaker": "技能升级",
+    "text": "恭喜您达到 11 级，你感觉自己的技能升级了：[剑图标] 剑气.闪耀 +4 (1)",
+    "frame": "frames/ev_18m06s_20.png",
+    "status": "确认"
+  },
+  {
+    "id": "1327",
+    "source": "work/research/闪光平原/dialogue.tsv:327",
+    "time": "18:07.20",
+    "speaker": "任务结算(冲级送大礼)",
+    "text": "您得到了 200 经验值 / 你得到了 100 银币",
+    "frame": "frames/ev_18m07s_20.png",
+    "status": "确认"
+  },
+  {
+    "id": "1328",
+    "source": "work/research/闪光平原/dialogue.tsv:328",
+    "time": "18:08.00",
+    "speaker": "系统提示(注册成功)",
+    "text": "您的账号:libai100 / 您的密码:<保密>",
+    "frame": "frames/ev_18m08s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1329",
+    "source": "work/research/闪光平原/dialogue.tsv:329",
+    "time": "18:17.75",
+    "speaker": "米克",
+    "text": "我刚才在路边找到了一块怀表，不知道是谁的。",
+    "frame": "frames/ev_18m17s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1330",
+    "source": "work/research/闪光平原/dialogue.tsv:330",
+    "time": "18:17.95",
+    "speaker": "李白100",
+    "text": "呵呵，那是镇长委托我寻找的怀表，你可以放心让我转交给镇长的。[微笑]",
+    "frame": "frames/ev_18m17s_95.png",
+    "status": "确认"
+  },
+  {
+    "id": "1331",
+    "source": "work/research/闪光平原/dialogue.tsv:331",
+    "time": "18:18.40",
+    "speaker": "旁白",
+    "text": "你将怀表揣进了怀中。",
+    "frame": "frames/ev_18m18s_40.png",
+    "status": "确认"
+  },
+  {
+    "id": "1332",
+    "source": "work/research/闪光平原/dialogue.tsv:332",
+    "time": "18:19.25",
+    "speaker": "奖励结算",
+    "text": "你得到：◇怀表",
+    "frame": "frames/ev_18m19s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1333",
+    "source": "work/research/闪光平原/dialogue.tsv:333",
+    "time": "18:20.30",
+    "speaker": "任务提示(西斯的怀表2/3)",
+    "text": "你找到了怀表，可以回闪耀广场的镇长.西斯处复命了。下一步需要物品 ◇怀表 √(1/1) / 任务等级：5 / 奖励经验：180 / 奖励银币：105 / 本任务共3步，当前做到第2步",
+    "frame": "frames/ev_18m20s_30.png",
+    "status": "确认"
+  },
+  {
+    "id": "1334",
+    "source": "work/research/闪光平原/dialogue.tsv:334",
+    "time": "18:26.75",
+    "speaker": "镇长.西斯",
+    "text": "找到我的怀表了没有？ ◇怀表 √(1/1)",
+    "frame": "frames/ev_18m26s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1335",
+    "source": "work/research/闪光平原/dialogue.tsv:335",
+    "time": "18:27.25",
+    "speaker": "镇长.西斯",
+    "text": "这正……正是我的怀表，太感……感谢你了！",
+    "frame": "frames/ev_18m27s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1336",
+    "source": "work/research/闪光平原/dialogue.tsv:336",
+    "time": "18:27.75",
+    "speaker": "任务结算(西斯的怀表)",
+    "text": "您得到了 180 经验值 / 你得到了 105 银币",
+    "frame": "frames/ev_18m27s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1337",
+    "source": "work/research/闪光平原/dialogue.tsv:337",
+    "time": "18:41.47",
+    "speaker": "系统提示(宝箱#9)",
+    "text": "为了纪念你与宝箱美丽的邂逅，所以你把宝箱中的“攻击宝石碎片”拿走了。",
+    "frame": "frames/ev_18m41s_47.png",
+    "status": "确认"
+  },
+  {
+    "id": "1338",
+    "source": "work/research/闪光平原/dialogue.tsv:338",
+    "time": "18:41.80",
+    "speaker": "系统提示(宝箱#9)",
+    "text": "按 1 3 使用此项道具可以提升宠物的成长！[笑]",
+    "frame": "frames/ev_18m41s_80.png",
+    "status": "确认"
+  },
+  {
+    "id": "1339",
+    "source": "work/research/闪光平原/dialogue.tsv:339",
+    "time": "18:42.75",
+    "speaker": "奖励结算(宝箱#9)",
+    "text": "你得到：[图标]一品.攻击宝石碎片",
+    "frame": "frames/ev_18m42s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1340",
+    "source": "work/research/闪光平原/dialogue.tsv:340",
+    "time": "18:43.25",
+    "speaker": "系统提示(宝箱#9)",
+    "text": "本地区总共有 13 个宝箱，你已经找到了其中的 9 个",
+    "frame": "frames/ev_18m43s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1341",
+    "source": "work/research/闪光平原/dialogue.tsv:341",
+    "time": "18:46.75",
+    "speaker": "系统结算(镶嵌成功)",
+    "text": "小猪佩奇 变化后的属性：攻击资质：772 +175 / 宝石镶嵌：3/3",
+    "frame": "frames/ev_18m46s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1342",
+    "source": "work/research/闪光平原/dialogue.tsv:342",
+    "time": "19:06.05",
+    "speaker": "李白100",
+    "text": "这就是传送门另一边的精灵迷宫吗？[惊讶]",
+    "frame": "frames/ev_19m06s_05.png",
+    "status": "确认"
+  },
+  {
+    "id": "1343",
+    "source": "work/research/闪光平原/dialogue.tsv:343",
+    "time": "19:07.75",
+    "speaker": "李白100",
+    "text": "那边有好多精灵，好像是在开大会。[疑惑]",
+    "frame": "frames/ev_19m07s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1344",
+    "source": "work/research/闪光平原/dialogue.tsv:344",
+    "time": "19:10.25",
+    "speaker": "草莓",
+    "text": "听说闪光镇出现了机械熊，从遥远的大陆上来的杀戮机器。",
+    "frame": "frames/ev_19m10s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1345",
+    "source": "work/research/闪光平原/dialogue.tsv:345",
+    "time": "19:12.00",
+    "speaker": "香蕉",
+    "text": "听说有个女孩被机械熊杀死了，哎，真是可怜的说——~",
+    "frame": "frames/ev_19m12s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1346",
+    "source": "work/research/闪光平原/dialogue.tsv:346",
+    "time": "19:13.75",
+    "speaker": "苹果",
+    "text": "碰到这种事情，她的亲人会非常伤心吧。不如，我们用神玉……",
+    "frame": "frames/ev_19m13s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1347",
+    "source": "work/research/闪光平原/dialogue.tsv:347",
+    "time": "19:15.50",
+    "speaker": "葡萄",
+    "text": "休息时间到了，咱们去酒吧轻松一下吧。",
+    "frame": "frames/ev_19m15s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1348",
+    "source": "work/research/闪光平原/dialogue.tsv:348",
+    "time": "19:19.05",
+    "speaker": "李白100",
+    "text": "桃子…………",
+    "frame": "frames/ev_19m19s_05.png",
+    "status": "确认"
+  },
+  {
+    "id": "1349",
+    "source": "work/research/闪光平原/dialogue.tsv:349",
+    "time": "19:20.25",
+    "speaker": "李白100",
+    "text": "在这里打听第二块神玉[玉]的下落吧。",
+    "frame": "frames/ev_19m20s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1350",
+    "source": "work/research/闪光平原/dialogue.tsv:350",
+    "time": "19:22.25",
+    "speaker": "系统横幅",
+    "text": "剧情动画【精灵的会议】播放完毕。",
+    "frame": "frames/ev_19m22s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1351",
+    "source": "work/research/闪光平原/dialogue.tsv:351",
+    "time": "19:45.50",
+    "speaker": "战斗提示(捕捉宠物)",
+    "text": "可捕捉的宠物出现 / 赤尾狐 的抵抗度为 3 点。使用精灵球将它抵抗度降为 0 即可捕捉。",
+    "frame": "frames/ev_19m45s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1352",
+    "source": "work/research/闪光平原/dialogue.tsv:352",
+    "time": "19:46.50",
+    "speaker": "赤尾狐(战斗气泡)",
+    "text": "我身手敏捷，别想用精灵球就能抓住",
+    "frame": "frames/ev_19m46s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1353",
+    "source": "work/research/闪光平原/dialogue.tsv:353",
+    "time": "19:53.00",
+    "speaker": "系统结算(捕捉成功)",
+    "text": "你捕捉了赤尾狐.闷骚，属性如下：攻击资质：1097（平庸）/ 生命资质：976（平庸）/ 速度资质：1229（优秀）/ 法力资质：972（平庸）/ 防御资质：994（平庸）/ 宠物会 3 项技能：普通技 迅捷F、普通技 结界E、天生技 初级寻宝",
+    "frame": "frames/ev_19m53s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1354",
+    "source": "work/research/闪光平原/dialogue.tsv:354",
+    "time": "19:57.95",
+    "speaker": "战斗结算(赤尾狐#1)",
+    "text": "你得到 11 经验 / 你的宠物得到 13 经验 / 你得到：[图标]财宝.浩沙石",
+    "frame": "frames/ev_19m57s_95.png",
+    "status": "确认"
+  },
+  {
+    "id": "1355",
+    "source": "work/research/闪光平原/dialogue.tsv:355",
+    "time": "20:00.25",
+    "speaker": "系统提示(快速购物)",
+    "text": "你可以按 94 领取在快速任务中的领取每日奖励，领取◇小卖部银会员卡，使用此卡后就开启 3 天的快速购物功能了。[i]使用快速购物金会员卡可以永久开启快速购物功能，而且金会员商店的道具统统 8 折优惠哦！[i]◇快速购物金会员卡可在神秘商店元宝货架的的奇珍异宝中购买到。",
+    "frame": "frames/ev_20m00s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1356",
+    "source": "work/research/闪光平原/dialogue.tsv:356",
+    "time": "20:03.25",
+    "speaker": "系统提示(宝箱#10)",
+    "text": "为了表示对宝箱的尊重，你将里面的宝物搜刮一空。你的战利品是：4个精灵球[笑]",
+    "frame": "frames/ev_20m03s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1357",
+    "source": "work/research/闪光平原/dialogue.tsv:357",
+    "time": "20:04.25",
+    "speaker": "系统提示(宝箱#10)",
+    "text": "本地区总共有 13 个宝箱，你已经找到了其中的 10 个",
+    "frame": "frames/ev_20m04s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1358",
+    "source": "work/research/闪光平原/dialogue.tsv:358",
+    "time": "20:05.25",
+    "speaker": "系统提示(快速补血)",
+    "text": "你和宠物、佣兵都没有受伤，不用进行补血[笑]",
+    "frame": "frames/ev_20m05s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1359",
+    "source": "work/research/闪光平原/dialogue.tsv:359",
+    "time": "20:19.50",
+    "speaker": "战斗提示(捕捉宠物)",
+    "text": "可捕捉的宠物出现 / 赤尾狐 的抵抗度为 4 点。使用精灵球将它抵抗度降为 0 即可捕捉。",
+    "frame": "frames/ev_20m19s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1360",
+    "source": "work/research/闪光平原/dialogue.tsv:360",
+    "time": "20:41.00",
+    "speaker": "尘泥精灵(战斗气泡)",
+    "text": "沼气是环保能源！",
+    "frame": "frames/ev_20m41s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1361",
+    "source": "work/research/闪光平原/dialogue.tsv:361",
+    "time": "20:43.50",
+    "speaker": "战斗结算(尘泥精灵#1)",
+    "text": "你得到 11 经验 / 你的宠物得到 13 经验 / 你得到：◇鹅黄草（需要：1 / 4）",
+    "frame": "frames/ev_20m43s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1362",
+    "source": "work/research/闪光平原/dialogue.tsv:362",
+    "time": "20:56.50",
+    "speaker": "尘泥精灵(战斗气泡)",
+    "text": "你的废话比我身上的泥还多。",
+    "frame": "frames/ev_20m56s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1363",
+    "source": "work/research/闪光平原/dialogue.tsv:363",
+    "time": "20:59.50",
+    "speaker": "战斗结算(尘泥精灵#2)",
+    "text": "你得到 11 经验 / 你的宠物得到 13 经验 / 你得到：◇鹅黄草（需要：2 / 4）",
+    "frame": "frames/ev_20m59s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1364",
+    "source": "work/research/闪光平原/dialogue.tsv:364",
+    "time": "21:06.50",
+    "speaker": "系统提示(原地挂机+沉泥之地警示)",
+    "text": "由于您切换了地图，挂机功能停止，需要的时候您可以按 3 5 重新开启挂机功能[笑]（上方红色警告横幅：凶暴的尘泥精灵王统治着这片沼泽。要是不想丢掉小命还是远远绕开它吧。）",
+    "frame": "frames/ev_21m06s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1365",
+    "source": "work/research/闪光平原/dialogue.tsv:365",
+    "time": "21:11.50",
+    "speaker": "尘泥精灵(战斗气泡)",
+    "text": "让我给你洗个舒舒服服的泥巴澡吧~",
+    "frame": "frames/ev_21m11s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1366",
+    "source": "work/research/闪光平原/dialogue.tsv:366",
+    "time": "21:14.25",
+    "speaker": "战斗结算(尘泥精灵#3)",
+    "text": "你得到 11 经验 / 你的宠物得到 13 经验 / 你得到：◇鹅黄草（需要：3 / 4）",
+    "frame": "frames/ev_21m14s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1367",
+    "source": "work/research/闪光平原/dialogue.tsv:367",
+    "time": "21:40.10",
+    "speaker": "尘泥精灵(闪避气泡)",
+    "text": "[墨镜]打不到我",
+    "frame": "frames/ev_21m40s_10.png",
+    "status": "确认"
+  },
+  {
+    "id": "1368",
+    "source": "work/research/闪光平原/dialogue.tsv:368",
+    "time": "21:41.50",
+    "speaker": "宠物升级",
+    "text": "恭喜你的宠物升到 5 级 / 攻击增加：4 / 防御增加：4 / 最大生命增加：31 / 亲密度增加：40",
+    "frame": "frames/ev_21m41s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1369",
+    "source": "work/research/闪光平原/dialogue.tsv:369",
+    "time": "21:41.70",
+    "speaker": "战斗结算(尘泥精灵#4)",
+    "text": "你得到 11 经验 / 你的宠物得到 13 经验 / 你得到：◇鹅黄草 √ 需要：4 / 4",
+    "frame": "frames/ev_21m41s_70.png",
+    "status": "确认"
+  },
+  {
+    "id": "1370",
+    "source": "work/research/闪光平原/dialogue.tsv:370",
+    "time": "21:53.25",
+    "speaker": "海神.苏菲",
+    "text": "鹅黄草收集齐了吗？ ◇鹅黄草 √(4/4)",
+    "frame": "frames/ev_21m53s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1371",
+    "source": "work/research/闪光平原/dialogue.tsv:371",
+    "time": "21:53.75",
+    "speaker": "李白100",
+    "text": "你要的药草我已经帮你收集好了。",
+    "frame": "frames/ev_21m53s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1372",
+    "source": "work/research/闪光平原/dialogue.tsv:372",
+    "time": "21:54.25",
+    "speaker": "海神.苏菲",
+    "text": "最近海精灵和海牛们产生了冲突。很多海精灵受了伤，需要鹅黄草来进行疗伤和解毒。真的很感谢你。",
+    "frame": "frames/ev_21m54s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1373",
+    "source": "work/research/闪光平原/dialogue.tsv:373",
+    "time": "21:54.75",
+    "speaker": "自动换装",
+    "text": "成功自动装备防具：二品.追风靴(8) / 你当前的属性：防御：48 ↑(提升 8) / 最大生命：810 ↑(提升 20)",
+    "frame": "frames/ev_21m54s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1374",
+    "source": "work/research/闪光平原/dialogue.tsv:374",
+    "time": "21:55.75",
+    "speaker": "任务结算(海神与混沌5/6)",
+    "text": "您得到了 1480 经验值 / 你得到了 324 银币",
+    "frame": "frames/ev_21m55s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1375",
+    "source": "work/research/闪光平原/dialogue.tsv:375",
+    "time": "21:56.25",
+    "speaker": "任务提示(闪光平原主线索引5/6)",
+    "text": "精灵大厅的海神.苏菲似乎好像有话和你说。任务等级：1",
+    "frame": "frames/ev_21m56s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1376",
+    "source": "work/research/闪光平原/dialogue.tsv:376",
+    "time": "21:57.25",
+    "speaker": "系统提示",
+    "text": "这个任务的目标就是你所在的地图，不用飞啦~",
+    "frame": "frames/ev_21m57s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1377",
+    "source": "work/research/闪光平原/dialogue.tsv:377",
+    "time": "21:58.75",
+    "speaker": "海神.苏菲",
+    "text": "人类和精灵的契约一旦达成，只有死亡才能解除。",
+    "frame": "frames/ev_21m58s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1378",
+    "source": "work/research/闪光平原/dialogue.tsv:378",
+    "time": "21:59.25",
+    "speaker": "海神.苏菲",
+    "text": "你们不是有事找我吗？请说吧！",
+    "frame": "frames/ev_21m59s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1379",
+    "source": "work/research/闪光平原/dialogue.tsv:379",
+    "time": "21:59.75",
+    "speaker": "李白100",
+    "text": "嗯，在你投海殉情之后，混沌精灵在海边守候了你几百年。我想只有你才能解开它的心结吧！",
+    "frame": "frames/ev_21m59s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1380",
+    "source": "work/research/闪光平原/dialogue.tsv:380",
+    "time": "22:00.25",
+    "speaker": "海神.苏菲",
+    "text": "我投海之后，海之帝王怜悯我，让我和菲尔德做了海神。不过我们也无法重回陆地了……",
+    "frame": "frames/ev_22m00s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1381",
+    "source": "work/research/闪光平原/dialogue.tsv:381",
+    "time": "22:00.75",
+    "speaker": "海神.苏菲",
+    "text": "没想到我的精灵一直对我念念不忘……（抽泣中……）[图标]这是我的契约项链，现在交给你，希望你好好待它。[心]",
+    "frame": "frames/ev_22m00s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1382",
+    "source": "work/research/闪光平原/dialogue.tsv:382",
+    "time": "22:01.50",
+    "speaker": "奖励结算",
+    "text": "你得到：◇契约项链",
+    "frame": "frames/ev_22m01s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1383",
+    "source": "work/research/闪光平原/dialogue.tsv:383",
+    "time": "22:02.50",
+    "speaker": "任务提示(海神与混沌6/6-1)",
+    "text": "到闪光海岸找变为少女的混沌精灵。下一步索要物品：◇契约项链 √(1/1) / 任务等级：1 / 奖励经验：根据等级计算 / 奖励银币：258 / 奖励物品：闪光神玉 x1 / 本任务共6步，当前做到第1步",
+    "frame": "frames/ev_22m02s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1384",
+    "source": "work/research/闪光平原/dialogue.tsv:384",
+    "time": "22:09.83",
+    "speaker": "李白100",
+    "text": "好奇怪的感觉，难道混沌精灵也潜入到我的意识里了？它是想告诉我什么吗……",
+    "frame": "frames/ev_22m09s_83.png",
+    "status": "确认"
+  },
+  {
+    "id": "1385",
+    "source": "work/research/闪光平原/dialogue.tsv:385",
+    "time": "22:11.85",
+    "speaker": "混沌精灵.兜兜",
+    "text": "男主人，你这身打扮，是要去远行吗？",
+    "frame": "frames/ev_22m11s_85.png",
+    "status": "确认"
+  },
+  {
+    "id": "1386",
+    "source": "work/research/闪光平原/dialogue.tsv:386",
+    "time": "22:16.35",
+    "speaker": "菲尔德",
+    "text": "兜兜，我要和鲁克船长一起出海去寻找传说中的宝藏了，兜兜一定要好好保护好女主人哦。",
+    "frame": "frames/ev_22m16s_35.png",
+    "status": "确认"
+  },
+  {
+    "id": "1387",
+    "source": "work/research/闪光平原/dialogue.tsv:387",
+    "time": "22:18.85",
+    "speaker": "苏菲",
+    "text": "菲尔德，我知道我留不住你，你有着大海一般的梦想，不过一定要记得有我和兜兜在这里等着你。",
+    "frame": "frames/ev_22m18s_85.png",
+    "status": "确认"
+  },
+  {
+    "id": "1388",
+    "source": "work/research/闪光平原/dialogue.tsv:388",
+    "time": "22:21.85",
+    "speaker": "菲尔德",
+    "text": "苏菲，你放心，不管我飞得多远，我的心始终在这里，一定要等我。",
+    "frame": "frames/ev_22m21s_85.png",
+    "status": "确认"
+  },
+  {
+    "id": "1389",
+    "source": "work/research/闪光平原/dialogue.tsv:389",
+    "time": "22:23.00",
+    "speaker": "苏菲",
+    "text": "你带着这条契约项链，你看到它就会想到我和兜兜在这里耐心地等你回来，所以一定要回来。",
+    "frame": "frames/ev_22m23s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1390",
+    "source": "work/research/闪光平原/dialogue.tsv:390",
+    "time": "22:24.65",
+    "speaker": "菲尔德",
+    "text": "这条项链……不是你和兜兜的契约凭证吗？……嗯，我知道了。我走了，苏菲……",
+    "frame": "frames/ev_22m24s_65.png",
+    "status": "确认"
+  },
+  {
+    "id": "1391",
+    "source": "work/research/闪光平原/dialogue.tsv:391",
+    "time": "22:26.65",
+    "speaker": "旁白/苏菲心声",
+    "text": "亲爱的，当你飞累了，就带着项链回来找我。",
+    "frame": "frames/ev_22m26s_65.png",
+    "status": "确认"
+  },
+  {
+    "id": "1392",
+    "source": "work/research/闪光平原/dialogue.tsv:392",
+    "time": "22:30.15",
+    "speaker": "李白100",
+    "text": "混沌精灵让我看到他的回忆，看来它已经信赖我了。",
+    "frame": "frames/ev_22m30s_15.png",
+    "status": "确认"
+  },
+  {
+    "id": "1393",
+    "source": "work/research/闪光平原/dialogue.tsv:393",
+    "time": "22:34.25",
+    "speaker": "系统横幅",
+    "text": "剧情动画【精灵的回忆】播放完毕。",
+    "frame": "frames/ev_22m34s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1394",
+    "source": "work/research/闪光平原/dialogue.tsv:394",
+    "time": "22:34.85",
+    "speaker": "少女",
+    "text": "又是你啊…… ◇契约项链 √(1/1)",
+    "frame": "frames/ev_22m34s_85.png",
+    "status": "确认"
+  },
+  {
+    "id": "1395",
+    "source": "work/research/闪光平原/dialogue.tsv:395",
+    "time": "22:35.75",
+    "speaker": "少女",
+    "text": "这不是…主人和我的契约项链吗？！",
+    "frame": "frames/ev_22m35s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1396",
+    "source": "work/research/闪光平原/dialogue.tsv:396",
+    "time": "22:36.25",
+    "speaker": "少女",
+    "text": "主人果然没有死，我真是太高兴了。",
+    "frame": "frames/ev_22m36s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1397",
+    "source": "work/research/闪光平原/dialogue.tsv:397",
+    "time": "22:36.75",
+    "speaker": "少女",
+    "text": "谢谢你帮我找到了主人，我把我的精灵之力全都给予你的宠物精灵吧，它会变得比我还强哦。[微笑]",
+    "frame": "frames/ev_22m36s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1398",
+    "source": "work/research/闪光平原/dialogue.tsv:398",
+    "time": "22:37.85",
+    "speaker": "宠物升级",
+    "text": "恭喜你的宠物升到 9 级 / 攻击增加：13 / 速度增加：2 / 法力增加：3 / 防御增加：15 / 最大生命增加：125 / 亲密度增加：260",
+    "frame": "frames/ev_22m37s_85.png",
+    "status": "确认"
+  },
+  {
+    "id": "1399",
+    "source": "work/research/闪光平原/dialogue.tsv:399",
+    "time": "22:38.75",
+    "speaker": "宠物经验结算",
+    "text": "你的宠物小猪佩奇获得 2000 经验。",
+    "frame": "frames/ev_22m38s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1400",
+    "source": "work/research/闪光平原/dialogue.tsv:400",
+    "time": "22:39.80",
+    "speaker": "任务提示(海神与混沌6/6-2)",
+    "text": "去比武区找裁判.阿三参加武林大会吧！任务等级：1 / 奖励经验：根据等级计算 / 奖励银币：258 / 奖励物品：闪光神玉 x1 / 本任务共6步，当前做到第2步",
+    "frame": "frames/ev_22m39s_80.png",
+    "status": "确认"
+  },
+  {
+    "id": "1401",
+    "source": "work/research/闪光平原/dialogue.tsv:401",
+    "time": "23:01.60",
+    "speaker": "裁判.阿三",
+    "text": "看来你正好赶上武林大会了，你被分入了B组，迎接你的对手将是来自精灵迷宫的弗雷。发挥你的全力去打败他吧",
+    "frame": "frames/ev_23m01s_60.png",
+    "status": "确认"
+  },
+  {
+    "id": "1402",
+    "source": "work/research/闪光平原/dialogue.tsv:402",
+    "time": "23:03.85",
+    "speaker": "任务提示(预选赛)",
+    "text": "预选赛：打败擂台的弗雷和他的宠物精灵，回到裁判.阿三处。",
+    "frame": "frames/ev_23m03s_85.png",
+    "status": "确认"
+  },
+  {
+    "id": "1403",
+    "source": "work/research/闪光平原/dialogue.tsv:403",
+    "time": "23:07.25",
+    "speaker": "弗雷",
+    "text": "小雷子，看来让你失望了，我们的对手好像很弱的样子哦。",
+    "frame": "frames/ev_23m07s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1404",
+    "source": "work/research/闪光平原/dialogue.tsv:404",
+    "time": "23:09.30",
+    "speaker": "小雷子",
+    "text": "没错啊！砰砰！这位对手好像是新手哦。",
+    "frame": "frames/ev_23m09s_30.png",
+    "status": "确认"
+  },
+  {
+    "id": "1405",
+    "source": "work/research/闪光平原/dialogue.tsv:405",
+    "time": "23:10.65",
+    "speaker": "李白100",
+    "text": "不要说无用的话，开始吧！",
+    "frame": "frames/ev_23m10s_65.png",
+    "status": "确认"
+  },
+  {
+    "id": "1406",
+    "source": "work/research/闪光平原/dialogue.tsv:406",
+    "time": "23:11.50",
+    "speaker": "任务提示(预选赛)",
+    "text": "打败弗雷和小雷子后出场找裁判.阿三。",
+    "frame": "frames/ev_23m11s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1407",
+    "source": "work/research/闪光平原/dialogue.tsv:407",
+    "time": "23:17.25",
+    "speaker": "弗雷(战斗气泡)",
+    "text": "见识一下我的威力吧，不要自卑啊！",
+    "frame": "frames/ev_23m17s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1408",
+    "source": "work/research/闪光平原/dialogue.tsv:408",
+    "time": "23:27.00",
+    "speaker": "战斗结算(预选赛-弗雷)",
+    "text": "你得到 23 经验 / 你的宠物得到 28 经验 / 你得到：财宝.猫眼石",
+    "frame": "frames/ev_23m27s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1409",
+    "source": "work/research/闪光平原/dialogue.tsv:409",
+    "time": "23:27.35",
+    "speaker": "任务进度",
+    "text": "主线任务海神与混沌(6/6)：需要击败弗雷：1/1",
+    "frame": "frames/ev_23m27s_35.png",
+    "status": "确认"
+  },
+  {
+    "id": "1410",
+    "source": "work/research/闪光平原/dialogue.tsv:410",
+    "time": "23:31.50",
+    "speaker": "裁判.阿三",
+    "text": "往上走就是擂台，你的对手弗雷和他的宠物精灵在等你呢。需要击败1个弗雷，已击败1个",
+    "frame": "frames/ev_23m31s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1411",
+    "source": "work/research/闪光平原/dialogue.tsv:411",
+    "time": "23:33.73",
+    "speaker": "裁判.阿三",
+    "text": "哈哈，你现在已经有进入半决赛的资格了，你的下一个对手将是来自妙树之源的麦琪儿。发挥你的全力去打败她吧！",
+    "frame": "frames/ev_23m33s_73.png",
+    "status": "确认"
+  },
+  {
+    "id": "1412",
+    "source": "work/research/闪光平原/dialogue.tsv:412",
+    "time": "23:37.75",
+    "speaker": "麦琪儿",
+    "text": "等一下哦，人家要补个妆先啦。[笑]",
+    "frame": "frames/ev_23m37s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1413",
+    "source": "work/research/闪光平原/dialogue.tsv:413",
+    "time": "23:39.25",
+    "speaker": "帽子兔",
+    "text": "主人，他们就交给我吧。",
+    "frame": "frames/ev_23m39s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1414",
+    "source": "work/research/闪光平原/dialogue.tsv:414",
+    "time": "23:41.00",
+    "speaker": "麦琪儿",
+    "text": "不要心急哦，这次比赛我们肯定会赢滴~",
+    "frame": "frames/ev_23m41s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1415",
+    "source": "work/research/闪光平原/dialogue.tsv:415",
+    "time": "23:41.50",
+    "speaker": "任务提示(半决赛)",
+    "text": "打败麦琪儿和宠物精灵帽子兔，回到裁判.阿三处。",
+    "frame": "frames/ev_23m41s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1416",
+    "source": "work/research/闪光平原/dialogue.tsv:416",
+    "time": "23:55.25",
+    "speaker": "麦琪儿(战斗气泡)",
+    "text": "对待淑女要有风度哦。",
+    "frame": "frames/ev_23m55s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1417",
+    "source": "work/research/闪光平原/dialogue.tsv:417",
+    "time": "24:04.53",
+    "speaker": "战斗结算(半决赛-麦琪儿)",
+    "text": "你得到 29 经验 / 你的宠物得到 32 经验 / 你得到：财宝.祖母绿 / 神秘精灵宝箱",
+    "frame": "frames/ev_24m04s_53.png",
+    "status": "确认"
+  },
+  {
+    "id": "1418",
+    "source": "work/research/闪光平原/dialogue.tsv:418",
+    "time": "24:04.93",
+    "speaker": "任务进度",
+    "text": "主线任务海神与混沌(6/6)：需要击败麦琪儿：1/1",
+    "frame": "frames/ev_24m04s_93.png",
+    "status": "确认"
+  },
+  {
+    "id": "1419",
+    "source": "work/research/闪光平原/dialogue.tsv:419",
+    "time": "24:08.75",
+    "speaker": "裁判.阿三",
+    "text": "往上走就是擂台，你的对手麦琪儿和她的宠物精灵在等你呢。需要击败1个麦琪儿，已击败1个",
+    "frame": "frames/ev_24m08s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1420",
+    "source": "work/research/闪光平原/dialogue.tsv:420",
+    "time": "24:11.85",
+    "speaker": "裁判.阿三",
+    "text": "哼！接下来就是决赛了，你的下一个对手是来自……呃，资料不明。不管怎样，我祝你好运，快去和他战斗吧！",
+    "frame": "frames/ev_24m11s_85.png",
+    "status": "确认"
+  },
+  {
+    "id": "1421",
+    "source": "work/research/闪光平原/dialogue.tsv:421",
+    "time": "24:14.35",
+    "speaker": "任务提示(决赛)",
+    "text": "决赛：打败擂台的白和他的宠物精灵，回到裁判.阿三处。",
+    "frame": "frames/ev_24m14s_35.png",
+    "status": "确认"
+  },
+  {
+    "id": "1422",
+    "source": "work/research/闪光平原/dialogue.tsv:422",
+    "time": "24:18.50",
+    "speaker": "白",
+    "text": "冰风，看来我们不应该来的。",
+    "frame": "frames/ev_24m18s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1423",
+    "source": "work/research/闪光平原/dialogue.tsv:423",
+    "time": "24:21.15",
+    "speaker": "冰风",
+    "text": "我也这么觉得，小地方就是小地方，没什么有趣的强者哦。",
+    "frame": "frames/ev_24m21s_15.png",
+    "status": "确认"
+  },
+  {
+    "id": "1424",
+    "source": "work/research/闪光平原/dialogue.tsv:424",
+    "time": "24:23.07",
+    "speaker": "李白100",
+    "text": "我一定会胜利的，为了桃子！",
+    "frame": "frames/ev_24m23s_07.png",
+    "status": "确认"
+  },
+  {
+    "id": "1425",
+    "source": "work/research/闪光平原/dialogue.tsv:425",
+    "time": "24:23.75",
+    "speaker": "任务提示(决赛)",
+    "text": "打败白和宠物精灵冰风，回到裁判.阿三处。",
+    "frame": "frames/ev_24m23s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1426",
+    "source": "work/research/闪光平原/dialogue.tsv:426",
+    "time": "24:28.00",
+    "speaker": "白(战斗气泡)",
+    "text": "不管是输是赢，我都要诅咒你！",
+    "frame": "frames/ev_24m28s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1427",
+    "source": "work/research/闪光平原/dialogue.tsv:427",
+    "time": "24:41.75",
+    "speaker": "战斗结算(决赛-白)",
+    "text": "你得到 19 经验 / 你的宠物得到 20 经验",
+    "frame": "frames/ev_24m41s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1428",
+    "source": "work/research/闪光平原/dialogue.tsv:428",
+    "time": "24:42.25",
+    "speaker": "任务进度",
+    "text": "主线任务海神与混沌(6/6)：需要击败白：1/1",
+    "frame": "frames/ev_24m42s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1429",
+    "source": "work/research/闪光平原/dialogue.tsv:429",
+    "time": "24:46.75",
+    "speaker": "裁判.阿三",
+    "text": "往上走就是擂台，你的对手白和他的宠物精灵在等你呢。需要击败1个白，已击败1个",
+    "frame": "frames/ev_24m46s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1430",
+    "source": "work/research/闪光平原/dialogue.tsv:430",
+    "time": "24:47.75",
+    "speaker": "裁判.阿三",
+    "text": "你知道 铛铛铛铛 是什么吗？！铛铛铛铛 就是--你赢了！你是冠军！！",
+    "frame": "frames/ev_24m47s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1431",
+    "source": "work/research/闪光平原/dialogue.tsv:431",
+    "time": "24:48.25",
+    "speaker": "李白100",
+    "text": "我的努力，总算没有白费！太好了！",
+    "frame": "frames/ev_24m48s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1432",
+    "source": "work/research/闪光平原/dialogue.tsv:432",
+    "time": "24:49.00",
+    "speaker": "裁判.阿三",
+    "text": "你还需要再加油哦，不要因为胜利了就骄傲了！--这是武林大会的奖品--[玉]闪光神玉！现在属于你了！",
+    "frame": "frames/ev_24m49s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "1433",
+    "source": "work/research/闪光平原/dialogue.tsv:433",
+    "time": "24:49.75",
+    "speaker": "李白100",
+    "text": "现在得到了第一块[玉]神玉。时间紧迫，不容有所拖延，现在就去 精灵迷宫 寻找第二块[玉]神玉吧！",
+    "frame": "frames/ev_24m49s_75.png",
+    "status": "确认"
+  },
+  {
+    "id": "1434",
+    "source": "work/research/闪光平原/dialogue.tsv:434",
+    "time": "24:50.50",
+    "speaker": "系统解锁(查看成就)",
+    "text": "你完成了闪光平原的全部主线任务，开启了新功能 [图标] 查看成就 [图标] 按 3 键看看自己还有哪些任务没做吧[微笑]",
+    "frame": "frames/ev_24m50s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1435",
+    "source": "work/research/闪光平原/dialogue.tsv:435",
+    "time": "24:51.25",
+    "speaker": "任务结算(海神与混沌6/6)",
+    "text": "您得到了 2200 经验值 / 你得到了 258 银币 / 你得到：◇闪光神玉",
+    "frame": "frames/ev_24m51s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1436",
+    "source": "work/research/闪光平原/dialogue.tsv:436",
+    "time": "24:52.50",
+    "speaker": "任务提示(闪光平原主线索引6/6)",
+    "text": "达到10级后，你就可以通过传送门去精灵迷宫冒险了。【提示】：按 34 可以查看成就。[书图标]你身上的辅助道具里有一本锻皇的笔记[书图标]，做完这个任务就能达到10级前往精灵迷宫了。任务等级：1 / 本任务共6步，当前做到第6步",
+    "frame": "frames/ev_24m52s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "1437",
+    "source": "work/research/闪光平原/dialogue.tsv:437",
+    "time": "25:03.60",
+    "speaker": "成就详情(寻找散落的宝箱)",
+    "text": "★任务描述★ 这个世界上散落着各种各样的宝箱，据说是以前的旅行者给后来的人留下的宝物。不如将它们找出来吧。 ★任务状况★ [图标]任务进行中 ★任务奖励★ 奖励银币：300 银币",
+    "frame": "frames/ev_25m03s_60.png",
+    "status": "确认"
+  },
+  {
+    "id": "1438",
+    "source": "work/research/闪光平原/dialogue.tsv:438",
+    "time": "25:09.80",
+    "speaker": "系统结算(11级新手礼盒)",
+    "text": "恭喜你获得了1个小卖部银会员卡，按 3 1 后，可以非常方便的购买常用消耗品。[i]可以在神秘商店的元宝道具中购买小卖部金会员卡，能买到其他地方买不到的稀有道具，甚至可以直接用少量银币买到飞行之羽。你得到：◇小卖部银会员卡",
+    "frame": "frames/ev_25m09s_80.png",
+    "status": "确认"
+  },
+  {
+    "id": "1439",
+    "source": "work/research/闪光平原/dialogue.tsv:439",
+    "time": "25:14.25",
+    "speaker": "区域地图简介(闪光平原-传送门)",
+    "text": "通往精灵迷宫的传送门。",
+    "frame": "frames/ev_25m14s_25.png",
+    "status": "确认"
+  },
+  {
+    "id": "1440",
+    "source": "work/research/闪光平原/dialogue.tsv:440",
+    "time": "25:14.85",
+    "speaker": "系统提示",
+    "text": "你到了传送门",
+    "frame": "frames/ev_25m14s_85.png",
+    "status": "确认"
+  }
+]

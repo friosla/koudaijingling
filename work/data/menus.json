@@ -1,0 +1,275 @@
+{
+  "key5_mode": "nearby",
+  "tabs": {
+    "1": {
+      "title": "1-常用",
+      "items": [
+        {
+          "cmd": "town tools",
+          "label": "物品行囊",
+          "icon": "{x7}",
+          "color": "0"
+        },
+        {
+          "cmd": "town character",
+          "label": "个人状态",
+          "icon": "{x9}",
+          "color": "0"
+        },
+        {
+          "cmd": "town pets",
+          "label": "宠物指令",
+          "icon": "{sg}",
+          "color": "0"
+        },
+        {
+          "cmd": "town notice 单机版暂不使用队伍指令",
+          "label": "队伍指令（单机版暂不使用）",
+          "icon": "{dd}",
+          "color": "0"
+        },
+        {
+          "cmd": "town notice 神秘商店暂未开放",
+          "label": "神秘商店",
+          "icon": "{x3}",
+          "color": "0"
+        },
+        {
+          "cmd": "town mercenary",
+          "label": "佣兵指令",
+          "icon": "{sg}",
+          "color": "0"
+        },
+        {
+          "cmd": "town notice 宠物之魂暂未开放",
+          "label": "宠物之魂",
+          "icon": "{x11}",
+          "color": "0"
+        },
+        {
+          "cmd": "town dragon",
+          "label": "龙魂系统",
+          "icon": "{dt7}",
+          "color": "0"
+        },
+        {
+          "cmd": "town arena",
+          "label": "全服竞技场（单机版）",
+          "icon": "{dt7}",
+          "color": "0"
+        },
+        {
+          "cmd": "town qi",
+          "label": "仙气修炼",
+          "icon": "{dt7}",
+          "color": "0"
+        }
+      ]
+    },
+    "3": {
+      "title": "3-辅助",
+      "items": [
+        {
+          "cmd": "town convenience",
+          "label": "快速购物",
+          "icon": "{box}",
+          "color": "3",
+          "unlock": {
+            "flag": "vip"
+          },
+          "locked_label": "尚未领悟(活动)",
+          "locked_color": "4",
+          "locked_msg": "参与活动或开通VIP后领悟快速购物"
+        },
+        {
+          "cmd": "town production",
+          "label": "生产装备",
+          "icon": "{x17}",
+          "color": "0"
+        },
+        {
+          "cmd": "town heal",
+          "label": "快速补血",
+          "icon": "{boh}",
+          "color": "3"
+        },
+        {
+          "cmd": "town achievements",
+          "label": "查看成就",
+          "icon": "{x5}",
+          "color": "0",
+          "unlock": {
+            "min_quest": 13
+          },
+          "locked_label": "尚未领悟(剧情)",
+          "locked_color": "4",
+          "locked_msg": "完成闪光镇主线剧情后领悟"
+        },
+        {
+          "cmd": "town auto",
+          "label": "原地挂机",
+          "icon": "{dt5}",
+          "color": "5",
+          "unlock": {
+            "min_level": 7
+          },
+          "locked_label": "尚未领悟( 7级)",
+          "locked_color": "4",
+          "locked_msg": "需达到 7 级后领悟"
+        },
+        {
+          "cmd": "town notice 生活技能暂未开放",
+          "label": "生活技能",
+          "icon": "{y21}",
+          "color": "0",
+          "unlock": {
+            "min_level": 10
+          },
+          "locked_label": "尚未领悟( 10级)",
+          "locked_color": "4",
+          "locked_msg": "需达到 10 级后领悟"
+        },
+        {
+          "cmd": "town powder",
+          "label": "灵魂粉末",
+          "icon": "{gt}",
+          "color": "3"
+        }
+      ]
+    },
+    "7": {
+      "title": "7-聊天",
+      "items": [
+        {
+          "cmd": "\u001cchannelSet",
+          "label": "频道开关",
+          "icon": "{x20}",
+          "color": "0"
+        },
+        {
+          "cmd": "town chat all",
+          "label": "全部频道日志",
+          "icon": "{chat}",
+          "color": "0"
+        },
+        {
+          "cmd": "town chat local",
+          "label": "本地事件日志",
+          "icon": "{talk}",
+          "color": "0"
+        }
+      ]
+    },
+    "9": {
+      "title": "9-任务",
+      "items": [
+        {
+          "cmd": "town tasks",
+          "label": "查看任务",
+          "icon": "{x20}",
+          "color": "0"
+        },
+        {
+          "cmd": "town region",
+          "label": "区域地图",
+          "icon": "{x10}",
+          "color": "0"
+        },
+        {
+          "cmd": "town notice 世界地图暂未开放，请使用区域地图",
+          "label": "世界地图",
+          "icon": "{x10}",
+          "color": "0"
+        },
+        {
+          "cmd": "town daily",
+          "label": "每日活动",
+          "icon": "{x19}",
+          "color": "3"
+        },
+        {
+          "cmd": "town notice 【单机口袋攻略】2/4/6/8移动，5键周围人物，1常用/3辅助/7聊天/9任务/0系统/右软键商城，*键人名，#键日志，战斗按9自动打怪",
+          "label": "口袋攻略",
+          "icon": "{bk}",
+          "color": "5"
+        }
+      ]
+    },
+    "0": {
+      "title": "0-系统",
+      "items": [
+        {
+          "cmd": "town notice 请先退出游戏后再使用存档备份工具管理或切换角色",
+          "label": "本地存档管理",
+          "icon": "{x5}",
+          "color": "0"
+        },
+        {
+          "cmd": "\u001cchannelSet",
+          "label": "频道开关",
+          "icon": "{x20}",
+          "color": "0"
+        },
+        {
+          "cmd": "\u001cfModeSet",
+          "label": "省流量与战斗显示",
+          "icon": "{info}",
+          "color": "0"
+        },
+        {
+          "cmd": "town broadcast",
+          "label": "系统广播开关",
+          "icon": "{say}",
+          "color": "0"
+        },
+        {
+          "cmd": "\u001c0hs",
+          "label": "按键说明",
+          "icon": "{bk}",
+          "color": "0"
+        },
+        {
+          "cmd": "town notice 存档已实时自动保存，请关闭窗口安全退出游戏",
+          "label": "退出游戏",
+          "icon": "{del}",
+          "color": "1"
+        }
+      ]
+    },
+    "r": {
+      "title": "商城",
+      "items": [
+        {
+          "cmd": "town recharge",
+          "label": "游戏充值",
+          "icon": "{x3}",
+          "color": "3"
+        },
+        {
+          "cmd": "town mall",
+          "label": "元宝道具",
+          "icon": "{x3}",
+          "color": "0"
+        },
+        {
+          "cmd": "town shop",
+          "label": "金币道具",
+          "icon": "{x2}",
+          "color": "0"
+        },
+        {
+          "cmd": "town notice 当前等级特惠商品暂未开放",
+          "label": "当前等级特惠商品",
+          "icon": "{x2}",
+          "color": "0"
+        },
+        {
+          "cmd": "town wallet",
+          "label": "团宝",
+          "icon": "{dd}",
+          "color": "5"
+        }
+      ]
+    }
+  }
+}

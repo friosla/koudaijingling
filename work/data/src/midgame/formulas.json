@@ -1,0 +1,78 @@
+[
+  {
+    "id": "production",
+    "source": "video:BV15v411B7XG@00:40.75,13:50.75（配方 10→11，行囊 50 格）",
+    "memory_item": "记忆之笛",
+    "initial_capacity": 10,
+    "memory_increment": 1,
+    "bag_slots": 50
+  },
+  {
+    "id": "soul_value",
+    "source": "video:BV1pi4y1x7KC_p2（品质×锻造、100/200/300/400 和 400 翻倍）；【平衡】前三档倍率",
+    "tiers": [
+      {
+        "threshold": 100,
+        "percent": 25
+      },
+      {
+        "threshold": 200,
+        "percent": 50
+      },
+      {
+        "threshold": 300,
+        "percent": 100
+      },
+      {
+        "threshold": 400,
+        "percent": 200
+      }
+    ]
+  },
+  {
+    "id": "talents",
+    "source": "video:BV1oD4y1U7Q5@11:24,11:28,25:09（等级点数、每点基础属性及受暴反击）；【平衡】节点加点限制与效果数值",
+    "first_level": 2,
+    "points_per_level": 1,
+    "counter_power_percent": 100,
+    "nodes": {
+      "assault": {
+        "name": "攻击强化",
+        "stat": "attack_percent",
+        "amount": 5,
+        "max_rank": 3
+      },
+      "guard": {
+        "name": "防御强化",
+        "stat": "defense_percent",
+        "amount": 5,
+        "max_rank": 3
+      },
+      "critical": {
+        "name": "暴击概率",
+        "stat": "crit",
+        "amount": 2,
+        "max_rank": 3
+      },
+      "counter": {
+        "name": "受暴反击",
+        "stat": "crit_counter_percent",
+        "amount": 100,
+        "max_rank": 1,
+        "requires": {
+          "critical": 1
+        }
+      },
+      "pierce": {
+        "name": "物理破甲",
+        "stat": "armor_pierce_percent",
+        "amount": 5,
+        "max_rank": 3
+      }
+    },
+    "per_point": {
+      "attack": 5,
+      "hp": 50
+    }
+  }
+]

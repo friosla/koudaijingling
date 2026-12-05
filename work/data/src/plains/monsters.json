@@ -1,0 +1,167 @@
+[
+  {
+    "id": "imp",
+    "source": "work/research/闪光平原/npc_roster.tsv:29",
+    "name": "邪火儿",
+    "sprite": "112c",
+    "level": 5,
+    "hp": 165,
+    "attack": 37,
+    "defense": 16,
+    "xp": 8,
+    "pet_xp": 10,
+    "drops": {},
+    "stats_source": "【平衡】普通玩家独立参数，未使用录像测试号属性或伤害"
+  },
+  {
+    "id": "bee",
+    "source": "work/research/闪光平原/npc_roster.tsv:38",
+    "name": "五彩蜂",
+    "sprite": 106,
+    "level": 5,
+    "hp": 170,
+    "attack": 38,
+    "defense": 16,
+    "xp": 6,
+    "pet_xp": 10,
+    "drops": {
+      "五彩郁金香": 1
+    },
+    "stats_source": "【平衡】普通玩家独立参数，未使用录像测试号属性或伤害",
+    "chance_drops": {
+      "财宝.祖母绿": 0.6666666666666666
+    },
+    "drop_source": "【平衡】dialogue.tsv:161、164、166 三战两次，原服概率待核"
+  },
+  {
+    "id": "manatee",
+    "source": "work/research/闪光平原/npc_roster.tsv:51",
+    "name": "海牛",
+    "sprite": 119,
+    "level": 6,
+    "hp": 195,
+    "attack": 40,
+    "defense": 18,
+    "xp": 10,
+    "pet_xp": 12,
+    "drops": {},
+    "stats_source": "【平衡】普通玩家独立参数，未使用录像测试号属性或伤害"
+  },
+  {
+    "id": "chaos",
+    "source": "work/research/闪光平原/npc_roster.tsv:47",
+    "name": "混沌精灵",
+    "sprite": "114a",
+    "level": 7,
+    "hp": 245,
+    "attack": 49,
+    "defense": 19,
+    "xp": 11,
+    "pet_xp": 13,
+    "drops": {
+      "财宝.浩沙石": 1
+    },
+    "stats_source": "【平衡】普通玩家独立参数，未使用录像测试号属性或伤害"
+  },
+  {
+    "id": "mud",
+    "source": "work/research/闪光平原/npc_roster.tsv:64",
+    "name": "尘泥精灵",
+    "sprite": 107,
+    "level": 7,
+    "hp": 218,
+    "attack": 47,
+    "defense": 18,
+    "xp": 11,
+    "pet_xp": 13,
+    "drops": {
+      "鹅黄草": 1
+    },
+    "stats_source": "【平衡】普通玩家独立参数，未使用录像测试号属性或伤害"
+  },
+  {
+    "id": "fox",
+    "source": "work/research/闪光平原/npc_roster.tsv:63",
+    "name": "赤尾狐",
+    "sprite": 248,
+    "level": 7,
+    "hp": 180,
+    "attack": 46,
+    "defense": 16,
+    "xp": 11,
+    "pet_xp": 13,
+    "drops": {
+      "财宝.浩沙石": 1
+    },
+    "stats_source": "【平衡】普通玩家独立参数，未使用录像测试号属性或伤害",
+    "catchable": "fox"
+  },
+  {
+    "id": "qualifier",
+    "source": "work/research/闪光平原/npc_roster.tsv:70",
+    "name": "弗雷",
+    "sprite": 138,
+    "level": 7,
+    "hp": 220,
+    "attack": 38,
+    "defense": 20,
+    "xp": 23,
+    "pet_xp": 28,
+    "drops": {
+      "财宝.猫眼石": 1
+    },
+    "stats_source": "【平衡】普通玩家独立参数，未使用录像测试号属性或伤害",
+    "partner": {
+      "name": "小雷子",
+      "sprite": 136,
+      "hp": 110,
+      "attack": 28,
+      "defense": 14
+    }
+  },
+  {
+    "id": "semifinal",
+    "source": "work/research/闪光平原/npc_roster.tsv:72",
+    "name": "麦琪儿",
+    "sprite": 2016,
+    "level": 9,
+    "hp": 270,
+    "attack": 43,
+    "defense": 24,
+    "xp": 29,
+    "pet_xp": 32,
+    "drops": {
+      "财宝.祖母绿": 1,
+      "神秘精灵宝箱": 1
+    },
+    "stats_source": "【平衡】普通玩家独立参数，未使用录像测试号属性或伤害",
+    "partner": {
+      "name": "帽子兔",
+      "sprite": 140,
+      "hp": 135,
+      "attack": 33,
+      "defense": 18
+    }
+  },
+  {
+    "id": "final",
+    "source": "work/research/闪光平原/npc_roster.tsv:74",
+    "name": "白",
+    "sprite": 137,
+    "level": 1,
+    "hp": 320,
+    "attack": 74,
+    "defense": 28,
+    "xp": 19,
+    "pet_xp": 20,
+    "drops": {},
+    "stats_source": "【平衡】普通玩家独立参数，未使用录像测试号属性或伤害",
+    "partner": {
+      "name": "冰风",
+      "sprite": 310,
+      "hp": 160,
+      "attack": 64,
+      "defense": 22
+    }
+  }
+]

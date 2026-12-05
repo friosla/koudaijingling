@@ -1,0 +1,301 @@
+[
+  {
+    "id": "office",
+    "source": "work/research/闪光平原/map_layouts.md:48",
+    "name": "办公区",
+    "w": 11,
+    "h": 18,
+    "tileset": 1,
+    "buildings": [],
+    "terrain": [],
+    "layout_source": "【推测】尺寸与相对出口取自取证图。地表使用原包基础图块，精确拼接待核。"
+  },
+  {
+    "id": "signup",
+    "source": "work/research/闪光平原/map_layouts.md:54",
+    "name": "报名区",
+    "w": 11,
+    "h": 13,
+    "tileset": 1,
+    "buildings": [],
+    "terrain": [],
+    "layout_source": "【推测】尺寸与相对出口取自取证图。地表使用原包基础图块，精确拼接待核。"
+  },
+  {
+    "id": "academy",
+    "source": "work/research/闪光平原/map_layouts.md:60",
+    "name": "宠物学校",
+    "w": 11,
+    "h": 13,
+    "tileset": 1,
+    "buildings": [
+      [
+        1,
+        1,
+        64,
+        3,
+        2
+      ]
+    ],
+    "terrain": [],
+    "layout_source": "【推测】尺寸与相对出口取自取证图。地表使用原包基础图块，精确拼接待核。"
+  },
+  {
+    "id": "room",
+    "source": "work/research/闪光平原/map_layouts.md:66",
+    "name": "阿尔的房间",
+    "w": 11,
+    "h": 13,
+    "tileset": 1,
+    "buildings": [
+      [
+        1,
+        1,
+        104,
+        3,
+        3
+      ],
+      [
+        7,
+        1,
+        104,
+        3,
+        3
+      ]
+    ],
+    "terrain": [],
+    "layout_source": "【推测】尺寸与相对出口取自取证图。地表使用原包基础图块，精确拼接待核。"
+  },
+  {
+    "id": "gate",
+    "source": "work/research/闪光平原/map_layouts.md:78",
+    "name": "传送门",
+    "w": 11,
+    "h": 13,
+    "tileset": 1,
+    "buildings": [],
+    "terrain": [],
+    "layout_source": "【推测】尺寸与相对出口取自取证图。地表使用原包基础图块，精确拼接待核。"
+  },
+  {
+    "id": "south",
+    "source": "work/research/闪光平原/map_layouts.md:84",
+    "name": "闪光南路",
+    "w": 13,
+    "h": 14,
+    "tileset": 3,
+    "buildings": [
+      [
+        0,
+        6,
+        0,
+        5,
+        4
+      ]
+    ],
+    "terrain": [
+      [
+        0,
+        10,
+        2,
+        3,
+        2
+      ]
+    ],
+    "layout_source": "【推测】尺寸与相对出口取自取证图。地表使用原包基础图块，精确拼接待核。"
+  },
+  {
+    "id": "lake",
+    "source": "work/research/闪光平原/map_layouts.md:90",
+    "name": "五彩湖",
+    "w": 18,
+    "h": 13,
+    "tileset": 3,
+    "buildings": [],
+    "terrain": [
+      [
+        0,
+        10,
+        18,
+        3,
+        2
+      ]
+    ],
+    "layout_source": "【推测】尺寸与相对出口取自取证图。地表使用原包基础图块，精确拼接待核。"
+  },
+  {
+    "id": "coast",
+    "source": "work/research/闪光平原/map_layouts.md:96",
+    "name": "闪光海岸",
+    "w": 13,
+    "h": 14,
+    "tileset": 1,
+    "buildings": [],
+    "terrain": [
+      [
+        0,
+        11,
+        8,
+        3,
+        2
+      ],
+      [
+        10,
+        11,
+        3,
+        3,
+        2
+      ]
+    ],
+    "layout_source": "【推测】尺寸与相对出口取自取证图。地表使用原包基础图块，精确拼接待核。"
+  },
+  {
+    "id": "channel",
+    "source": "work/research/闪光平原/map_layouts.md:102",
+    "name": "海道",
+    "w": 12,
+    "h": 14,
+    "tileset": 2,
+    "buildings": [],
+    "terrain": [],
+    "layout_source": "【推测】尺寸与相对出口取自取证图。地表使用原包基础图块，精确拼接待核。"
+  },
+  {
+    "id": "hall",
+    "source": "work/research/闪光平原/map_layouts.md:108",
+    "name": "精灵大厅",
+    "w": 15,
+    "h": 13,
+    "tileset": 1,
+    "buildings": [],
+    "terrain": [
+      [
+        5,
+        3,
+        4,
+        7,
+        6
+      ]
+    ],
+    "layout_source": "【推测】尺寸与相对出口取自取证图。地表使用原包基础图块，精确拼接待核。"
+  },
+  {
+    "id": "swamp",
+    "source": "work/research/闪光平原/map_layouts.md:114",
+    "name": "沼泽地",
+    "w": 11,
+    "h": 13,
+    "tileset": 3,
+    "buildings": [],
+    "terrain": [
+      [
+        1,
+        4,
+        3,
+        3,
+        2
+      ],
+      [
+        7,
+        8,
+        3,
+        3,
+        2
+      ]
+    ],
+    "layout_source": "【推测】尺寸与相对出口取自取证图。地表使用原包基础图块，精确拼接待核。"
+  },
+  {
+    "id": "bog",
+    "source": "work/research/闪光平原/map_layouts.md:120",
+    "name": "沉泥之地",
+    "w": 11,
+    "h": 13,
+    "tileset": 3,
+    "buildings": [],
+    "terrain": [],
+    "layout_source": "【推测】尺寸与相对出口取自取证图。地表使用原包基础图块，精确拼接待核。"
+  },
+  {
+    "id": "tourney",
+    "source": "work/research/闪光平原/map_layouts.md:126",
+    "name": "比武区",
+    "w": 13,
+    "h": 14,
+    "tileset": 1,
+    "buildings": [],
+    "terrain": [
+      [
+        5,
+        3,
+        3,
+        8,
+        5
+      ]
+    ],
+    "layout_source": "【推测】尺寸与相对出口取自取证图。地表使用原包基础图块，精确拼接待核。"
+  },
+  {
+    "id": "arena",
+    "source": "work/research/闪光平原/map_layouts.md:132",
+    "name": "闪光擂台",
+    "w": 11,
+    "h": 13,
+    "tileset": 1,
+    "buildings": [],
+    "terrain": [
+      [
+        2,
+        2,
+        7,
+        8,
+        5
+      ]
+    ],
+    "layout_source": "【推测】尺寸与相对出口取自取证图。地表使用原包基础图块，精确拼接待核。"
+  },
+  {
+    "id": "relic",
+    "source": "work/research/闪光平原/map_layouts.md:140",
+    "name": "古代遗迹(5级)",
+    "w": 16,
+    "h": 18,
+    "tileset": 3,
+    "buildings": [],
+    "terrain": [],
+    "layout_source": "【推测】尺寸与相对出口取自取证图。地表使用原包基础图块，精确拼接待核。"
+  },
+  {
+    "id": "lost",
+    "source": "work/research/闪光平原/map_layouts.md:146",
+    "name": "迷失之地",
+    "w": 14,
+    "h": 16,
+    "tileset": 3,
+    "buildings": [],
+    "terrain": [],
+    "layout_source": "【推测】尺寸与相对出口取自取证图。地表使用原包基础图块，精确拼接待核。"
+  },
+  {
+    "id": "lonely",
+    "source": "work/research/闪光平原/map_layouts.md:152",
+    "name": "寂寞之地",
+    "w": 14,
+    "h": 16,
+    "tileset": 3,
+    "buildings": [],
+    "terrain": [],
+    "layout_source": "【推测】尺寸与相对出口取自取证图。地表使用原包基础图块，精确拼接待核。"
+  },
+  {
+    "id": "admin",
+    "source": "work/research/闪光平原/map_layouts.md:158",
+    "name": "行政区",
+    "w": 13,
+    "h": 13,
+    "tileset": 3,
+    "buildings": [],
+    "terrain": [],
+    "layout_source": "【推测】尺寸与相对出口取自取证图。地表使用原包基础图块，精确拼接待核。"
+  }
+]

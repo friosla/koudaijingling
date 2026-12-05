@@ -1,0 +1,66 @@
+[
+  {
+    "id": "convenience-1",
+    "source": "video:BV1AB4y1k7E7；视频分析_彩云传说活动攻略 随手小卖部价格表",
+    "name": "随手小卖部",
+    "item": "精灵球",
+    "currency": "银币",
+    "price": 375
+  },
+  {
+    "id": "convenience-2",
+    "source": "video:BV1AB4y1k7E7；视频分析_彩云传说活动攻略 随手小卖部价格表",
+    "name": "随手小卖部",
+    "item": "高级精灵球",
+    "currency": "银币",
+    "price": 2500
+  },
+  {
+    "id": "convenience-3",
+    "source": "video:BV1AB4y1k7E7；视频分析_彩云传说活动攻略 随手小卖部价格表",
+    "name": "随手小卖部",
+    "item": "一品.生命球",
+    "currency": "银币",
+    "price": 1125
+  },
+  {
+    "id": "convenience-4",
+    "source": "video:BV1AB4y1k7E7；视频分析_彩云传说活动攻略 随手小卖部价格表",
+    "name": "随手小卖部",
+    "item": "二品.生命球",
+    "currency": "银币",
+    "price": 2625
+  },
+  {
+    "id": "convenience-5",
+    "source": "video:BV1AB4y1k7E7；视频分析_彩云传说活动攻略 随手小卖部价格表",
+    "name": "随手小卖部",
+    "item": "三品.生命球",
+    "currency": "银币",
+    "price": 6562
+  },
+  {
+    "id": "convenience-6",
+    "source": "video:BV1AB4y1k7E7；视频分析_彩云传说活动攻略 随手小卖部价格表",
+    "name": "随手小卖部",
+    "item": "记忆之笛",
+    "currency": "银币",
+    "price": 1750
+  },
+  {
+    "id": "convenience-7",
+    "source": "video:BV1AB4y1k7E7；视频分析_彩云传说活动攻略 随手小卖部价格表",
+    "name": "随手小卖部",
+    "item": "记忆之海螺",
+    "currency": "银币",
+    "price": 17500
+  },
+  {
+    "id": "convenience-8",
+    "source": "video:BV1AB4y1k7E7；视频分析_彩云传说活动攻略 随手小卖部价格表",
+    "name": "随手小卖部",
+    "item": "宠物命名卡",
+    "currency": "银币",
+    "price": 4375
+  }
+]

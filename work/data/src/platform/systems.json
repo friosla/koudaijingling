@@ -1,0 +1,4 @@
+[
+  {"id":"arena_local","source":"synthetic:【平衡】离线竞技场","initial_points":100,"win_points":25,"loss_points":10,"opponents":[{"monster":"arena-rookie","min_level":1,"max_level":7,"points":110,"greeting":"离线练习挑战开始"},{"monster":"arena-veteran","min_level":8,"max_level":999,"points":120,"greeting":"离线进阶挑战开始"}],"reward_tiers":[{"max_rank":1,"items":{"灵魂粉末":300,"高级精灵球":1},"silver":1000},{"max_rank":999,"items":{"灵魂粉末":100},"silver":300}]},
+  {"id":"local_log","source":"synthetic:【平衡】本地日志与广播","limit":80,"display_limit":8,"message_chars":160,"broadcast_default":true,"interval_seconds":180,"idle_seconds":20,"channels":{"all":"综合","local":"本地"}}
+]

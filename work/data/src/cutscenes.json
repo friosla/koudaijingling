@@ -1,0 +1,1442 @@
+{
+  "q0": {
+    "quest_id": "0",
+    "scene": "east",
+    "token": "q0",
+    "steps": [
+      {
+        "op": "fade",
+        "suffix": "0"
+      },
+      {
+        "op": "turn",
+        "id": 1,
+        "facing": "left"
+      },
+      {
+        "op": "spawn",
+        "id": 10,
+        "name": "桃子",
+        "sprite": 2018,
+        "action": 0,
+        "x": 8,
+        "y": 6
+      },
+      {
+        "op": "turn",
+        "id": 10,
+        "facing": "right"
+      },
+      {
+        "op": "spawn",
+        "id": 11,
+        "name": "七色羽",
+        "sprite": 129,
+        "action": 0,
+        "x": 6,
+        "y": 6
+      },
+      {
+        "op": "turn",
+        "id": 11,
+        "facing": "right"
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 2,
+        "ticks": 36000
+      },
+      {
+        "op": "move",
+        "id": 10,
+        "path": [
+          [
+            8,
+            6
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            10,
+            6
+          ]
+        ],
+        "facing": "right"
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 3,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 4,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 5,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 6,
+        "ticks": 36000
+      },
+      {
+        "op": "move",
+        "id": 10,
+        "path": [
+          [
+            10,
+            6
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "facing": "left"
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 7,
+        "ticks": 36000
+      },
+      {
+        "op": "move",
+        "id": 10,
+        "path": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            5
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "facing": "left"
+      },
+      {
+        "op": "move",
+        "id": 11,
+        "path": [
+          [
+            6,
+            6
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "facing": "left"
+      },
+      {
+        "op": "fade",
+        "suffix": "0"
+      },
+      {
+        "op": "spawn",
+        "id": 20,
+        "name": "凤凰神炎",
+        "sprite": 1004,
+        "action": 0,
+        "x": 9,
+        "y": 6
+      },
+      {
+        "op": "move",
+        "id": 20,
+        "path": [
+          [
+            9,
+            6
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        "facing": "left"
+      },
+      {
+        "op": "remove",
+        "id": 20
+      },
+      {
+        "op": "shake",
+        "ticks": 6
+      },
+      {
+        "op": "move",
+        "id": 11,
+        "path": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            5
+          ]
+        ],
+        "facing": "right"
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 8,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 9,
+        "ticks": 36000
+      },
+      {
+        "op": "turn",
+        "id": 10,
+        "facing": "right"
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 10,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 11,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 12,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 13,
+        "ticks": 36000
+      },
+      {
+        "op": "fade",
+        "suffix": "0"
+      },
+      {
+        "op": "remove",
+        "id": 11
+      },
+      {
+        "op": "remove",
+        "id": 10
+      },
+      {
+        "op": "callback",
+        "cmd": "storyfx reload east 11 7"
+      },
+      {
+        "op": "turn",
+        "id": 1,
+        "facing": "left"
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 14,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 15,
+        "ticks": 36000
+      }
+    ]
+  },
+  "q5": {
+    "quest_id": "5",
+    "scene": "school",
+    "token": "q5",
+    "steps": [
+      {
+        "op": "fade",
+        "suffix": "0"
+      },
+      {
+        "op": "spawn",
+        "id": 10,
+        "name": "桃子",
+        "sprite": 2018,
+        "action": 0,
+        "x": 12,
+        "y": 6
+      },
+      {
+        "op": "turn",
+        "id": 10,
+        "facing": "left"
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 61,
+        "ticks": 36000
+      },
+      {
+        "op": "move",
+        "id": 1,
+        "path": [
+          [
+            16,
+            3
+          ],
+          [
+            16,
+            4
+          ],
+          [
+            16,
+            5
+          ],
+          [
+            16,
+            6
+          ]
+        ],
+        "facing": "left"
+      },
+      {
+        "op": "move",
+        "id": 10,
+        "path": [
+          [
+            12,
+            6
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            14,
+            6
+          ]
+        ],
+        "facing": "right"
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 62,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 63,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 64,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 65,
+        "ticks": 36000
+      },
+      {
+        "op": "move",
+        "id": 10,
+        "path": [
+          [
+            14,
+            6
+          ],
+          [
+            15,
+            6
+          ],
+          [
+            15,
+            5
+          ],
+          [
+            15,
+            4
+          ],
+          [
+            15,
+            3
+          ],
+          [
+            15,
+            2
+          ],
+          [
+            15,
+            1
+          ]
+        ],
+        "facing": "up"
+      },
+      {
+        "op": "remove",
+        "id": 10
+      },
+      {
+        "op": "move",
+        "id": 1,
+        "path": [
+          [
+            16,
+            6
+          ],
+          [
+            15,
+            6
+          ],
+          [
+            14,
+            6
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            12,
+            6
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            10,
+            6
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "facing": "left"
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 66,
+        "ticks": 36000
+      }
+    ]
+  },
+  "q8": {
+    "quest_id": "8",
+    "scene": "north",
+    "token": "q8",
+    "steps": [
+      {
+        "op": "fade",
+        "suffix": "0"
+      },
+      {
+        "op": "turn",
+        "id": 1,
+        "facing": "up"
+      },
+      {
+        "op": "spawn",
+        "id": 10,
+        "name": "桃子",
+        "sprite": 2018,
+        "action": 0,
+        "x": 5,
+        "y": 6
+      },
+      {
+        "op": "turn",
+        "id": 10,
+        "facing": "up"
+      },
+      {
+        "op": "spawn",
+        "id": 11,
+        "name": "七色羽",
+        "sprite": 129,
+        "action": 0,
+        "x": 7,
+        "y": 6
+      },
+      {
+        "op": "turn",
+        "id": 11,
+        "facing": "right"
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 102,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 103,
+        "ticks": 36000
+      },
+      {
+        "op": "move",
+        "id": 1,
+        "path": [
+          [
+            6,
+            14
+          ],
+          [
+            6,
+            13
+          ],
+          [
+            6,
+            12
+          ],
+          [
+            6,
+            11
+          ]
+        ],
+        "facing": "up"
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 104,
+        "ticks": 36000
+      },
+      {
+        "op": "move",
+        "id": 10,
+        "path": [
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            6,
+            9
+          ]
+        ],
+        "facing": "down"
+      },
+      {
+        "op": "move",
+        "id": 11,
+        "path": [
+          [
+            7,
+            6
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "facing": "left"
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 105,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 106,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 107,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 108,
+        "ticks": 36000
+      },
+      {
+        "op": "move",
+        "id": 10,
+        "path": [
+          [
+            6,
+            9
+          ],
+          [
+            6,
+            10
+          ]
+        ],
+        "facing": "down"
+      },
+      {
+        "op": "move",
+        "id": 11,
+        "path": [
+          [
+            7,
+            8
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            5,
+            10
+          ]
+        ],
+        "facing": "down"
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 109,
+        "ticks": 36000
+      },
+      {
+        "op": "move",
+        "id": 10,
+        "path": [
+          [
+            6,
+            10
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            5,
+            12
+          ],
+          [
+            5,
+            13
+          ],
+          [
+            5,
+            14
+          ]
+        ],
+        "facing": "down"
+      },
+      {
+        "op": "move",
+        "id": 11,
+        "path": [
+          [
+            5,
+            10
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            5,
+            12
+          ],
+          [
+            5,
+            13
+          ]
+        ],
+        "facing": "down"
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 110,
+        "ticks": 36000
+      },
+      {
+        "op": "fade",
+        "suffix": "a"
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 111,
+        "ticks": 36000
+      },
+      {
+        "op": "fade",
+        "suffix": "0"
+      },
+      {
+        "op": "remove",
+        "id": 10
+      },
+      {
+        "op": "remove",
+        "id": 11
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 112,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 113,
+        "ticks": 36000
+      }
+    ]
+  },
+  "q9": {
+    "quest_id": "9",
+    "scene": "east",
+    "token": "q9",
+    "steps": [
+      {
+        "op": "fade",
+        "suffix": "0"
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 124,
+        "ticks": 36000
+      },
+      {
+        "op": "spawn",
+        "id": 10,
+        "name": "桃子",
+        "sprite": 2018,
+        "action": 0,
+        "x": 6,
+        "y": 7
+      },
+      {
+        "op": "turn",
+        "id": 10,
+        "facing": "left"
+      },
+      {
+        "op": "spawn",
+        "id": 11,
+        "name": "七色羽",
+        "sprite": 129,
+        "action": 0,
+        "x": 7,
+        "y": 7
+      },
+      {
+        "op": "turn",
+        "id": 11,
+        "facing": "left"
+      },
+      {
+        "op": "move",
+        "id": 1,
+        "path": [
+          [
+            1,
+            9
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "facing": "right"
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 125,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 126,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 127,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 128,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 129,
+        "ticks": 36000
+      },
+      {
+        "op": "move",
+        "id": 10,
+        "path": [
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            12,
+            7
+          ]
+        ],
+        "facing": "right"
+      },
+      {
+        "op": "move",
+        "id": 11,
+        "path": [
+          [
+            7,
+            7
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            10,
+            7
+          ]
+        ],
+        "facing": "right"
+      },
+      {
+        "op": "move",
+        "id": 1,
+        "path": [
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            7
+          ]
+        ],
+        "facing": "right"
+      },
+      {
+        "op": "shake",
+        "ticks": 10
+      },
+      {
+        "op": "wait",
+        "ticks": 16
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 130,
+        "ticks": 36000
+      },
+      {
+        "op": "fade",
+        "suffix": "0"
+      },
+      {
+        "op": "callback",
+        "cmd": "storyfx reload ruins 7 7"
+      },
+      {
+        "op": "spawn",
+        "id": 10,
+        "name": "桃子",
+        "sprite": 2018,
+        "action": 0,
+        "x": 12,
+        "y": 7
+      },
+      {
+        "op": "turn",
+        "id": 10,
+        "facing": "right"
+      },
+      {
+        "op": "spawn",
+        "id": 11,
+        "name": "七色羽",
+        "sprite": 129,
+        "action": 0,
+        "x": 10,
+        "y": 7
+      },
+      {
+        "op": "turn",
+        "id": 11,
+        "facing": "right"
+      },
+      {
+        "op": "spawn",
+        "id": 12,
+        "name": "机械熊",
+        "sprite": 2022,
+        "action": 0,
+        "x": 13,
+        "y": 6
+      },
+      {
+        "op": "turn",
+        "id": 12,
+        "facing": "down"
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 131,
+        "ticks": 36000
+      },
+      {
+        "op": "move",
+        "id": 12,
+        "path": [
+          [
+            13,
+            6
+          ],
+          [
+            12,
+            6
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "facing": "left"
+      },
+      {
+        "op": "move",
+        "id": 10,
+        "path": [
+          [
+            12,
+            7
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "facing": "left"
+      },
+      {
+        "op": "fade",
+        "suffix": "0"
+      },
+      {
+        "op": "fade",
+        "suffix": "0"
+      },
+      {
+        "op": "move",
+        "id": 10,
+        "path": [
+          [
+            11,
+            7
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "facing": "left"
+      },
+      {
+        "op": "remove",
+        "id": 10
+      },
+      {
+        "op": "spawn",
+        "id": 10,
+        "name": "桃子",
+        "sprite": 2019,
+        "action": 0,
+        "x": 4,
+        "y": 7
+      },
+      {
+        "op": "move",
+        "id": 1,
+        "path": [
+          [
+            7,
+            7
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            5,
+            7
+          ]
+        ],
+        "facing": "left"
+      },
+      {
+        "op": "move",
+        "id": 11,
+        "path": [
+          [
+            10,
+            7
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            5,
+            8
+          ]
+        ],
+        "facing": "left"
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 132,
+        "ticks": 36000
+      },
+      {
+        "op": "move",
+        "id": 12,
+        "path": [
+          [
+            11,
+            6
+          ],
+          [
+            10,
+            6
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "facing": "down"
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 133,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 134,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 135,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 136,
+        "ticks": 36000
+      },
+      {
+        "op": "move",
+        "id": 11,
+        "path": [
+          [
+            5,
+            8
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            7
+          ]
+        ],
+        "facing": "right"
+      },
+      {
+        "op": "spawn",
+        "id": 21,
+        "name": "光爆冲击波",
+        "sprite": 1004,
+        "action": 0,
+        "x": 8,
+        "y": 7
+      },
+      {
+        "op": "move",
+        "id": 21,
+        "path": [
+          [
+            8,
+            7
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "facing": "right"
+      },
+      {
+        "op": "remove",
+        "id": 21
+      },
+      {
+        "op": "shake",
+        "ticks": 10
+      },
+      {
+        "op": "fade",
+        "suffix": "a"
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 137,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 138,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 139,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 140,
+        "ticks": 36000
+      },
+      {
+        "op": "remove",
+        "id": 10
+      },
+      {
+        "op": "remove",
+        "id": 11
+      },
+      {
+        "op": "remove",
+        "id": 12
+      },
+      {
+        "op": "fade",
+        "suffix": "0"
+      },
+      {
+        "op": "callback",
+        "cmd": "storyfx reload mayor 6 10"
+      },
+      {
+        "op": "turn",
+        "id": 1,
+        "facing": "up"
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 141,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 142,
+        "ticks": 36000
+      }
+    ]
+  },
+  "q11": {
+    "quest_id": "11",
+    "scene": "road",
+    "token": "q11",
+    "steps": [
+      {
+        "op": "fade",
+        "suffix": "0"
+      },
+      {
+        "op": "turn",
+        "id": 1,
+        "facing": "right"
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 166,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 167,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 168,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 169,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 170,
+        "ticks": 36000
+      }
+    ]
+  },
+  "q12": {
+    "quest_id": "12",
+    "scene": "plaza",
+    "token": "q12",
+    "steps": [
+      {
+        "op": "fade",
+        "suffix": "0"
+      },
+      {
+        "op": "move",
+        "id": 1,
+        "path": [
+          [
+            21,
+            12
+          ],
+          [
+            21,
+            11
+          ],
+          [
+            21,
+            10
+          ]
+        ],
+        "facing": "up"
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 171,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 172,
+        "ticks": 36000
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 173,
+        "ticks": 36000
+      },
+      {
+        "op": "move",
+        "id": 1,
+        "path": [
+          [
+            21,
+            10
+          ],
+          [
+            21,
+            9
+          ],
+          [
+            21,
+            8
+          ],
+          [
+            21,
+            7
+          ],
+          [
+            21,
+            6
+          ]
+        ],
+        "facing": "up"
+      },
+      {
+        "op": "dialogue",
+        "dialogue_id": 174,
+        "ticks": 36000
+      }
+    ]
+  }
+}

@@ -1,0 +1,149 @@
+[
+  {
+    "id": "五品.镶银长裤",
+    "source": "work/research/闪光平原/dialogue.tsv:142",
+    "equipment": true,
+    "attack": 0,
+    "defense": 9,
+    "hp": 22,
+    "replaces": "三品.镶银长裤"
+  },
+  {
+    "id": "二品.追风靴",
+    "source": "work/research/闪光平原/dialogue.tsv:373",
+    "equipment": true,
+    "attack": 0,
+    "defense": 8,
+    "hp": 20
+  },
+  {
+    "id": "四品.黑曜剑",
+    "source": "work/research/闪光平原/dialogue.tsv:48",
+    "equipment": true,
+    "attack": 46,
+    "defense": 0,
+    "hp": 0,
+    "weapon": true,
+    "stats_source": "【平衡】普通玩家武器攻击"
+  },
+  {
+    "id": "锻皇的笔记",
+    "source": "work/research/闪光平原/dialogue.tsv:49",
+    "equipment": false,
+    "attack": 0,
+    "defense": 0,
+    "hp": 0
+  },
+  {
+    "id": "1.5倍经验卡",
+    "source": "work/research/闪光平原/dialogue.tsv:68",
+    "equipment": false,
+    "attack": 0,
+    "defense": 0,
+    "hp": 0
+  },
+  {
+    "id": "五彩郁金香",
+    "source": "work/research/闪光平原/dialogue.tsv:161",
+    "equipment": false,
+    "attack": 0,
+    "defense": 0,
+    "hp": 0
+  },
+  {
+    "id": "五彩花环",
+    "source": "work/research/闪光平原/dialogue.tsv:199",
+    "equipment": false,
+    "attack": 0,
+    "defense": 0,
+    "hp": 0
+  },
+  {
+    "id": "净化圣水",
+    "source": "work/research/闪光平原/dialogue.tsv:229",
+    "equipment": false,
+    "attack": 0,
+    "defense": 0,
+    "hp": 0
+  },
+  {
+    "id": "鹅黄草",
+    "source": "work/research/闪光平原/dialogue.tsv:361",
+    "equipment": false,
+    "attack": 0,
+    "defense": 0,
+    "hp": 0
+  },
+  {
+    "id": "契约项链",
+    "source": "work/research/闪光平原/dialogue.tsv:382",
+    "equipment": false,
+    "attack": 0,
+    "defense": 0,
+    "hp": 0
+  },
+  {
+    "id": "闪光神玉",
+    "source": "work/research/闪光平原/dialogue.tsv:435",
+    "equipment": false,
+    "attack": 0,
+    "defense": 0,
+    "hp": 0
+  },
+  {
+    "id": "财宝.浩沙石",
+    "source": "work/research/闪光平原/dialogue.tsv:354",
+    "equipment": false,
+    "attack": 0,
+    "defense": 0,
+    "hp": 0
+  },
+  {
+    "id": "财宝.猫眼石",
+    "source": "work/research/闪光平原/dialogue.tsv:408",
+    "equipment": false,
+    "attack": 0,
+    "defense": 0,
+    "hp": 0
+  },
+  {
+    "id": "一品.攻击宝石碎片",
+    "source": "work/research/闪光平原/dialogue.tsv:106",
+    "equipment": false,
+    "attack": 0,
+    "defense": 0,
+    "hp": 0
+  },
+  {
+    "id": "记忆之笛",
+    "source": "work/research/闪光平原/dialogue.tsv:259",
+    "equipment": false,
+    "attack": 0,
+    "defense": 0,
+    "hp": 0
+  },
+  {
+    "id": "财宝.紫水晶",
+    "source": "work/research/闪光平原/dialogue.tsv:313",
+    "equipment": false,
+    "attack": 0,
+    "defense": 0,
+    "hp": 0
+  },
+  {
+    "id": "财宝.祖母绿",
+    "source": "work/research/闪光平原/dialogue.tsv:313",
+    "equipment": false,
+    "attack": 0,
+    "defense": 0,
+    "hp": 0
+  },
+  {
+    "id": "精灵球",
+    "source": "work/research/闪光平原/dialogue.tsv:356",
+    "equipment": false,
+    "attack": 0,
+    "defense": 0,
+    "hp": 0
+  }
+]

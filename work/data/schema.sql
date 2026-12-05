@@ -1,0 +1,22 @@
+-- JSON arrays retain ordered dialogue, frame references and reward bundles.
+CREATE TABLE maps (id TEXT PRIMARY KEY, source TEXT NOT NULL CHECK(length(source)>0), entry TEXT NOT NULL CHECK(json_valid(entry) AND json_extract(entry,'$.id')=id));
+CREATE TABLE portals (id TEXT PRIMARY KEY, source TEXT NOT NULL CHECK(length(source)>0), entry TEXT NOT NULL CHECK(json_valid(entry) AND json_extract(entry,'$.id')=id));
+CREATE TABLE npcs (id TEXT PRIMARY KEY, source TEXT NOT NULL CHECK(length(source)>0), entry TEXT NOT NULL CHECK(json_valid(entry) AND json_extract(entry,'$.id')=id));
+CREATE TABLE dialogue (id TEXT PRIMARY KEY, source TEXT NOT NULL CHECK(length(source)>0), entry TEXT NOT NULL CHECK(json_valid(entry) AND json_extract(entry,'$.id')=id));
+CREATE TABLE quests (id TEXT PRIMARY KEY, source TEXT NOT NULL CHECK(length(source)>0), entry TEXT NOT NULL CHECK(json_valid(entry) AND json_extract(entry,'$.id')=id));
+CREATE TABLE chests (id TEXT PRIMARY KEY, source TEXT NOT NULL CHECK(length(source)>0), entry TEXT NOT NULL CHECK(json_valid(entry) AND json_extract(entry,'$.id')=id));
+CREATE TABLE systems (id TEXT PRIMARY KEY, source TEXT NOT NULL CHECK(length(source)>0), entry TEXT NOT NULL CHECK(json_valid(entry) AND json_extract(entry,'$.id')=id));
+CREATE TABLE items (id TEXT PRIMARY KEY, source TEXT NOT NULL CHECK(length(source)>0), entry TEXT NOT NULL CHECK(json_valid(entry) AND json_extract(entry,'$.id')=id));
+CREATE TABLE shops (id TEXT PRIMARY KEY, source TEXT NOT NULL CHECK(length(source)>0), entry TEXT NOT NULL CHECK(json_valid(entry) AND json_extract(entry,'$.id')=id));
+CREATE TABLE monsters (id TEXT PRIMARY KEY, source TEXT NOT NULL CHECK(length(source)>0), entry TEXT NOT NULL CHECK(json_valid(entry) AND json_extract(entry,'$.id')=id));
+CREATE TABLE pets (id TEXT PRIMARY KEY, source TEXT NOT NULL CHECK(length(source)>0), entry TEXT NOT NULL CHECK(json_valid(entry) AND json_extract(entry,'$.id')=id));
+CREATE TABLE mercenaries (id TEXT PRIMARY KEY, source TEXT NOT NULL CHECK(length(source)>0), entry TEXT NOT NULL CHECK(json_valid(entry) AND json_extract(entry,'$.id')=id));
+CREATE TABLE levels (id TEXT PRIMARY KEY, source TEXT NOT NULL CHECK(length(source)>0), entry TEXT NOT NULL CHECK(json_valid(entry) AND json_extract(entry,'$.id')=id));
+CREATE TABLE formulas (id TEXT PRIMARY KEY, source TEXT NOT NULL CHECK(length(source)>0), entry TEXT NOT NULL CHECK(json_valid(entry) AND json_extract(entry,'$.id')=id));
+CREATE TABLE commerce (id TEXT PRIMARY KEY, source TEXT NOT NULL CHECK(length(source)>0), entry TEXT NOT NULL CHECK(json_valid(entry) AND json_extract(entry,'$.id')=id));
+CREATE TABLE broadcasts (id TEXT PRIMARY KEY, source TEXT NOT NULL CHECK(length(source)>0), entry TEXT NOT NULL CHECK(json_valid(entry) AND json_extract(entry,'$.id')=id));
+CREATE TABLE shortcuts (id TEXT PRIMARY KEY, source TEXT NOT NULL CHECK(length(source)>0), entry TEXT NOT NULL CHECK(json_valid(entry) AND json_extract(entry,'$.id')=id));
+CREATE TABLE chapters (id TEXT PRIMARY KEY, source TEXT NOT NULL CHECK(length(source)>0), entry TEXT NOT NULL CHECK(json_valid(entry) AND json_extract(entry,'$.id')=id));
+CREATE TABLE achievements (id TEXT PRIMARY KEY, source TEXT NOT NULL CHECK(length(source)>0), entry TEXT NOT NULL CHECK(json_valid(entry) AND json_extract(entry,'$.id')=id));
+CREATE TABLE recipes (id TEXT PRIMARY KEY, source TEXT NOT NULL CHECK(length(source)>0), entry TEXT NOT NULL CHECK(json_valid(entry) AND json_extract(entry,'$.id')=id));
+CREATE TABLE equipment_sets (id TEXT PRIMARY KEY, source TEXT NOT NULL CHECK(length(source)>0), entry TEXT NOT NULL CHECK(json_valid(entry) AND json_extract(entry,'$.id')=id));

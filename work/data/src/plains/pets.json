@@ -1,0 +1,33 @@
+[
+  {
+    "id": "fox",
+    "source": "work/research/闪光平原/systems.tsv:49",
+    "name": "赤尾狐",
+    "sprite": 248,
+    "resistance": [
+      3,
+      4
+    ],
+    "balls": {
+      "高级精灵球": 3,
+      "精灵球": 1
+    },
+    "qualities": [
+      "攻击",
+      "生命",
+      "速度",
+      "法力",
+      "防御"
+    ],
+    "quality_range": [
+      880,
+      1230
+    ],
+    "skills": [
+      "迅捷F",
+      "结界E",
+      "初级寻宝"
+    ],
+    "stats_source": "【平衡】普通玩家独立参数，未使用录像测试号属性或伤害"
+  }
+]

@@ -1,0 +1,803 @@
+[
+  {
+    "id": "2",
+    "source": "work/research/闪光镇/npc_roster.tsv:2",
+    "name": "桃子",
+    "scene": "east",
+    "pos": [
+      8,
+      6
+    ],
+    "sprite": 2018,
+    "facing": 0,
+    "location": "首次在闪光镇东路木桥东端（剧情后站木桥西侧）；宠物学校进门中上；闪光镇北正中上方瀑布前",
+    "appearance": "女性，金发，红色连衣裙，剧情被击倒后有平躺倒地精灵图",
+    "mark": "红色!（01:00–01:10 可接主线 1/5；剧情期间无）",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@00:13.00"
+  },
+  {
+    "id": "3",
+    "source": "work/research/闪光镇/npc_roster.tsv:3",
+    "name": "七色羽",
+    "scene": "east",
+    "pos": [
+      6,
+      6
+    ],
+    "sprite": 129,
+    "facing": 0,
+    "location": "随行于桃子身旁（东路木桥西/中；闪光镇北桃子右侧）",
+    "appearance": "彩翼凤凰形飞行宠物，紫粉橙黄羽毛与长尾",
+    "mark": "无",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@00:13.00"
+  },
+  {
+    "id": "4",
+    "source": "work/research/闪光镇/npc_roster.tsv:4",
+    "name": "生产导师.璃梦",
+    "scene": "market",
+    "pos": [
+      16,
+      11
+    ],
+    "sprite": 2006,
+    "facing": 0,
+    "location": "市场中右侧“装备”标识室内中央偏上",
+    "appearance": "男性/中性（文案称“他”），棕红发，红衣长袍（对话名有时简称“璃梦”）",
+    "mark": "红色!（01:16 交 1/5、01:30 接 2/5；02:48 已交后无）",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@01:15.50"
+  },
+  {
+    "id": "5",
+    "source": "work/research/闪光镇/npc_roster.tsv:5",
+    "name": "杂货商人.罗格",
+    "scene": "market",
+    "pos": [
+      17,
+      4
+    ],
+    "sprite": 2005,
+    "facing": 0,
+    "location": "市场右上角“武器”标识店铺内中央",
+    "appearance": "男性，红橙色竖立刺猬发，红紫铠甲/长袍",
+    "mark": "红色!（01:40–01:54 接交 3/5；02:48 已交后无）",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@01:15.50"
+  },
+  {
+    "id": "6",
+    "source": "work/research/闪光镇/npc_roster.tsv:6",
+    "name": "自动柜员机",
+    "scene": "market",
+    "pos": [
+      9,
+      9
+    ],
+    "sprite": 18,
+    "facing": 0,
+    "location": "市场中央主路东侧绿地边缘（宝箱#1，实为宝箱造型交互点）",
+    "appearance": "棕色金边宝箱外观（头顶名字与周围列表均称“自动柜员机”）",
+    "mark": "红色!（开启前，01:16–02:08；开启后无）",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@01:15.50"
+  },
+  {
+    "id": "7",
+    "source": "work/research/闪光镇/npc_roster.tsv:7",
+    "name": "卖报女孩.笛子",
+    "scene": "market",
+    "pos": [
+      4,
+      12
+    ],
+    "sprite": 2015,
+    "facing": 0,
+    "location": "市场西侧主路旁、小洞窟下方",
+    "appearance": "女性，浅蓝长发，粉红色长裙",
+    "mark": "无",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@01:15.50"
+  },
+  {
+    "id": "8",
+    "source": "work/research/闪光镇/npc_roster.tsv:8",
+    "name": "勤劳的兔子先生",
+    "scene": "market",
+    "pos": [
+      4,
+      14
+    ],
+    "sprite": 140,
+    "facing": 0,
+    "location": "市场西侧主路旁，紧贴卖报女孩.笛子下方",
+    "appearance": "探出绿色礼帽/圆桶的白色兔子",
+    "mark": "无",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@01:15.50"
+  },
+  {
+    "id": "9",
+    "source": "work/research/闪光镇/npc_roster.tsv:9",
+    "name": "传送管理员",
+    "scene": "market",
+    "pos": [
+      2,
+      14
+    ],
+    "sprite": 135,
+    "facing": 0,
+    "location": "市场西南角蓝色魔法阵正下方（紧邻左下角宝箱#8上方）",
+    "appearance": "男性，银白发，戴黑色宽边墨镜/眼罩，深褐长风衣配浅灰内衬（与闪耀广场“牧师.罗伯特”逐像素同模型）",
+    "mark": "无（其脚下宝箱#8顶红色!）",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@01:15.50"
+  },
+  {
+    "id": "10",
+    "source": "work/research/闪光镇/npc_roster.tsv:10",
+    "name": "礼物.小雪人",
+    "scene": "market",
+    "pos": [
+      11,
+      14
+    ],
+    "sprite": 492,
+    "facing": 0,
+    "location": "市场中南部绿地边缘（蓝色魔法圈上；头顶显示“礼物小雪人”，5键周围列表显示“礼物.小雪人”）",
+    "appearance": "大型白色毛绒雪人，带橙色小手/围巾与法杖",
+    "mark": "无",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@01:15.50"
+  },
+  {
+    "id": "11",
+    "source": "work/research/闪光镇/npc_roster.tsv:11",
+    "name": "宝箱",
+    "scene": "market",
+    "pos": [
+      2,
+      16
+    ],
+    "sprite": 18,
+    "facing": 0,
+    "location": "市场西南角传送管理员正下方草地（本视频未开启）",
+    "appearance": "棕色金边宝箱",
+    "mark": "红色!",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@01:15.50"
+  },
+  {
+    "id": "12",
+    "source": "work/research/闪光镇/npc_roster.tsv:12",
+    "name": "宠物教师.薇安",
+    "scene": "school",
+    "pos": [
+      8,
+      4
+    ],
+    "sprite": 2007,
+    "facing": 0,
+    "location": "教室正中上方黑板下方",
+    "appearance": "女性，金长发，蓝上衣配棕红短裙",
+    "mark": "红色!（03:23 接 4/5；06:11 交 4/5）",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@02:57.00"
+  },
+  {
+    "id": "13",
+    "source": "work/research/闪光镇/npc_roster.tsv:13",
+    "name": "宠物之魂大师",
+    "scene": "school",
+    "pos": [
+      5,
+      6
+    ],
+    "sprite": 2032,
+    "facing": 0,
+    "location": "教室左上方时钟与盆栽旁",
+    "appearance": "白胡子秃顶老人，蓝灰色长袍",
+    "mark": "红色!",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@02:57.00"
+  },
+  {
+    "id": "14",
+    "source": "work/research/闪光镇/npc_roster.tsv:14",
+    "name": "宠物.企鹅先生",
+    "scene": "school",
+    "pos": [
+      6,
+      10
+    ],
+    "sprite": 161,
+    "facing": 0,
+    "location": "教室中左书桌旁",
+    "appearance": "蓝色圆胖企鹅，白色肚皮上有黑色字母标识",
+    "mark": "红色!",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@02:57.00"
+  },
+  {
+    "id": "15",
+    "source": "work/research/闪光镇/npc_roster.tsv:15",
+    "name": "宠物.美人鱼",
+    "scene": "school",
+    "pos": [
+      11,
+      10
+    ],
+    "sprite": 156,
+    "facing": 0,
+    "location": "教室中右书桌前",
+    "appearance": "青绿长发，红色鱼尾的人鱼",
+    "mark": "无",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@02:57.00"
+  },
+  {
+    "id": "16",
+    "source": "work/research/闪光镇/npc_roster.tsv:16",
+    "name": "宝箱",
+    "scene": "school",
+    "pos": [
+      15,
+      10
+    ],
+    "sprite": 18,
+    "facing": 0,
+    "location": "教室外东侧草地木栅栏下方",
+    "appearance": "棕色金边宝箱",
+    "mark": "红色!（03:38 开启前；开启后无）",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@02:57.00"
+  },
+  {
+    "id": "17",
+    "source": "work/research/闪光镇/npc_roster.tsv:17",
+    "name": "宝箱",
+    "scene": "school",
+    "pos": [
+      3,
+      12
+    ],
+    "sprite": 18,
+    "facing": 0,
+    "location": "教室内左下墙角绿花上方",
+    "appearance": "棕色金边宝箱",
+    "mark": "红色!（04:02 开启前；开启后无）",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@02:57.00"
+  },
+  {
+    "id": "18",
+    "source": "work/research/闪光镇/npc_roster.tsv:18",
+    "name": "宝箱",
+    "scene": "wild",
+    "pos": [
+      4,
+      10
+    ],
+    "sprite": 18,
+    "facing": 0,
+    "location": "主路中段左侧树丛旁（“战斗按9自动打怪”字样左上方）",
+    "appearance": "棕色金边宝箱",
+    "mark": "红色!（04:13 开启前；开启后无）",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@04:07.00"
+  },
+  {
+    "id": "19",
+    "source": "work/research/闪光镇/npc_roster.tsv:19",
+    "name": "螳螂",
+    "scene": "wild",
+    "pos": null,
+    "sprite": 116,
+    "facing": 0,
+    "location": "战斗画面魔法阵右侧（地图无明雷，系统提示称“螳螂怪”，任务称“螳螂”）",
+    "appearance": "绿色直立双镰刀螳螂精灵（Lv.3）",
+    "mark": "无",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@04:18.50"
+  },
+  {
+    "id": "20",
+    "source": "work/research/闪光镇/npc_roster.tsv:20",
+    "name": "跳跳猪",
+    "scene": "school",
+    "pos": null,
+    "sprite": 117,
+    "facing": 0,
+    "location": "紧跟主角李白100身后，战斗中站主角前方",
+    "appearance": "浅褐色梨形身体+螺旋弹簧尾+头顶棕色圆球（对应跳跳猪/珍珠猪造型；对话框图标、随行图与战斗图外观一致，均为 c/117 形态之棕褐配色变体）",
+    "mark": "无",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@03:29.50"
+  },
+  {
+    "id": "21",
+    "source": "work/research/闪光镇/npc_roster.tsv:21",
+    "name": "打包的兔子",
+    "scene": "north",
+    "pos": [
+      6,
+      6
+    ],
+    "sprite": 251,
+    "facing": 0,
+    "location": "瀑布下方中央草地（身旁地面印“91查看任务”）",
+    "appearance": "橙棕色直立大耳兔子，怀抱一根胡萝卜",
+    "mark": "无",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@06:24.00"
+  },
+  {
+    "id": "22",
+    "source": "work/research/闪光镇/npc_roster.tsv:22",
+    "name": "宝箱",
+    "scene": "north",
+    "pos": [
+      10,
+      5
+    ],
+    "sprite": 18,
+    "facing": 0,
+    "location": "东侧高台阶上方草地",
+    "appearance": "棕色金边宝箱",
+    "mark": "红色!（07:19 开启前；开启后无）",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@06:24.00"
+  },
+  {
+    "id": "23",
+    "source": "work/research/闪光镇/npc_roster.tsv:23",
+    "name": "宝箱",
+    "scene": "north",
+    "pos": [
+      0,
+      5
+    ],
+    "sprite": 18,
+    "facing": 0,
+    "location": "西侧小木桥对面树丛后",
+    "appearance": "棕色金边宝箱",
+    "mark": "红色!（07:26 开启前；开启后无）",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@06:24.00"
+  },
+  {
+    "id": "24",
+    "source": "work/research/闪光镇/npc_roster.tsv:24",
+    "name": "机械熊",
+    "scene": "east",
+    "pos": null,
+    "sprite": 2022,
+    "facing": 0,
+    "location": "08:22 摧毁东侧红顶屋后出现于废墟前，随后过桥至西侧",
+    "appearance": "红黑重甲巨型机械熊，胸口与肩部带红色护甲",
+    "mark": "无",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@08:22.00"
+  },
+  {
+    "id": "25",
+    "source": "work/research/闪光镇/npc_roster.tsv:25",
+    "name": "镇长.罗克萨斯",
+    "scene": "mayor",
+    "pos": [
+      5,
+      9
+    ],
+    "sprite": 2000,
+    "facing": 0,
+    "location": "屋内中左侧木地板（剧情框简称“罗克萨斯”，任务框与头顶为“镇长.罗克萨斯”）",
+    "appearance": "银白发带胡须中年/老年男性，深灰蓝西装马甲",
+    "mark": "红色!（09:09–10:24 全程可见白底红色!，气泡中心 x≈303 垂直对齐其名牌正上方，紧邻左侧宝箱送礼使者名牌“者”字旁）",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@09:09.50"
+  },
+  {
+    "id": "26",
+    "source": "work/research/闪光镇/npc_roster.tsv:26",
+    "name": "troodo使者",
+    "scene": "mayor",
+    "pos": [
+      2,
+      4
+    ],
+    "sprite": 2074,
+    "facing": 0,
+    "location": "屋内左上角木柜左侧",
+    "appearance": "金发男性青年，浅蓝/青色上衣配蓝裤",
+    "mark": "无",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@09:09.50"
+  },
+  {
+    "id": "27",
+    "source": "work/research/闪光镇/npc_roster.tsv:27",
+    "name": "宠物转生大师",
+    "scene": "mayor",
+    "pos": [
+      7,
+      5
+    ],
+    "sprite": 2016,
+    "facing": 0,
+    "location": "屋内上方中央偏左（长桌前）",
+    "appearance": "金发女性，紫金色长裙",
+    "mark": "无",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@09:09.50"
+  },
+  {
+    "id": "28",
+    "source": "work/research/闪光镇/npc_roster.tsv:28",
+    "name": "坐骑驯养师",
+    "scene": "mayor",
+    "pos": [
+      9,
+      4
+    ],
+    "sprite": 565,
+    "facing": 0,
+    "location": "屋内上方中央偏右",
+    "appearance": "红帽/红披风骑士，骑乘白色带翼坐骑（陆行鸟/天马形）",
+    "mark": "红色!",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@09:09.50"
+  },
+  {
+    "id": "29",
+    "source": "work/research/闪光镇/npc_roster.tsv:29",
+    "name": "宠物合成大师",
+    "scene": "mayor",
+    "pos": [
+      11,
+      5
+    ],
+    "sprite": 2055,
+    "facing": 0,
+    "location": "屋内右上角宝箱正上方",
+    "appearance": "金黄竖发/皇冠造型，绿底金边长袍铠甲",
+    "mark": "无（其下方宝箱#7开启前顶红色!）",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@09:09.50"
+  },
+  {
+    "id": "30",
+    "source": "work/research/闪光镇/npc_roster.tsv:30",
+    "name": "宝箱送礼使者",
+    "scene": "mayor",
+    "pos": [
+      2,
+      9
+    ],
+    "sprite": 2007,
+    "facing": 0,
+    "location": "屋内中左靠墙（镇长.罗克萨斯左上方）",
+    "appearance": "金发女性，红蓝礼服长裙",
+    "mark": "无（4×复核：原误读为?的气泡实为白底红色!，且坐标 x≈303 实属右侧镇长.罗克萨斯正上方；09:48后其裙摆处新增白底红色!对齐下方神兽大师正上方，宝箱送礼使者自身名牌上方为空地板无气泡）",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@09:09.50"
+  },
+  {
+    "id": "31",
+    "source": "work/research/闪光镇/npc_roster.tsv:31",
+    "name": "神兽大师",
+    "scene": "mayor",
+    "pos": [
+      2,
+      13
+    ],
+    "sprite": 2033,
+    "facing": 0,
+    "location": "屋内左下偏中（镇长.罗克萨斯左下方）",
+    "appearance": "紫发女性，背后展开一对巨大白色天使羽翼",
+    "mark": "无→红色!（09:12–09:36 无气泡；09:48 交5/5后名牌正上方 x≈215 出现白底红色!，视觉上叠压上方宝箱送礼使者裙摆，见 t_09m48s.png、t_10m24s.png）",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@09:09.50"
+  },
+  {
+    "id": "32",
+    "source": "work/research/闪光镇/npc_roster.tsv:32",
+    "name": "SS圣宠兑换使者",
+    "scene": "mayor",
+    "pos": [
+      2,
+      17
+    ],
+    "sprite": 2071,
+    "facing": 0,
+    "location": "屋内左下角门廊上方",
+    "appearance": "粉发女性，深紫/黑色紧身长裙",
+    "mark": "无",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@09:09.50"
+  },
+  {
+    "id": "33",
+    "source": "work/research/闪光镇/npc_roster.tsv:33",
+    "name": "神秘宠训师",
+    "scene": "mayor",
+    "pos": [
+      9,
+      13
+    ],
+    "sprite": 2056,
+    "facing": 0,
+    "location": "屋内中右侧方桌正下方",
+    "appearance": "戴深紫尖顶魔女/法师帽，紫红长袍",
+    "mark": "红色!",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@09:09.50"
+  },
+  {
+    "id": "34",
+    "source": "work/research/闪光镇/npc_roster.tsv:34",
+    "name": "小雪球",
+    "scene": "mayor",
+    "pos": [
+      12,
+      16
+    ],
+    "sprite": 602,
+    "facing": 0,
+    "location": "屋内右下角窗前",
+    "appearance": "大型白色圆胖兔子/雪球精灵，长耳带蓝色光效粒子",
+    "mark": "无",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@09:09.50"
+  },
+  {
+    "id": "35",
+    "source": "work/research/闪光镇/npc_roster.tsv:35",
+    "name": "宝箱",
+    "scene": "mayor",
+    "pos": [
+      12,
+      7
+    ],
+    "sprite": 18,
+    "facing": 0,
+    "location": "屋内右上角宠物合成大师正下方",
+    "appearance": "棕色金边宝箱",
+    "mark": "红色!（09:33 开启前；09:36 开启后消失）",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@09:09.50"
+  },
+  {
+    "id": "36",
+    "source": "work/research/闪光镇/npc_roster.tsv:36",
+    "name": "家族管理员",
+    "scene": "ruins",
+    "pos": [
+      2,
+      8
+    ],
+    "sprite": 2028,
+    "facing": 0,
+    "location": "西侧主路旁（原桃子开场位置偏左）",
+    "appearance": "蓝衣蓝帽带胡须男性官员",
+    "mark": "无",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@10:27.50"
+  },
+  {
+    "id": "37",
+    "source": "work/research/闪光镇/npc_roster.tsv:37",
+    "name": "宠物驯养领奖处",
+    "scene": "ruins",
+    "pos": [
+      7,
+      5
+    ],
+    "sprite": 427,
+    "facing": 0,
+    "location": "左上黄顶屋门口正前方",
+    "appearance": "粉紫发女性，紫蓝色长裙",
+    "mark": "无",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@10:27.50"
+  },
+  {
+    "id": "38",
+    "source": "work/research/闪光镇/npc_roster.tsv:38",
+    "name": "礼品兑换员",
+    "scene": "road",
+    "pos": [
+      2,
+      8
+    ],
+    "sprite": 2004,
+    "facing": 0,
+    "location": "中央石台左侧草地",
+    "appearance": "戴红色兜帽/头巾、穿红白裙并手提小篮的女性",
+    "mark": "无",
+    "placement": "【推测】格位与朝向",
+    "confidence": "低",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@10:30.50"
+  },
+  {
+    "id": "39",
+    "source": "work/research/闪光镇/npc_roster.tsv:39",
+    "name": "引导员.清青",
+    "scene": "road",
+    "pos": [
+      7,
+      9
+    ],
+    "sprite": 2071,
+    "facing": 0,
+    "location": "中央石台右侧草地（07:41 每日奖励文案误写为“指引员.清青”）",
+    "appearance": "粉红发紫黑长裙精灵，对话时右侧弹出大幅紫粉长发尖耳精灵二次元半身立绘",
+    "mark": "红色!",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@10:30.50"
+  },
+  {
+    "id": "40",
+    "source": "work/research/闪光镇/npc_roster.tsv:40",
+    "name": "镇长.西斯",
+    "scene": "plaza",
+    "pos": [
+      8,
+      7
+    ],
+    "sprite": 2013,
+    "facing": 0,
+    "location": "广场右上方草地（门牌“宠物学校”右侧）",
+    "appearance": "灰白发际线后移中年/老年男性，戴蓝色眼镜，穿浅蓝灰外套配白衬衫与红领结",
+    "mark": "红色!（可接主线 海神与混沌 1/6）",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@11:05.00"
+  },
+  {
+    "id": "41",
+    "source": "work/research/闪光镇/npc_roster.tsv:41",
+    "name": "精灵使者",
+    "scene": "plaza",
+    "pos": [
+      10,
+      7
+    ],
+    "sprite": "114a",
+    "facing": 0,
+    "location": "广场中上方“宠物学校”建筑左侧草地",
+    "appearance": "蓝灰背毛配米黄色圆肚的胖熊/卡比兽造型精灵",
+    "mark": "红色!",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@11:05.00"
+  },
+  {
+    "id": "42",
+    "source": "work/research/闪光镇/npc_roster.tsv:42",
+    "name": "生命球回收员",
+    "scene": "plaza",
+    "pos": [
+      12,
+      7
+    ],
+    "sprite": 2017,
+    "facing": 0,
+    "location": "广场左上方“冒险任务”红顶屋下方",
+    "appearance": "紫色刺猬发青年，穿青绿配橙色夹克并斜挎红袋、橙鞋",
+    "mark": "无",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@11:05.00"
+  },
+  {
+    "id": "43",
+    "source": "work/research/闪光镇/npc_roster.tsv:43",
+    "name": "牧师.罗伯特",
+    "scene": "plaza",
+    "pos": [
+      2,
+      8
+    ],
+    "sprite": 2036,
+    "facing": 0,
+    "location": "广场最左边缘（本篇名字首字被左缘裁切仅见“师.罗伯特”，完整前缀已由 work/research/闪光平原/frames/t_02m48s.png、ev_12m20s_75.png 确认）",
+    "appearance": "男性，银白发、戴黑色宽边墨镜/眼罩、深褐长风衣配浅灰内衬（4×放大确认与光芒市场“传送管理员”逐像素同模型）",
+    "mark": "红色!",
+    "placement": "【推测】格位与朝向",
+    "confidence": "低",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@11:05.00"
+  },
+  {
+    "id": "44",
+    "source": "work/research/闪光镇/npc_roster.tsv:44",
+    "name": "精彩公证员",
+    "scene": "plaza",
+    "pos": [
+      15,
+      8
+    ],
+    "sprite": 2000,
+    "facing": 0,
+    "location": "广场正中央空地",
+    "appearance": "白发白须戴眼镜穿黑西装与红领带男性（侧身面向左，与镇长.罗克萨斯同模型）",
+    "mark": "无",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@11:05.00"
+  },
+  {
+    "id": "45",
+    "source": "work/research/闪光镇/npc_roster.tsv:45",
+    "name": "彩儿",
+    "scene": "plaza",
+    "pos": [
+      19,
+      8
+    ],
+    "sprite": 2035,
+    "facing": 0,
+    "location": "广场中下方偏左草地边缘",
+    "appearance": "蓝色波浪卷发女性，穿红金镶边配白色内裙的宫廷长裙",
+    "mark": "无",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@11:05.00"
+  },
+  {
+    "id": "46",
+    "source": "work/research/闪光镇/npc_roster.tsv:46",
+    "name": "宝箱",
+    "scene": "plaza",
+    "pos": [
+      6,
+      12
+    ],
+    "sprite": 18,
+    "facing": 0,
+    "location": "广场下方中央偏右草地（闪光南路与闪光镇出口之间）",
+    "appearance": "棕色金边宝箱",
+    "mark": "红色!",
+    "placement": "【推测】格位与朝向",
+    "confidence": "高",
+    "reference": "video:诺基亚JAVA网游口袋精灵之英雄大陆（主线任务闪光镇篇） [BV1wf4y117fF].mp4@11:05.00"
+  }
+]

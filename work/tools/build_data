@@ -1,0 +1,10 @@
+#!/usr/bin/env python3
+import sys
+import argparse
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'server'))
+from content import compile_content
+parser=argparse.ArgumentParser(description='Compile and validate chapter content atomically')
+parser.add_argument('--data-dir',type=Path, help='Isolated data directory (schema.sql and src/)')
+args=parser.parse_args()
+print(f'已编译 {compile_content(args.data_dir)} 条内容记录')

@@ -1,0 +1,176 @@
+[
+  {
+    "id": "2小时技能挂机魂",
+    "source": "video:BV1g64y1c74z@05:11；work/research/闪光镇/systems.tsv:12,47；video:BV1pi4y1x7KC_p2@00:24；work/research/闪光平原/systems.tsv:22,29,58",
+    "equipment": false
+  },
+  {
+    "id": "5倍经验卡",
+    "source": "video:BV1g64y1c74z@05:11；work/research/闪光镇/systems.tsv:12,47；video:BV1pi4y1x7KC_p2@00:24；work/research/闪光平原/systems.tsv:22,29,58",
+    "equipment": false
+  },
+  {
+    "id": "VIP金卡",
+    "source": "video:BV1g64y1c74z@05:11；work/research/闪光镇/systems.tsv:12,47；video:BV1pi4y1x7KC_p2@00:24；work/research/闪光平原/systems.tsv:22,29,58",
+    "equipment": false
+  },
+  {
+    "id": "一周VIP金卡",
+    "source": "video:BV1g64y1c74z@05:11；work/research/闪光镇/systems.tsv:12,47；video:BV1pi4y1x7KC_p2@00:24；work/research/闪光平原/systems.tsv:22,29,58",
+    "equipment": false
+  },
+  {
+    "id": "一品.宠物贴纸袋(随机)",
+    "source": "video:BV1g64y1c74z@05:11；work/research/闪光镇/systems.tsv:12,47；video:BV1pi4y1x7KC_p2@00:24；work/research/闪光平原/systems.tsv:22,29,58",
+    "equipment": false
+  },
+  {
+    "id": "一天VIP金卡",
+    "source": "video:BV1g64y1c74z@05:11；work/research/闪光镇/systems.tsv:12,47；video:BV1pi4y1x7KC_p2@00:24；work/research/闪光平原/systems.tsv:22,29,58",
+    "equipment": false
+  },
+  {
+    "id": "二品.宠物经验宝典",
+    "source": "video:BV1g64y1c74z@05:11；work/research/闪光镇/systems.tsv:12,47；video:BV1pi4y1x7KC_p2@00:24；work/research/闪光平原/systems.tsv:22,29,58",
+    "equipment": false
+  },
+  {
+    "id": "二品.生命球",
+    "source": "video:BV1g64y1c74z@05:11；work/research/闪光镇/systems.tsv:12,47；video:BV1pi4y1x7KC_p2@00:24；work/research/闪光平原/systems.tsv:22,29,58",
+    "equipment": true,
+    "hp": 10,
+    "defense": 2,
+    "stats_source": "【平衡】二品生命球面板"
+  },
+  {
+    "id": "五品.宠物经验宝典",
+    "source": "video:BV1g64y1c74z@05:11；work/research/闪光镇/systems.tsv:12,47；video:BV1pi4y1x7KC_p2@00:24；work/research/闪光平原/systems.tsv:22,29,58",
+    "equipment": false
+  },
+  {
+    "id": "五品.生命球",
+    "source": "video:BV1g64y1c74z@05:11；work/research/闪光镇/systems.tsv:12,47；video:BV1pi4y1x7KC_p2@00:24；work/research/闪光平原/systems.tsv:22,29,58",
+    "equipment": false
+  },
+  {
+    "id": "仙丹",
+    "source": "video:BV1g64y1c74z@05:11；work/research/闪光镇/systems.tsv:12,47；video:BV1pi4y1x7KC_p2@00:24；work/research/闪光平原/systems.tsv:22,29,58",
+    "equipment": false
+  },
+  {
+    "id": "修复宝石(绑定)",
+    "source": "video:BV1g64y1c74z@05:11；work/research/闪光镇/systems.tsv:12,47；video:BV1pi4y1x7KC_p2@00:24；work/research/闪光平原/systems.tsv:22,29,58",
+    "equipment": false,
+    "bound": true
+  },
+  {
+    "id": "小卖部银会员卡",
+    "source": "video:BV1g64y1c74z@05:11；work/research/闪光镇/systems.tsv:12,47；video:BV1pi4y1x7KC_p2@00:24；work/research/闪光平原/systems.tsv:22,29,58",
+    "equipment": false
+  },
+  {
+    "id": "微型染发剂",
+    "source": "video:BV1g64y1c74z@05:11；work/research/闪光镇/systems.tsv:12,47；video:BV1pi4y1x7KC_p2@00:24；work/research/闪光平原/systems.tsv:22,29,58",
+    "equipment": false
+  },
+  {
+    "id": "灵魂粉末",
+    "source": "video:BV1g64y1c74z@05:11；work/research/闪光镇/systems.tsv:12,47；video:BV1pi4y1x7KC_p2@00:24；work/research/闪光平原/systems.tsv:22,29,58",
+    "equipment": false
+  },
+  {
+    "id": "神品.生命球",
+    "source": "video:BV1g64y1c74z@05:11；work/research/闪光镇/systems.tsv:12,47；video:BV1pi4y1x7KC_p2@00:24；work/research/闪光平原/systems.tsv:22,29,58",
+    "equipment": false
+  },
+  {
+    "id": "神品.邂逅之剑",
+    "source": "video:BV1g64y1c74z@05:11；work/research/闪光镇/systems.tsv:12,47；video:BV1pi4y1x7KC_p2@00:24；work/research/闪光平原/systems.tsv:22,29,58",
+    "equipment": true,
+    "weapon": true,
+    "attack": 44,
+    "level": 5,
+    "stats_source": "【平衡】Lv.5 武器攻击"
+  },
+  {
+    "id": "神秘颜料",
+    "source": "video:BV1g64y1c74z@05:11；work/research/闪光镇/systems.tsv:12,47；video:BV1pi4y1x7KC_p2@00:24；work/research/闪光平原/systems.tsv:22,29,58",
+    "equipment": false
+  },
+  {
+    "id": "离线挂机卡",
+    "source": "video:BV1g64y1c74z@05:11；work/research/闪光镇/systems.tsv:12,47；video:BV1pi4y1x7KC_p2@00:24；work/research/闪光平原/systems.tsv:22,29,58",
+    "equipment": false
+  },
+  {
+    "id": "锻造宝石",
+    "source": "video:BV1g64y1c74z@05:11；work/research/闪光镇/systems.tsv:12,47；video:BV1pi4y1x7KC_p2@00:24；work/research/闪光平原/systems.tsv:22,29,58",
+    "equipment": false
+  },
+  {
+    "id": "三品.生命球",
+    "source": "video:BV1AB4y1k7E7；视频分析_彩云传说活动攻略 随手小卖部价格表",
+    "equipment": true,
+    "hp": 20,
+    "defense": 3,
+    "stats_source": "【平衡】三品生命球面板"
+  },
+  {
+    "id": "记忆之海螺",
+    "source": "video:BV1AB4y1k7E7；视频分析_彩云传说活动攻略 随手小卖部价格表",
+    "equipment": false
+  },
+  {
+    "id": "财宝.黑玛瑙",
+    "source": "video:BV1pi4y1x7KC_p2@08:59",
+    "equipment": false,
+    "sale": "treasure",
+    "sale_price": 28
+  },
+  {
+    "id": "【帽子】五品.雀羽头带 ★配方",
+    "source": "【平衡】单机杂物样本",
+    "equipment": false,
+    "sale": "recipe",
+    "sale_price": 15
+  },
+  {
+    "id": "废报纸",
+    "source": "【平衡】单机杂物样本",
+    "equipment": false,
+    "sale": "paper",
+    "sale_price": 3
+  },
+  {
+    "id": "用光的生命球",
+    "source": "【平衡】单机杂物样本",
+    "equipment": false,
+    "sale": "orb",
+    "sale_price": 10
+  },
+  {
+    "id": "符文(伤害)",
+    "source": "video:BV1g64y1c74z；video:BV1454y1y7h4@00:08–00:59",
+    "equipment": false
+  },
+  {
+    "id": "符文充能石",
+    "source": "video:BV1g64y1c74z；video:BV1454y1y7h4@00:08–00:59",
+    "equipment": false
+  },
+  {
+    "id": "高级符文充能石",
+    "source": "video:BV1g64y1c74z；video:BV1454y1y7h4@00:08–00:59",
+    "equipment": false
+  },
+  {
+    "id": "符文强化石",
+    "source": "video:BV1g64y1c74z；video:BV1454y1y7h4@00:08–00:59",
+    "equipment": false
+  },
+  {
+    "id": "修复宝石",
+    "source": "video:BV1pi4y1x7KC_p2@02:59",
+    "equipment": false
+  }
+]

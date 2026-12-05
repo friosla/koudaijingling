@@ -1,0 +1,38 @@
+[
+  {
+    "id": "9",
+    "source": "work/research/闪光平原/systems.tsv:26",
+    "threshold": 3600,
+    "hp": 261,
+    "attack": 42,
+    "defense": 20,
+    "stats_source": "【平衡】普通玩家独立参数，未使用录像测试号属性或伤害"
+  },
+  {
+    "id": "10",
+    "source": "work/research/闪光平原/systems.tsv:26",
+    "threshold": 5400,
+    "hp": 283,
+    "attack": 46,
+    "defense": 22,
+    "stats_source": "【平衡】普通玩家独立参数，未使用录像测试号属性或伤害"
+  },
+  {
+    "id": "11",
+    "source": "work/research/闪光平原/systems.tsv:26",
+    "threshold": 7900,
+    "hp": 305,
+    "attack": 50,
+    "defense": 24,
+    "stats_source": "【平衡】普通玩家独立参数，未使用录像测试号属性或伤害"
+  },
+  {
+    "id": "12",
+    "source": "work/research/闪光平原/systems.tsv:26",
+    "threshold": 11000,
+    "hp": 327,
+    "attack": 54,
+    "defense": 26,
+    "stats_source": "【平衡】普通玩家独立参数，未使用录像测试号属性或伤害"
+  }
+]

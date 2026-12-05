@@ -1,0 +1,4 @@
+[
+  {"id":"local-tip-1","source":"synthetic:本地玩法提示","local":true,"text":"本地提示：可在系统菜单关闭广播。"},
+  {"id":"local-tip-2","source":"synthetic:本地玩法提示","local":true,"text":"本地提示：记得备份你的单机存档。"}
+]

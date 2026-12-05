@@ -1,0 +1,106 @@
+[
+  {
+    "id": "6",
+    "source": "work/research/闪光镇/quest_flow.md:88",
+    "dialogue": [
+      53,
+      54,
+      55
+    ],
+    "items": {
+      "赠品.新手锻造宝石": 3,
+      "神秘精灵宝箱": 10
+    },
+    "known": true
+  },
+  {
+    "id": "16",
+    "source": "work/research/闪光镇/quest_flow.md:89",
+    "dialogue": [
+      73,
+      74,
+      75,
+      76
+    ],
+    "items": {
+      "宠物命名卡": 1
+    },
+    "known": true
+  },
+  {
+    "id": "17",
+    "source": "work/research/闪光镇/quest_flow.md:90",
+    "dialogue": [
+      79,
+      80,
+      81,
+      82
+    ],
+    "items": {
+      "三品.闪光头带": 1
+    },
+    "known": true
+  },
+  {
+    "id": "18",
+    "source": "work/research/闪光镇/quest_flow.md:91",
+    "dialogue": [
+      84,
+      85,
+      86,
+      87
+    ],
+    "items": {
+      "一品.生命球": 1
+    },
+    "known": true
+  },
+  {
+    "id": "22",
+    "source": "work/research/闪光镇/quest_flow.md:92",
+    "dialogue": [
+      114,
+      115,
+      116,
+      117
+    ],
+    "items": {
+      "三品.钻石星辰徽章": 1
+    },
+    "known": true
+  },
+  {
+    "id": "23",
+    "source": "work/research/闪光镇/quest_flow.md:93",
+    "dialogue": [
+      119,
+      120,
+      121
+    ],
+    "items": {
+      "飞行之羽": 10
+    },
+    "known": true
+  },
+  {
+    "id": "35",
+    "source": "work/research/闪光镇/quest_flow.md:94",
+    "dialogue": [
+      148,
+      149,
+      150,
+      151
+    ],
+    "items": {
+      "三品.镶银长裤": 1
+    },
+    "known": true
+  },
+  {
+    "id": "11",
+    "source": "work/research/闪光镇/quest_flow.md:95",
+    "dialogue": [],
+    "items": {},
+    "known": false
+  }
+]

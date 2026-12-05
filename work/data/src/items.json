@@ -1,0 +1,182 @@
+[
+  {
+    "id": "一品.生命球",
+    "source": "work/research/闪光镇/quest_flow.md:91",
+    "grade": "一品",
+    "attack": 0,
+    "defense": 1,
+    "hp": 5,
+    "equipment": true
+  },
+  {
+    "id": "一品.闪光木",
+    "source": "work/research/闪光镇/quest_flow.md:25",
+    "grade": "一品",
+    "attack": 0,
+    "defense": 0,
+    "hp": 0,
+    "equipment": false
+  },
+  {
+    "id": "一品.闪光金属",
+    "source": "work/research/闪光镇/quest_flow.md:25",
+    "grade": "一品",
+    "attack": 0,
+    "defense": 0,
+    "hp": 0,
+    "equipment": false
+  },
+  {
+    "id": "三品.钻石星辰徽章",
+    "source": "work/research/闪光镇/quest_flow.md:92",
+    "grade": "三品",
+    "attack": 0,
+    "defense": 5,
+    "hp": 12,
+    "equipment": true
+  },
+  {
+    "id": "三品.镶银长裤",
+    "source": "work/research/闪光镇/quest_flow.md:94",
+    "grade": "三品",
+    "attack": 0,
+    "defense": 7,
+    "hp": 17,
+    "equipment": true
+  },
+  {
+    "id": "三品.闪光剑",
+    "source": "work/research/闪光镇/quest_flow.md:25",
+    "grade": "三品",
+    "attack": 42,
+    "defense": 0,
+    "hp": 0,
+    "equipment": true
+  },
+  {
+    "id": "三品.闪光头带",
+    "source": "work/research/闪光镇/quest_flow.md:90",
+    "grade": "三品",
+    "attack": 0,
+    "defense": 6,
+    "hp": 15,
+    "equipment": true
+  },
+  {
+    "id": "乡村骑士资格证",
+    "source": "work/research/闪光镇/quest_flow.md:70",
+    "grade": "",
+    "attack": 0,
+    "defense": 0,
+    "hp": 0,
+    "equipment": false
+  },
+  {
+    "id": "二品.闪光衬衫",
+    "source": "work/research/闪光镇/quest_flow.md:32",
+    "grade": "二品",
+    "attack": 0,
+    "defense": 5,
+    "hp": 12,
+    "equipment": true
+  },
+  {
+    "id": "坐骑：小马",
+    "source": "work/research/闪光镇/quest_flow.md:70",
+    "grade": "",
+    "attack": 0,
+    "defense": 0,
+    "hp": 0,
+    "equipment": false
+  },
+  {
+    "id": "宠物命名卡",
+    "source": "work/research/闪光镇/quest_flow.md:89",
+    "grade": "",
+    "attack": 0,
+    "defense": 0,
+    "hp": 0,
+    "equipment": false
+  },
+  {
+    "id": "宠物诱饵",
+    "source": "work/research/闪光镇/systems.tsv:44",
+    "grade": "",
+    "attack": 0,
+    "defense": 0,
+    "hp": 0,
+    "equipment": false
+  },
+  {
+    "id": "新手工资卡",
+    "source": "work/research/闪光镇/quest_flow.md:32",
+    "grade": "",
+    "attack": 0,
+    "defense": 0,
+    "hp": 0,
+    "equipment": false
+  },
+  {
+    "id": "神秘精灵宝箱",
+    "source": "work/research/闪光镇/quest_flow.md:88",
+    "grade": "",
+    "attack": 0,
+    "defense": 0,
+    "hp": 0,
+    "equipment": false
+  },
+  {
+    "id": "符文(攻击)",
+    "source": "work/research/闪光镇/systems.tsv:19",
+    "grade": "",
+    "attack": 0,
+    "defense": 0,
+    "hp": 0,
+    "equipment": false
+  },
+  {
+    "id": "符文(火焰)",
+    "source": "work/research/闪光镇/systems.tsv:19",
+    "grade": "",
+    "attack": 0,
+    "defense": 0,
+    "hp": 0,
+    "equipment": false
+  },
+  {
+    "id": "赠品.新手锻造宝石",
+    "source": "work/research/闪光镇/quest_flow.md:88",
+    "grade": "赠品",
+    "attack": 0,
+    "defense": 0,
+    "hp": 0,
+    "equipment": false
+  },
+  {
+    "id": "跳跳猪",
+    "source": "work/research/闪光镇/quest_flow.md:47",
+    "grade": "",
+    "attack": 0,
+    "defense": 0,
+    "hp": 0,
+    "equipment": false
+  },
+  {
+    "id": "飞行之羽",
+    "source": "work/research/闪光镇/quest_flow.md:47",
+    "grade": "",
+    "attack": 0,
+    "defense": 0,
+    "hp": 0,
+    "equipment": false
+  },
+  {
+    "id": "高级精灵球",
+    "source": "work/research/闪光镇/systems.tsv:43",
+    "grade": "",
+    "attack": 0,
+    "defense": 0,
+    "hp": 0,
+    "equipment": false
+  }
+]

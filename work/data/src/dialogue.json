@@ -1,0 +1,1559 @@
+[
+  {
+    "id": "2",
+    "source": "work/research/闪光镇/dialogue.tsv:2",
+    "time": "00:14.50",
+    "speaker": "七色羽",
+    "text": "♪啾啾~~ 啾~~ ♪",
+    "frame": "frames/ev_00m14s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "3",
+    "source": "work/research/闪光镇/dialogue.tsv:3",
+    "time": "00:20.50",
+    "speaker": "桃子",
+    "text": "你怎么这么慢慢吞吞地啊？是不是想让七色羽给你点厉害尝尝[吐舌]~~",
+    "frame": "frames/ev_00m20s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "4",
+    "source": "work/research/闪光镇/dialogue.tsv:4",
+    "time": "00:25.50",
+    "speaker": "李白100",
+    "text": "别逗了！我会被七色羽的火焰烤熟的！[惊恐]",
+    "frame": "frames/ev_00m25s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "5",
+    "source": "work/research/闪光镇/dialogue.tsv:5",
+    "time": "00:30.50",
+    "speaker": "李白100",
+    "text": "明天你就要去比武大会了，你们准备得怎么样了？有可能拿到名次不？",
+    "frame": "frames/ev_00m30s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "6",
+    "source": "work/research/闪光镇/dialogue.tsv:6",
+    "time": "00:35.50",
+    "speaker": "桃子",
+    "text": "诶诶……你也太小看我了吧？让你看看我新训练七色羽的大招吧，[火]凤凰神炎！",
+    "frame": "frames/ev_00m35s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "7",
+    "source": "work/research/闪光镇/dialogue.tsv:7",
+    "time": "00:37.50",
+    "speaker": "七色羽",
+    "text": "♪啾啾~~ ♪啾~~ ♪啾~~",
+    "frame": "frames/ev_00m37s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "8",
+    "source": "work/research/闪光镇/dialogue.tsv:8",
+    "time": "00:43.53",
+    "speaker": "七色羽",
+    "text": "♪啾啾~~ 啾~~~啾~~ ♪",
+    "frame": "frames/ev_00m43s_53.png",
+    "status": "确认"
+  },
+  {
+    "id": "9",
+    "source": "work/research/闪光镇/dialogue.tsv:9",
+    "time": "00:45.50",
+    "speaker": "桃子",
+    "text": "真棒[赞]~ 我就知道七色羽你绝对是这片大陆上最强的宠物精灵！咱们一定会在比武大会上获得冠军的[微笑]",
+    "frame": "frames/ev_00m45s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "10",
+    "source": "work/research/闪光镇/dialogue.tsv:10",
+    "time": "00:47.33",
+    "speaker": "李白100",
+    "text": "原来你们已经达到这种级别的实力了[赞]！太厉害了，比武大会时候我会去给你加油的！",
+    "frame": "frames/ev_00m47s_33.png",
+    "status": "确认"
+  },
+  {
+    "id": "11",
+    "source": "work/research/闪光镇/dialogue.tsv:11",
+    "time": "00:47.90",
+    "speaker": "桃子",
+    "text": "嗯？加油？",
+    "frame": "frames/ev_00m47s_90.png",
+    "status": "确认"
+  },
+  {
+    "id": "12",
+    "source": "work/research/闪光镇/dialogue.tsv:12",
+    "time": "00:53.00",
+    "speaker": "桃子",
+    "text": "什么加油？你在说什么啊？你也得和我一起去参加比武大会。你也得参加，和我一起参赛！明白吗？",
+    "frame": "frames/ev_00m53s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "13",
+    "source": "work/research/闪光镇/dialogue.tsv:13",
+    "time": "00:57.50",
+    "speaker": "李白100",
+    "text": "[省略气泡]啊！？我……我也要参赛吗？你是和我开玩笑吧……[哭/汗]",
+    "frame": "frames/ev_00m57s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "14",
+    "source": "work/research/闪光镇/dialogue.tsv:14",
+    "time": "01:00.00",
+    "speaker": "系统提示",
+    "text": "头上顶有[!]的人物会交给你任务。[桃子头像]桃子似乎现在正有任务要交给你。\\n\\n按下 * 星号键 可以显示人名。",
+    "frame": "frames/ev_01m00s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "15",
+    "source": "work/research/闪光镇/dialogue.tsv:15",
+    "time": "01:01.00",
+    "speaker": "系统横幅",
+    "text": "剧情动画【桃子和七色羽】播放完毕。",
+    "frame": "frames/ev_01m01s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "16",
+    "source": "work/research/闪光镇/dialogue.tsv:16",
+    "time": "01:04.50",
+    "speaker": "桃子",
+    "text": "怎么样，你想好了吗？要不要和我一起去闪光平原的比武大会？[吐舌]",
+    "frame": "frames/ev_01m04s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "17",
+    "source": "work/research/闪光镇/dialogue.tsv:17",
+    "time": "01:05.50",
+    "speaker": "李白100",
+    "text": "就算我说\"不去\"，你也不会答应吧？[吐舌]",
+    "frame": "frames/ev_01m05s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "18",
+    "source": "work/research/闪光镇/dialogue.tsv:18",
+    "time": "01:06.50",
+    "speaker": "桃子",
+    "text": "嘿嘿，那当然了[笑]。为了今年的比武大会，我可勤学苦练了很久呢[微笑]~",
+    "frame": "frames/ev_01m06s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "19",
+    "source": "work/research/闪光镇/dialogue.tsv:19",
+    "time": "01:07.50",
+    "speaker": "李白100",
+    "text": "可是我陪你去能做什么呢？比武大会……难道我也要参加吗？[汗/羞]",
+    "frame": "frames/ev_01m07s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "20",
+    "source": "work/research/闪光镇/dialogue.tsv:20",
+    "time": "01:09.00",
+    "speaker": "桃子",
+    "text": "比武大会也是重在参与啊，放心好了，你就是拿最后一名我也不会笑你的。嘿嘿……[笑]",
+    "frame": "frames/ev_01m09s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "21",
+    "source": "work/research/闪光镇/dialogue.tsv:21",
+    "time": "01:09.50",
+    "speaker": "桃子",
+    "text": "你先去光芒市场找[璃梦头像]生产导师.璃梦要一把合手的[剑]武器吧，我已经告诉他让他等你了。嘿嘿……[吐舌]",
+    "frame": "frames/ev_01m09s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "22",
+    "source": "work/research/闪光镇/dialogue.tsv:22",
+    "time": "01:10.00",
+    "speaker": "李白100",
+    "text": "呃，你果然是已经把一切都计划好了……看来我只好舍命陪美女听你的了……[汗]",
+    "frame": "frames/ev_01m10s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "23",
+    "source": "work/research/闪光镇/dialogue.tsv:23",
+    "time": "01:12.00",
+    "speaker": "系统提示",
+    "text": "向左走，前往光芒广场找[璃梦头像]生产导师.璃梦，找他了解武器的事情。\\n\\n任务等级：1\\n奖励经验：120\\n奖励银币：20\\n本任务共2步，当前做到第1步",
+    "frame": "frames/ev_01m12s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "24",
+    "source": "work/research/闪光镇/dialogue.tsv:24",
+    "time": "01:16.50",
+    "speaker": "系统提示",
+    "text": "找生产导师.璃梦[璃梦头像]要一把合适的武器吧。[微笑]",
+    "frame": "frames/ev_01m16s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "25",
+    "source": "work/research/闪光镇/dialogue.tsv:25",
+    "time": "01:23.00",
+    "speaker": "生产导师.璃梦",
+    "text": "李白100你可算来啦，我等你半天了。唉，桃子大早上起来就给我发短信，让我准备一把新手武器。你们又在搞什么啊……",
+    "frame": "frames/ev_01m23s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "26",
+    "source": "work/research/闪光镇/dialogue.tsv:26",
+    "time": "01:24.00",
+    "speaker": "李白100",
+    "text": "是她非要拉我去参加比武大会[哭]。真不知她怎么想的……[哭]……",
+    "frame": "frames/ev_01m24s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "27",
+    "source": "work/research/闪光镇/dialogue.tsv:27",
+    "time": "01:25.50",
+    "speaker": "生产导师.璃梦",
+    "text": "放心吧！有我这伟大的生产导师帮你搞定武器，你一定能至少打入半决赛的！\\n你那是什么扭曲的表情[怒]？不信任我吗[怒]？",
+    "frame": "frames/ev_01m25s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "28",
+    "source": "work/research/闪光镇/dialogue.tsv:28",
+    "time": "01:26.50",
+    "speaker": "李白100",
+    "text": "好好……我信[晕]。快帮我打造武器吧。",
+    "frame": "frames/ev_01m26s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "29",
+    "source": "work/research/闪光镇/dialogue.tsv:29",
+    "time": "01:27.50",
+    "speaker": "系统结算",
+    "text": "恭喜你等级升到 3 级\\n最大生命增加：38\\n攻击增加：7\\n速度增加：2",
+    "frame": "frames/ev_01m27s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "30",
+    "source": "work/research/闪光镇/dialogue.tsv:30",
+    "time": "01:28.50",
+    "speaker": "系统结算",
+    "text": "您得到了 120 经验值\\n你得到了 20 银币",
+    "frame": "frames/ev_01m28s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "31",
+    "source": "work/research/闪光镇/dialogue.tsv:31",
+    "time": "01:29.80",
+    "speaker": "系统提示",
+    "text": "恭喜你第一次完成任务，获得了经验。凡是头顶上有一个感叹号的人物，都会给你任务。\\n\\n现在能看到[璃梦头像]生产导师.璃梦头上的[!]叹号，撞他继续任务吧。\\n\\n任务等级：1\\n本任务共7步，当前做到第1步",
+    "frame": "frames/ev_01m29s_80.png",
+    "status": "确认"
+  },
+  {
+    "id": "32",
+    "source": "work/research/闪光镇/dialogue.tsv:32",
+    "time": "01:32.50",
+    "speaker": "生产导师.璃梦",
+    "text": "有我提供的武器，保证你在比武大会出尽风头。",
+    "frame": "frames/ev_01m32s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "33",
+    "source": "work/research/闪光镇/dialogue.tsv:33",
+    "time": "01:33.50",
+    "speaker": "璃梦",
+    "text": "好啦，你要的武器已经帮你开刃可以装备了！出外冒险，没有一件趁手的武器可不行啊。[微笑]",
+    "frame": "frames/ev_01m33s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "34",
+    "source": "work/research/闪光镇/dialogue.tsv:34",
+    "time": "01:34.50",
+    "speaker": "李白100",
+    "text": "是桃子逼我去的嘛，我只能硬着头皮上咯……[苦笑]",
+    "frame": "frames/ev_01m34s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "35",
+    "source": "work/research/闪光镇/dialogue.tsv:35",
+    "time": "01:35.00",
+    "speaker": "璃梦",
+    "text": "年轻人不要轻易言弃啊！[笑]作为曾经是著名冒险家的过来人，我给你一点实质性的帮助吧！[赞]",
+    "frame": "frames/ev_01m35s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "36",
+    "source": "work/research/闪光镇/dialogue.tsv:36",
+    "time": "01:35.50",
+    "speaker": "李白100",
+    "text": "你要给我什么好东西哇？！[花痴]",
+    "frame": "frames/ev_01m35s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "37",
+    "source": "work/research/闪光镇/dialogue.tsv:37",
+    "time": "01:36.50",
+    "speaker": "璃梦",
+    "text": "我给你一个新手礼盒[礼盒]吧！要是遇到什么问题，就按 91 打开礼盒，里面有我给你准备的冒险物资！\\n[i]打开新手礼盒可以获得丰厚的礼物，随着你的等级提升，礼盒的奖励也会越来越好，奖励可以一直领到100级哦。",
+    "frame": "frames/ev_01m36s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "38",
+    "source": "work/research/闪光镇/dialogue.tsv:38",
+    "time": "01:37.50",
+    "speaker": "璃梦",
+    "text": "现在你可以离开啦！上面店铺里有个叫[罗格头像]杂货商人.罗格的人，他是闪光镇最好的装备匠人哦！",
+    "frame": "frames/ev_01m37s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "39",
+    "source": "work/research/闪光镇/dialogue.tsv:39",
+    "time": "01:40.00",
+    "speaker": "系统提示",
+    "text": "往上走，与光芒市场的杂货商人.罗格[罗格头像]聊聊吧。他会给你讲讲装备和物品品质的事情。",
+    "frame": "frames/ev_01m40s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "40",
+    "source": "work/research/闪光镇/dialogue.tsv:40",
+    "time": "01:41.00",
+    "speaker": "系统结算",
+    "text": "成功自动装备武器：\\n[剑]三品.闪光剑 (1)\\n你当前的属性：\\n攻击：76 (提升 42)",
+    "frame": "frames/ev_01m41s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "41",
+    "source": "work/research/闪光镇/dialogue.tsv:41",
+    "time": "01:42.50",
+    "speaker": "系统结算",
+    "text": "恭喜你等级升到 4 级\\n最大生命增加：38\\n攻击增加：7\\n速度增加：2",
+    "frame": "frames/ev_01m42s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "42",
+    "source": "work/research/闪光镇/dialogue.tsv:42",
+    "time": "01:43.50",
+    "speaker": "系统结算",
+    "text": "恭喜您达到 4 级，你感觉自己领悟了技能：\\n[剑气图标]剑气.闪耀 +1 (1)",
+    "frame": "frames/ev_01m43s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "43",
+    "source": "work/research/闪光镇/dialogue.tsv:43",
+    "time": "01:44.20",
+    "speaker": "系统结算",
+    "text": "您得到了 160 经验值\\n你得到了 30 银币\\n你得到：[2]一品.闪光金属\\n你得到：一品.闪光木",
+    "frame": "frames/ev_01m44s_20.png",
+    "status": "确认"
+  },
+  {
+    "id": "44",
+    "source": "work/research/闪光镇/dialogue.tsv:44",
+    "time": "01:48.50",
+    "speaker": "杂货商人.罗格",
+    "text": "李白100，好久不见啊。看来你已经有一把武器了，不过只有这一把武器是不太能行的……",
+    "frame": "frames/ev_01m48s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "45",
+    "source": "work/research/闪光镇/dialogue.tsv:45",
+    "time": "01:49.50",
+    "speaker": "李白100",
+    "text": "唔……我要去参加比武大会，现在除了武器，我还需要什么东西呢？",
+    "frame": "frames/ev_01m49s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "46",
+    "source": "work/research/闪光镇/dialogue.tsv:46",
+    "time": "01:52.00",
+    "speaker": "杂货商人.罗格",
+    "text": "装备分为武器、衣服、帽子、裤子、鞋子五个部位，还得装备项链、戒指之类的饰品。这件刚做好闪光衬衫给你穿着吧！[微笑]",
+    "frame": "frames/ev_01m52s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "47",
+    "source": "work/research/闪光镇/dialogue.tsv:47",
+    "time": "01:52.50",
+    "speaker": "杂货商人.罗格",
+    "text": "装备后面括号内写的数字就是可装备等级。比如刚才[璃梦头像]生产导师.璃梦给你的[剑]三品.闪光剑(1)就是需要你达到 1 级才能装备。装备还有品质区别，品质越高，装备就越好！",
+    "frame": "frames/ev_01m52s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "48",
+    "source": "work/research/闪光镇/dialogue.tsv:48",
+    "time": "01:54.50",
+    "speaker": "杂货商人.罗格",
+    "text": "顺便再给你一张[卡]新手工资卡，按 112 使用新手工资卡，可以领取今天的50,000 赠送银币，而且明天还能继续领取哦！\\n[!]赠送银币只能购买NPC或快速商店中的银币道具，而且购买的道具会自动绑定，无法交易！",
+    "frame": "frames/ev_01m54s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "49",
+    "source": "work/research/闪光镇/dialogue.tsv:49",
+    "time": "01:56.50",
+    "speaker": "系统结算",
+    "text": "成功自动装备防具：\\n[衣]二品.闪光衬衫 (2)\\n你当前的属性：\\n防御：5 (提升 5)\\n最大生命：274 (提升 12)",
+    "frame": "frames/ev_01m56s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "50",
+    "source": "work/research/闪光镇/dialogue.tsv:50",
+    "time": "01:57.50",
+    "speaker": "系统结算",
+    "text": "您得到了 85 经验值\\n你得到了 15 银币\\n你得到：新手工资卡 (剩余 7 次)",
+    "frame": "frames/ev_01m57s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "51",
+    "source": "work/research/闪光镇/dialogue.tsv:51",
+    "time": "01:58.50",
+    "speaker": "系统提示",
+    "text": "光芒市场向南走，到宠物学校找宠物教师.薇安[薇安头像]领取一只属于自己的宠物。\\n[i]你得到了新手工资卡，请按 112 使用工资卡领取今天的 50,000 赠送银币。\\n\\n任务等级：1\\n本任务共7步，当前做到第3步",
+    "frame": "frames/ev_01m58s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "52",
+    "source": "work/research/闪光镇/dialogue.tsv:52",
+    "time": "02:03.00",
+    "speaker": "杂货商人.罗格",
+    "text": "从广场往下走，去找[薇安头像]宠物教师.薇安询问有关宠物的事情吧。",
+    "frame": "frames/ev_02m03s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "53",
+    "source": "work/research/闪光镇/dialogue.tsv:53",
+    "time": "02:08.00",
+    "speaker": "旁白",
+    "text": "李白100对着箱子念了密语\"[图标]芝麻开门\"，宝箱缓缓打开了。几颗锻造宝石在这个小箱子中放着，似乎可以用来强化装备(按 113 使用)。",
+    "frame": "frames/ev_02m08s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "54",
+    "source": "work/research/闪光镇/dialogue.tsv:54",
+    "time": "02:08.45",
+    "speaker": "系统提示",
+    "text": "本地区总共有 8 个宝箱，你已经找到了其中的 1 个",
+    "frame": "frames/ev_02m08s_45.png",
+    "status": "确认"
+  },
+  {
+    "id": "55",
+    "source": "work/research/闪光镇/dialogue.tsv:55",
+    "time": "02:08.80",
+    "speaker": "系统结算",
+    "text": "你得到：[3]赠品.新手锻造宝石\\n你得到：[10]神秘精灵宝箱",
+    "frame": "frames/ev_02m08s_80.png",
+    "status": "确认"
+  },
+  {
+    "id": "56",
+    "source": "work/research/闪光镇/dialogue.tsv:56",
+    "time": "02:18.00",
+    "speaker": "系统提示",
+    "text": "[剑]三品.闪光剑 (1)锻造的成功几率是 100%，失败后装备将损坏。\\n请问是否确定要开始锻造？",
+    "frame": "frames/ev_02m18s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "57",
+    "source": "work/research/闪光镇/dialogue.tsv:57",
+    "time": "02:21.50",
+    "speaker": "系统结算",
+    "text": "锻造成功！装备锻造等级加 1。攻击增加 6。该装备当前属性如下：\\n可用的潜力：0。\\n攻击：+48\\n锻造等级：+1 ★\\n\\n继续锻造的成功几率是 100%。",
+    "frame": "frames/ev_02m21s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "58",
+    "source": "work/research/闪光镇/dialogue.tsv:58",
+    "time": "02:25.50",
+    "speaker": "系统结算",
+    "text": "锻造成功！装备锻造等级加 1。攻击增加 14。该装备当前属性如下：\\n可用的潜力：1。\\n攻击：+56\\n锻造等级：+2 ★★\\n\\n继续锻造的成功几率是 100%。",
+    "frame": "frames/ev_02m25s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "59",
+    "source": "work/research/闪光镇/dialogue.tsv:59",
+    "time": "02:29.27",
+    "speaker": "系统结算",
+    "text": "锻造成功！装备锻造等级加 1。攻击增加 19。该装备当前属性如下：\\n可用的潜力：2。\\n攻击：+61\\n锻造等级：+3 ★★★",
+    "frame": "frames/ev_02m29s_27.png",
+    "status": "确认"
+  },
+  {
+    "id": "60",
+    "source": "work/research/闪光镇/dialogue.tsv:60",
+    "time": "02:36.00",
+    "speaker": "系统结算",
+    "text": "恭喜你成功将武器符文镶嵌到[剑]三品.闪光剑上",
+    "frame": "frames/ev_02m36s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "61",
+    "source": "work/research/闪光镇/dialogue.tsv:61",
+    "time": "03:01.00",
+    "speaker": "桃子",
+    "text": "嗯[笑]，那就这样啦，拜托您啦~[微笑]",
+    "frame": "frames/ev_03m01s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "62",
+    "source": "work/research/闪光镇/dialogue.tsv:62",
+    "time": "03:05.50",
+    "speaker": "桃子",
+    "text": "啊……你来得好快啊，已经搞定武器和衣服了吗？[吐舌]",
+    "frame": "frames/ev_03m05s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "63",
+    "source": "work/research/闪光镇/dialogue.tsv:63",
+    "time": "03:11.50",
+    "speaker": "桃子",
+    "text": "我已经和[薇安头像]宠物教师.薇安说好啦，她会给你一只[宠]宠物的。宠物可是战斗的重要助手，一定要对它好一点哦！",
+    "frame": "frames/ev_03m11s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "64",
+    "source": "work/research/闪光镇/dialogue.tsv:64",
+    "time": "03:15.50",
+    "speaker": "李白100",
+    "text": "[汗]……唔，不过我的宠物得训练多久才能赶上你的宠物七色羽啊……",
+    "frame": "frames/ev_03m15s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "65",
+    "source": "work/research/闪光镇/dialogue.tsv:65",
+    "time": "03:19.50",
+    "speaker": "桃子",
+    "text": "嘿嘿……七色羽是不可超越的[吐舌] 那我还去老地方等你啦~",
+    "frame": "frames/ev_03m19s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "66",
+    "source": "work/research/闪光镇/dialogue.tsv:66",
+    "time": "03:23.00",
+    "speaker": "系统横幅",
+    "text": "剧情动画【闪光镇.宠物学校】播放完毕。",
+    "frame": "frames/ev_03m23s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "67",
+    "source": "work/research/闪光镇/dialogue.tsv:67",
+    "time": "03:24.00",
+    "speaker": "宠物教师.薇安",
+    "text": "刚才桃子已经和我说过了，你需要一只宠物对吧？",
+    "frame": "frames/ev_03m24s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "68",
+    "source": "work/research/闪光镇/dialogue.tsv:68",
+    "time": "03:29.50",
+    "speaker": "宠物教师.薇安",
+    "text": "呵呵，早就知道比武大会之前会有很多年轻人想要试试身手，我这早就预备好了：\\n看，[跳跳猪图标]跳跳猪宝宝，可爱吧？",
+    "frame": "frames/ev_03m29s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "69",
+    "source": "work/research/闪光镇/dialogue.tsv:69",
+    "time": "03:30.50",
+    "speaker": "李白100",
+    "text": "这个[猪]……是……跳跳猪？长得好呆啊。这家伙不会咬我吧？[汗]",
+    "frame": "frames/ev_03m30s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "70",
+    "source": "work/research/闪光镇/dialogue.tsv:70",
+    "time": "03:31.50",
+    "speaker": "宠物教师.薇安",
+    "text": "放心，它很温和的，相当适合新手驯养。宠物这种东西，光靠说是很难解释清楚的，你去南边的原野怪区打败 5 只螳螂回来吧。",
+    "frame": "frames/ev_03m31s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "71",
+    "source": "work/research/闪光镇/dialogue.tsv:71",
+    "time": "03:32.00",
+    "speaker": "李白100",
+    "text": "嘿……终于要进入实战了啊。好的，看我的啦[微笑]。",
+    "frame": "frames/ev_03m32s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "72",
+    "source": "work/research/闪光镇/dialogue.tsv:72",
+    "time": "03:33.50",
+    "speaker": "系统提示",
+    "text": "前往宠物学校南的原野怪区，击败 5 只螳螂。之后回宠物学校找[薇安头像]宠物教师.薇安。\\n\\n下一步需要击败\\n螳螂5个 已击败0个\\n任务等级：1\\n奖励经验：410\\n奖励银币：60\\n奖励物品：飞行之羽 ×10\\n本任务共2步，当前做到第1步",
+    "frame": "frames/ev_03m33s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "73",
+    "source": "work/research/闪光镇/dialogue.tsv:73",
+    "time": "03:38.00",
+    "speaker": "李白100",
+    "text": "咦？这里似乎有一个宝箱，让我打开它看看放了什么……",
+    "frame": "frames/ev_03m38s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "74",
+    "source": "work/research/闪光镇/dialogue.tsv:74",
+    "time": "03:39.00",
+    "speaker": "旁白",
+    "text": "李白100打开箱子，发现宝箱里面有一张宠物命名卡[卡]，你可以按 132 将宠物的名字改成自己喜欢的哦！",
+    "frame": "frames/ev_03m39s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "75",
+    "source": "work/research/闪光镇/dialogue.tsv:75",
+    "time": "03:39.50",
+    "speaker": "系统提示",
+    "text": "本地区总共有 8 个宝箱，你已经找到了其中的 2 个",
+    "frame": "frames/ev_03m39s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "76",
+    "source": "work/research/闪光镇/dialogue.tsv:76",
+    "time": "03:40.00",
+    "speaker": "系统结算",
+    "text": "你得到：[图标]宠物命名卡",
+    "frame": "frames/ev_03m40s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "77",
+    "source": "work/research/闪光镇/dialogue.tsv:77",
+    "time": "03:44.07",
+    "speaker": "系统输入框",
+    "text": "请输入宠物名字^^ (只支持中文、英文、数字)",
+    "frame": "frames/sc_03m44s_07.png",
+    "status": "确认"
+  },
+  {
+    "id": "78",
+    "source": "work/research/闪光镇/dialogue.tsv:78",
+    "time": "03:51.00",
+    "speaker": "系统日志",
+    "text": "你把小猪佩奇指派为自己的随行宠物。\\n你将宠物命名为小猪佩奇",
+    "frame": "frames/ev_03m51s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "79",
+    "source": "work/research/闪光镇/dialogue.tsv:79",
+    "time": "04:02.00",
+    "speaker": "李白100",
+    "text": "咦？这里似乎有一个宝箱，让我打开它看看放了什么……",
+    "frame": "frames/ev_04m02s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "80",
+    "source": "work/research/闪光镇/dialogue.tsv:80",
+    "time": "04:02.50",
+    "speaker": "旁白",
+    "text": "箱子里面似乎有一条头带，你想了想，将头带戴在了自己的头上——似乎能很好地保护头部。",
+    "frame": "frames/ev_04m02s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "81",
+    "source": "work/research/闪光镇/dialogue.tsv:81",
+    "time": "04:03.50",
+    "speaker": "系统结算",
+    "text": "成功自动装备防具：\\n[帽]三品.闪光头带 (4)\\n你当前的属性：\\n防御：26 (提升 6)\\n最大生命：289 (提升 15)",
+    "frame": "frames/ev_04m03s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "82",
+    "source": "work/research/闪光镇/dialogue.tsv:82",
+    "time": "04:04.00",
+    "speaker": "系统提示",
+    "text": "本地区总共有 8 个宝箱，你已经找到了其中的 3 个",
+    "frame": "frames/ev_04m04s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "83",
+    "source": "work/research/闪光镇/dialogue.tsv:83",
+    "time": "04:07.00",
+    "speaker": "系统提示",
+    "text": "[i]在这里走动，就会随机遇敌：螳螂怪。",
+    "frame": "frames/ev_04m07s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "84",
+    "source": "work/research/闪光镇/dialogue.tsv:84",
+    "time": "04:13.00",
+    "speaker": "李白100",
+    "text": "咦？这里似乎有一个宝箱，让我打开它看看放了什么……[宝箱图标]",
+    "frame": "frames/ev_04m13s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "85",
+    "source": "work/research/闪光镇/dialogue.tsv:85",
+    "time": "04:13.60",
+    "speaker": "旁白",
+    "text": "你发现了一个[球]生命球，太好了！身上的药囊中装备了生命球的话，可以在战斗结束后自动补满生命和精力。生命球有大有小，可以补的量不一样，用光后要记得更换哦！",
+    "frame": "frames/ev_04m13s_60.png",
+    "status": "确认"
+  },
+  {
+    "id": "86",
+    "source": "work/research/闪光镇/dialogue.tsv:86",
+    "time": "04:13.80",
+    "speaker": "系统结算",
+    "text": "成功自动装备防具：\\n[球]一品.生命球 (1)\\n你当前的属性：\\n防御：27 (提升 1)\\n最大生命：294 (提升 5)\\n药囊存量：提升 6000 点",
+    "frame": "frames/ev_04m13s_80.png",
+    "status": "确认"
+  },
+  {
+    "id": "87",
+    "source": "work/research/闪光镇/dialogue.tsv:87",
+    "time": "04:13.95",
+    "speaker": "系统提示",
+    "text": "本地区总共有 8 个宝箱，你已经找到了其中的 4 个",
+    "frame": "frames/ev_04m13s_95.png",
+    "status": "确认"
+  },
+  {
+    "id": "88",
+    "source": "work/research/闪光镇/dialogue.tsv:88",
+    "time": "04:21.00",
+    "speaker": "战斗气泡",
+    "text": "行动需要分别控制玩家和宠物",
+    "frame": "frames/ev_04m21s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "89",
+    "source": "work/research/闪光镇/dialogue.tsv:89",
+    "time": "04:23.50",
+    "speaker": "系统结算",
+    "text": "恭喜你的宠物升到 2 级\\n攻击增加：3\\n速度增加：1\\n法力增加：1\\n防御增加：4\\n最大生命增加：31\\n亲密度增加：10",
+    "frame": "frames/ev_04m23s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "90",
+    "source": "work/research/闪光镇/dialogue.tsv:90",
+    "time": "04:24.00",
+    "speaker": "系统结算",
+    "text": "你得到 7 经验\\n你的宠物得到 7 经验",
+    "frame": "frames/ev_04m24s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "91",
+    "source": "work/research/闪光镇/dialogue.tsv:91",
+    "time": "04:35.80",
+    "speaker": "战斗气泡",
+    "text": "战斗可以使用普通攻击和技能",
+    "frame": "frames/ev_04m35s_80.png",
+    "status": "确认"
+  },
+  {
+    "id": "92",
+    "source": "work/research/闪光镇/dialogue.tsv:92",
+    "time": "05:35.00",
+    "speaker": "系统结算",
+    "text": "恭喜你的宠物升到 3 级\\n攻击增加：3\\n法力增加：1\\n防御增加：4\\n最大生命增加：31\\n亲密度增加：20",
+    "frame": "frames/ev_05m35s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "93",
+    "source": "work/research/闪光镇/dialogue.tsv:93",
+    "time": "06:13.00",
+    "speaker": "宠物教师.薇安",
+    "text": "往下走是原野怪区，螳螂精灵的栖息地，在怪区走动就会遇敌触发战斗。\\n击败 5 只螳螂后回来找我吧。\\n需要击败5个螳螂，已击败5个",
+    "frame": "frames/ev_06m13s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "94",
+    "source": "work/research/闪光镇/dialogue.tsv:94",
+    "time": "06:14.30",
+    "speaker": "宠物教师.薇安",
+    "text": "已经打回来了啊，做得不错[赞] 以后你会在实践中逐渐接触到更多宠物知识的。",
+    "frame": "frames/ev_06m14s_30.png",
+    "status": "确认"
+  },
+  {
+    "id": "95",
+    "source": "work/research/闪光镇/dialogue.tsv:95",
+    "time": "06:14.97",
+    "speaker": "宠物教师.薇安",
+    "text": "按下13，在宠物指令中包含了宠物的各种常见功能，你可以自己研究一下，有不懂的可以来我这查询。",
+    "frame": "frames/ev_06m14s_97.png",
+    "status": "确认"
+  },
+  {
+    "id": "96",
+    "source": "work/research/闪光镇/dialogue.tsv:96",
+    "time": "06:15.35",
+    "speaker": "宠物教师.薇安",
+    "text": "刚才桃子让我把这些\\n[羽]飞行之羽\\n交给你。有了这东西，你就可以自由地快速飞行了。",
+    "frame": "frames/ev_06m15s_35.png",
+    "status": "确认"
+  },
+  {
+    "id": "97",
+    "source": "work/research/闪光镇/dialogue.tsv:97",
+    "time": "06:15.73",
+    "speaker": "李白100",
+    "text": "咦？桃子之前和我说这东西很贵啊，看来她真打算和我去长途旅行了……她好像说在闪光镇北等我，我不如试试飞过去。",
+    "frame": "frames/ev_06m15s_73.png",
+    "status": "确认"
+  },
+  {
+    "id": "98",
+    "source": "work/research/闪光镇/dialogue.tsv:98",
+    "time": "06:16.50",
+    "speaker": "系统结算",
+    "text": "恭喜你等级升到 5 级\\n最大生命增加：38\\n攻击增加：7\\n速度增加：2",
+    "frame": "frames/ev_06m16s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "99",
+    "source": "work/research/闪光镇/dialogue.tsv:99",
+    "time": "06:17.50",
+    "speaker": "系统结算",
+    "text": "您得到了 410 经验值\\n你得到了 60 银币\\n你得到：[10]飞行之羽",
+    "frame": "frames/ev_06m17s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "100",
+    "source": "work/research/闪光镇/dialogue.tsv:100",
+    "time": "06:20.00",
+    "speaker": "系统提示",
+    "text": "飞往闪光镇北，[桃子头像]桃子在那等着你呢。\\n\\n[羽]按下92可以使用区域地图飞行，也可以按91在查看任务时候直接飞行。\\n\\n任务等级：1\\n本任务共7步，当前做到第4步",
+    "frame": "frames/ev_06m20s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "101",
+    "source": "work/research/闪光镇/dialogue.tsv:101",
+    "time": "06:21.50",
+    "speaker": "区域地图简介",
+    "text": "漂亮的原野，经常有人在这里约会。",
+    "frame": "frames/ev_06m21s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "102",
+    "source": "work/research/闪光镇/dialogue.tsv:102",
+    "time": "06:30.00",
+    "speaker": "桃子",
+    "text": "春天，你拉着我看月亮圆圆的脸，将衣服轻轻披在我的肩上。我知道，这会是我一生最快乐的一年。",
+    "frame": "frames/ev_06m30s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "103",
+    "source": "work/research/闪光镇/dialogue.tsv:103",
+    "time": "06:36.00",
+    "speaker": "桃子",
+    "text": "夏天，你送我一句最美的誓言，把它写在沙滩上面，让浪花把我们最美的回忆带到海的心底。",
+    "frame": "frames/ev_06m36s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "104",
+    "source": "work/research/闪光镇/dialogue.tsv:104",
+    "time": "06:41.50",
+    "speaker": "李白100",
+    "text": "桃子，我已经拿到自己的战斗精灵了。我们回去吧？[微笑/汗]",
+    "frame": "frames/ev_06m41s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "105",
+    "source": "work/research/闪光镇/dialogue.tsv:105",
+    "time": "06:48.00",
+    "speaker": "桃子",
+    "text": "秋冬，你和我安静从容地捧着比武大会冠军奖杯，为属于我们的一年画上一个完美的句号[微笑]",
+    "frame": "frames/ev_06m48s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "106",
+    "source": "work/research/闪光镇/dialogue.tsv:106",
+    "time": "06:54.50",
+    "speaker": "李白100",
+    "text": "傻桃子，你在说什么啊？听得我一头雾水的……[汗]",
+    "frame": "frames/ev_06m54s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "107",
+    "source": "work/research/闪光镇/dialogue.tsv:107",
+    "time": "06:59.50",
+    "speaker": "桃子",
+    "text": "不读书的家伙，这是我们九泪公主写的散文《最快乐的一年》啊。嘿嘿，这也是我自己期望能够经历的浪漫岁月[心]",
+    "frame": "frames/ev_06m59s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "108",
+    "source": "work/research/闪光镇/dialogue.tsv:108",
+    "time": "07:02.00",
+    "speaker": "李白100",
+    "text": "散文啊，我的确读得不多……啊好啦，不说这个啦[笑]明天我们还要出发去闪光平原呢，你不去收拾收拾东西吗？",
+    "frame": "frames/ev_07m02s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "109",
+    "source": "work/research/闪光镇/dialogue.tsv:109",
+    "time": "07:06.00",
+    "speaker": "桃子",
+    "text": "知道啦……嘿嘿……\\n[吐舌]你听，风是不是在笑啊？[心]",
+    "frame": "frames/ev_07m06s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "110",
+    "source": "work/research/闪光镇/dialogue.tsv:110",
+    "time": "07:08.70",
+    "speaker": "桃子",
+    "text": "谢谢……谢谢你能陪我[微笑] 我想……我……",
+    "frame": "frames/ev_07m08s_70.png",
+    "status": "确认"
+  },
+  {
+    "id": "111",
+    "source": "work/research/闪光镇/dialogue.tsv:111",
+    "time": "07:11.00",
+    "speaker": "桃子",
+    "text": "(想)如果我想的一切都能顺利地实现……",
+    "frame": "frames/ev_07m11s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "112",
+    "source": "work/research/闪光镇/dialogue.tsv:112",
+    "time": "07:14.50",
+    "speaker": "系统提示",
+    "text": "桃子回去等你了，直接回闪光镇东路去找她吧。\\n\\n*提示：按 9 键可以查看任务、在地图间飞行。",
+    "frame": "frames/ev_07m14s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "113",
+    "source": "work/research/闪光镇/dialogue.tsv:113",
+    "time": "07:15.00",
+    "speaker": "系统提示",
+    "text": "你到了闪光镇北",
+    "frame": "frames/ev_07m15s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "114",
+    "source": "work/research/闪光镇/dialogue.tsv:114",
+    "time": "07:19.00",
+    "speaker": "李白100",
+    "text": "咦？这里似乎有一个宝箱，让我打开它看看放了什么……[宝箱图标]",
+    "frame": "frames/ev_07m19s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "115",
+    "source": "work/research/闪光镇/dialogue.tsv:115",
+    "time": "07:19.80",
+    "speaker": "旁白",
+    "text": "你发现了一个闪着亮光的徽章，似乎是相当贵重的特殊装备[惊喜]",
+    "frame": "frames/ev_07m19s_80.png",
+    "status": "确认"
+  },
+  {
+    "id": "116",
+    "source": "work/research/闪光镇/dialogue.tsv:116",
+    "time": "07:20.17",
+    "speaker": "系统结算",
+    "text": "成功自动装备防具：\\n[徽章]三品.钻石星辰徽章 (1)\\n装备徽章提供的属性：\\n最大生命：+12点\\n防御力：+5点\\n速度：+2点\\n闪避：+1点\\n抗混乱：+2点\\n抗睡眠：+2点\\n抗麻痹：+2点\\n抗封印：+2点\\n抗诅咒：+2点",
+    "frame": "frames/sc_07m20s_17.png",
+    "status": "确认"
+  },
+  {
+    "id": "117",
+    "source": "work/research/闪光镇/dialogue.tsv:117",
+    "time": "07:21.00",
+    "speaker": "系统提示",
+    "text": "本地区总共有 8 个宝箱，你已经找到了其中的 5 个",
+    "frame": "frames/ev_07m21s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "118",
+    "source": "work/research/闪光镇/dialogue.tsv:118",
+    "time": "07:24.00",
+    "speaker": "系统横幅",
+    "text": "亲爱的李白100，你可以领取礼盒啦，快按 91 领取吧[微笑]",
+    "frame": "frames/ev_07m24s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "119",
+    "source": "work/research/闪光镇/dialogue.tsv:119",
+    "time": "07:26.40",
+    "speaker": "李白100",
+    "text": "咦？这里似乎有一个宝箱，让我打开它看看放了什么……[宝箱图标]",
+    "frame": "frames/ev_07m26s_40.png",
+    "status": "确认"
+  },
+  {
+    "id": "120",
+    "source": "work/research/闪光镇/dialogue.tsv:120",
+    "time": "07:27.05",
+    "speaker": "旁白",
+    "text": "李白100对着箱子念了密语\"[图标]芝麻开门\"，宝箱缓缓打开了。李白100充满期待地盯着这个逐渐打开的宝箱……",
+    "frame": "frames/ev_07m27s_05.png",
+    "status": "确认"
+  },
+  {
+    "id": "121",
+    "source": "work/research/闪光镇/dialogue.tsv:121",
+    "time": "07:27.95",
+    "speaker": "系统提示",
+    "text": "本地区总共有 8 个宝箱，你已经找到了其中的 6 个",
+    "frame": "frames/ev_07m27s_95.png",
+    "status": "确认"
+  },
+  {
+    "id": "122",
+    "source": "work/research/闪光镇/dialogue.tsv:122",
+    "time": "07:40.50",
+    "speaker": "精灵立绘(无名牌)",
+    "text": "领取每日奖励成功！",
+    "frame": "frames/ev_07m40s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "123",
+    "source": "work/research/闪光镇/dialogue.tsv:123",
+    "time": "07:41.50",
+    "speaker": "精灵立绘(无名牌)",
+    "text": "如果您是付费用户，可以在闪光镇东 通往闪光平原的地方找指引员.清青领取称号【金币精灵贵宾】或者【元宝精灵贵宾】，以后就可以每天领取两次物品了[微笑]",
+    "frame": "frames/ev_07m41s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "124",
+    "source": "work/research/闪光镇/dialogue.tsv:124",
+    "time": "07:57.50",
+    "speaker": "桃子",
+    "text": "嘿嘿[微笑] 你好慢啊，我都快等得睡着了~",
+    "frame": "frames/ev_07m57s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "125",
+    "source": "work/research/闪光镇/dialogue.tsv:125",
+    "time": "07:59.50",
+    "speaker": "李白100",
+    "text": "[汗/无奈]嫌我慢，你就先回屋里面等我呗，还在这站着等。",
+    "frame": "frames/ev_07m59s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "126",
+    "source": "work/research/闪光镇/dialogue.tsv:126",
+    "time": "08:00.50",
+    "speaker": "李白100",
+    "text": "[微笑/无奈]不说这个了，咱们快去收拾一下行李吧。这次比武大会可能需要在闪光平原住好几天呢，还得过五关斩六将战斗很多次……",
+    "frame": "frames/ev_08m00s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "127",
+    "source": "work/research/闪光镇/dialogue.tsv:127",
+    "time": "08:03.00",
+    "speaker": "李白100",
+    "text": "不过如果你在初赛就被淘汰了的话，反而可以早点回家来了[大笑]",
+    "frame": "frames/ev_08m03s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "128",
+    "source": "work/research/闪光镇/dialogue.tsv:128",
+    "time": "08:05.50",
+    "speaker": "桃子",
+    "text": "我在初赛被淘汰[怒]？可惜啊，那是完全不可能的[得意]",
+    "frame": "frames/ev_08m05s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "129",
+    "source": "work/research/闪光镇/dialogue.tsv:129",
+    "time": "08:07.00",
+    "speaker": "桃子",
+    "text": "走吧，去收拾东西~[微笑]",
+    "frame": "frames/ev_08m07s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "130",
+    "source": "work/research/闪光镇/dialogue.tsv:130",
+    "time": "08:19.00",
+    "speaker": "桃子",
+    "text": "怎么回事？发生什么了？",
+    "frame": "frames/ev_08m19s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "131",
+    "source": "work/research/闪光镇/dialogue.tsv:131",
+    "time": "08:26.50",
+    "speaker": "桃子",
+    "text": "！！这……这是什么？？",
+    "frame": "frames/ev_08m26s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "132",
+    "source": "work/research/闪光镇/dialogue.tsv:132",
+    "time": "08:38.00",
+    "speaker": "李白100",
+    "text": "桃子！！",
+    "frame": "frames/ev_08m38s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "133",
+    "source": "work/research/闪光镇/dialogue.tsv:133",
+    "time": "08:43.00",
+    "speaker": "机械熊",
+    "text": "吼喔喔喔喔喔喔！",
+    "frame": "frames/ev_08m43s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "134",
+    "source": "work/research/闪光镇/dialogue.tsv:134",
+    "time": "08:49.00",
+    "speaker": "李白100",
+    "text": "桃子……已经……死了？",
+    "frame": "frames/ev_08m49s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "135",
+    "source": "work/research/闪光镇/dialogue.tsv:135",
+    "time": "08:49.83",
+    "speaker": "七色羽",
+    "text": "啾。",
+    "frame": "frames/ev_08m49s_83.png",
+    "status": "确认"
+  },
+  {
+    "id": "136",
+    "source": "work/research/闪光镇/dialogue.tsv:136",
+    "time": "08:54.00",
+    "speaker": "七色羽",
+    "text": "啾！啾啾，啾啾啾！啾啾！！啾啾啾啾啾！",
+    "frame": "frames/ev_08m54s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "137",
+    "source": "work/research/闪光镇/dialogue.tsv:137",
+    "time": "09:00.70",
+    "speaker": "李白100",
+    "text": "[省略气泡]……桃子……不……",
+    "frame": "frames/ev_09m00s_70.png",
+    "status": "确认"
+  },
+  {
+    "id": "138",
+    "source": "work/research/闪光镇/dialogue.tsv:138",
+    "time": "09:05.00",
+    "speaker": "李白100",
+    "text": "为什么，刚刚我们还在说去闪光平原参加比武大会的事情，为什么才短短几分钟，就会变成这样？",
+    "frame": "frames/ev_09m05s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "139",
+    "source": "work/research/闪光镇/dialogue.tsv:139",
+    "time": "09:08.00",
+    "speaker": "桃子(回忆)",
+    "text": "[吐舌]你听，风是不是在笑啊？[心]",
+    "frame": "frames/ev_09m08s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "140",
+    "source": "work/research/闪光镇/dialogue.tsv:140",
+    "time": "09:09.00",
+    "speaker": "李白100",
+    "text": "桃子！",
+    "frame": "frames/ev_09m09s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "141",
+    "source": "work/research/闪光镇/dialogue.tsv:141",
+    "time": "09:11.50",
+    "speaker": "罗克萨斯",
+    "text": "唔，你终于醒来啦？",
+    "frame": "frames/ev_09m11s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "142",
+    "source": "work/research/闪光镇/dialogue.tsv:142",
+    "time": "09:12.50",
+    "speaker": "李白100",
+    "text": "桃子……",
+    "frame": "frames/ev_09m12s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "143",
+    "source": "work/research/闪光镇/dialogue.tsv:143",
+    "time": "09:26.50",
+    "speaker": "系统提示",
+    "text": "新兵报到奖励每天只能领取一次，你确定要选择：\\n[5]宠物诱饵\\n500 点经验\\n[2]3小时技能挂机魂\\n奖励吗？",
+    "frame": "frames/ev_09m26s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "144",
+    "source": "work/research/闪光镇/dialogue.tsv:144",
+    "time": "09:27.70",
+    "speaker": "系统结算",
+    "text": "恭喜你等级升到 6 级\\n最大生命增加：38\\n攻击增加：7\\n速度增加：2\\n法力增加：1",
+    "frame": "frames/ev_09m27s_70.png",
+    "status": "确认"
+  },
+  {
+    "id": "145",
+    "source": "work/research/闪光镇/dialogue.tsv:145",
+    "time": "09:28.00",
+    "speaker": "系统结算",
+    "text": "恭喜您达到 6 级，你感觉自己的技能升级了：\\n[剑气图标]剑气.闪耀 +2 (1)",
+    "frame": "frames/ev_09m28s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "146",
+    "source": "work/research/闪光镇/dialogue.tsv:146",
+    "time": "09:28.90",
+    "speaker": "系统结算",
+    "text": "你得到：[5]宠物诱饵\\n你得到：500 点经验\\n你得到：[2]3小时技能挂机魂",
+    "frame": "frames/ev_09m28s_90.png",
+    "status": "确认"
+  },
+  {
+    "id": "147",
+    "source": "work/research/闪光镇/dialogue.tsv:147",
+    "time": "09:29.50",
+    "speaker": "系统结算",
+    "text": "你已经连续 1 天完成了新兵登记。保持连续完成新兵登记可以获得额外的奖励：\\n连续30天:VIP金卡,1张\\n连续25天:神品.生命球 (1),1粒\\n连续20天:一周VIP金卡,1张\\n连续15天:五品.宠物经验宝典,1本\\n连续10天:五品.生命球 (1),1粒\\n连续7天:离线挂机卡,5张\\n连续5天:5倍经验卡,1张\\n连续3天:赠送银币,100000",
+    "frame": "frames/ev_09m29s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "148",
+    "source": "work/research/闪光镇/dialogue.tsv:148",
+    "time": "09:33.00",
+    "speaker": "李白100",
+    "text": "咦？这里似乎有一个宝箱，让我打开它看看放了什么……[宝箱图标]",
+    "frame": "frames/ev_09m33s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "149",
+    "source": "work/research/闪光镇/dialogue.tsv:149",
+    "time": "09:33.50",
+    "speaker": "旁白",
+    "text": "李白100将宝箱缓缓打开，一条镶银长裤叠得整整齐齐放在箱中——看上去还挺合身的。",
+    "frame": "frames/ev_09m33s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "150",
+    "source": "work/research/闪光镇/dialogue.tsv:150",
+    "time": "09:34.00",
+    "speaker": "系统结算",
+    "text": "成功自动装备防具：\\n[裤]三品.镶银长裤 (6)\\n你当前的属性：\\n防御：38 (提升 7)\\n最大生命：394 (提升 17)",
+    "frame": "frames/ev_09m34s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "151",
+    "source": "work/research/闪光镇/dialogue.tsv:151",
+    "time": "09:34.50",
+    "speaker": "系统提示",
+    "text": "本地区总共有 8 个宝箱，你已经找到了其中的 7 个",
+    "frame": "frames/ev_09m34s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "152",
+    "source": "work/research/闪光镇/dialogue.tsv:152",
+    "time": "09:44.50",
+    "speaker": "镇长.罗克萨斯",
+    "text": "我……刚才都看见了。很可惜我做不了什么了……",
+    "frame": "frames/ev_09m44s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "153",
+    "source": "work/research/闪光镇/dialogue.tsv:153",
+    "time": "09:46.50",
+    "speaker": "李白100",
+    "text": "您……您是镇上最有智慧的人，镇上一直流传着关于您以前旅行的传说。请告诉我……我现在能做什么呢[心碎]？",
+    "frame": "frames/ev_09m46s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "154",
+    "source": "work/research/闪光镇/dialogue.tsv:154",
+    "time": "09:49.00",
+    "speaker": "镇长.罗克萨斯",
+    "text": "我们生活的绿宝石大陆上有一个传说，如果能收集齐三块[玉]精灵神玉，就可以让一个区域的时光逆转，让已经离开这个世界的人重新复活。不过我只知道第一块神玉的方位，就在闪光平原。",
+    "frame": "frames/ev_09m49s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "155",
+    "source": "work/research/闪光镇/dialogue.tsv:155",
+    "time": "09:50.50",
+    "speaker": "李白100",
+    "text": "[省略气泡]是吗？！我这就动身前往闪光平原。我一定会拿到比武大会的优胜奖，然后找到另外两块[玉]神玉，让桃子回到这个世界上。",
+    "frame": "frames/ev_09m50s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "156",
+    "source": "work/research/闪光镇/dialogue.tsv:156",
+    "time": "09:52.00",
+    "speaker": "镇长.罗克萨斯",
+    "text": "你出了这间房，继续向右走，东边就可以前往闪光平原。祝你好运！",
+    "frame": "frames/ev_09m52s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "157",
+    "source": "work/research/闪光镇/dialogue.tsv:157",
+    "time": "09:53.00",
+    "speaker": "镇长.罗克萨斯",
+    "text": "临行前，我送你一匹坐骑小马吧！让你的旅程轻松一些！让我扶你上马吧~",
+    "frame": "frames/ev_09m53s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "158",
+    "source": "work/research/闪光镇/dialogue.tsv:158",
+    "time": "09:54.50",
+    "speaker": "系统提示",
+    "text": "你使用了乡村骑士资格证，并自动装备了坐骑\"小马\"！\\n[i]坐骑使用方法：\\n[i]按 112 在辅助物品栏使用[图标]骑士资格证，获得骑乘坐骑的权限。\\n[i]按 117 在坐骑栏装备坐骑。",
+    "frame": "frames/ev_09m54s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "159",
+    "source": "work/research/闪光镇/dialogue.tsv:159",
+    "time": "09:55.50",
+    "speaker": "系统结算",
+    "text": "您得到了 327 经验值\\n你得到了 15 银币\\n你得到：乡村骑士资格证 (1)\\n你得到：坐骑：小马 (1)",
+    "frame": "frames/ev_09m55s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "160",
+    "source": "work/research/闪光镇/dialogue.tsv:160",
+    "time": "09:57.00",
+    "speaker": "系统结算",
+    "text": "[微笑]恭喜你获得乡村骑士 (1) 权限坐骑资格，剩余 30 天 0 小时！",
+    "frame": "frames/ev_09m57s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "161",
+    "source": "work/research/闪光镇/dialogue.tsv:161",
+    "time": "09:58.00",
+    "speaker": "系统结算",
+    "text": "骑乘坐骑：小马 (1) 需要的最低使用权限为：1\\n当前提供的攻击:20 (20+人物等级6 X 0 + 0)\\n当前提供的速度:1 (1+人物等级6 X 0 + 0)\\n当前提供的生命:200 (200+人物等级6 X 0 + 0)\\n当前提供的法力:3 (3+人物等级6 X 0 + 0)",
+    "frame": "frames/ev_09m58s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "162",
+    "source": "work/research/闪光镇/dialogue.tsv:162",
+    "time": "10:01.00",
+    "speaker": "系统提示",
+    "text": "前往闪光镇右侧，从那里前往闪光平原。去看看闪光平原会发生些什么……\\n\\n任务等级：1\\n本任务共7步，当前做到第7步",
+    "frame": "frames/ev_10m01s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "163",
+    "source": "work/research/闪光镇/dialogue.tsv:163",
+    "time": "10:08.00",
+    "speaker": "系统结算",
+    "text": "恭喜你获得了一小瓶[瓶]微型染发剂，你可以按 112 使用它，能够自由选择染成喜欢的发色，还可以临时提高属性效果哦，次道具能够维持1小段染发时间。\\n[i]神秘商店中的金币道具中可以买到大瓶的染发剂，可以维持更长的时间的染发效果哦。\\n你得到：[瓶]微型染发剂\\n\\n恭喜你获得了一颗一品.攻击宝石小粒，对宠物使用该道具可以将宝石镶嵌到宠物上，宠物的攻击资质和攻击数值会得到提升哦。\\n你得到：[宝石]一品.攻击宝石小粒",
+    "frame": "frames/ev_10m08s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "164",
+    "source": "work/research/闪光镇/dialogue.tsv:164",
+    "time": "10:12.00",
+    "speaker": "系统日志",
+    "text": "你在箱中存了一张双倍经验卡。",
+    "frame": "frames/ev_10m12s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "165",
+    "source": "work/research/闪光镇/dialogue.tsv:165",
+    "time": "10:14.00",
+    "speaker": "系统日志",
+    "text": "你在箱中存了一瓶微型染发剂。",
+    "frame": "frames/ev_10m14s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "166",
+    "source": "work/research/闪光镇/dialogue.tsv:166",
+    "time": "10:31.87",
+    "speaker": "引导员.清青",
+    "text": "哈罗，李白100，什么事情这么急啊？[微笑/害羞]",
+    "frame": "frames/ev_10m31s_87.png",
+    "status": "确认"
+  },
+  {
+    "id": "167",
+    "source": "work/research/闪光镇/dialogue.tsv:167",
+    "time": "10:35.00",
+    "speaker": "李白100",
+    "text": "桃子被机械熊给杀害了，我要去集齐神玉让桃子复活，要是没什么事我先走了。",
+    "frame": "frames/ev_10m35s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "168",
+    "source": "work/research/闪光镇/dialogue.tsv:168",
+    "time": "10:38.00",
+    "speaker": "引导员.清青",
+    "text": "你说的是三块珍贵的\"精灵神玉\"么？！那可是极其稀有的宝物，需要通过很多艰辛的考验，才能得到精灵们的认可获得神玉，你觉得自己能通过这些考验吗？",
+    "frame": "frames/ev_10m38s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "169",
+    "source": "work/research/闪光镇/dialogue.tsv:169",
+    "time": "10:41.00",
+    "speaker": "李白100",
+    "text": "当然！我对桃子有多年深厚的感情，就凭这个，什么困难也挡不住我。",
+    "frame": "frames/ev_10m41s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "170",
+    "source": "work/research/闪光镇/dialogue.tsv:170",
+    "time": "10:46.50",
+    "speaker": "引导员.清青",
+    "text": "呵呵，其实只要你进行了付费玩家认证，你的冒险旅程就变得十分轻松哦，不如到我这来了解一下吧~ 喵~[微笑]",
+    "frame": "frames/ev_10m46s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "171",
+    "source": "work/research/闪光镇/dialogue.tsv:171",
+    "time": "11:08.50",
+    "speaker": "李白100",
+    "text": "闪光平原……以前经常和桃子来玩的地方。",
+    "frame": "frames/ev_11m08s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "172",
+    "source": "work/research/闪光镇/dialogue.tsv:172",
+    "time": "11:11.00",
+    "speaker": "镇长.西斯",
+    "text": "快...快来参加武林大会啊，冠军的奖品可是珍...珍贵的[玉]神玉！机会宝...宝...宝贵啊。",
+    "frame": "frames/ev_11m11s_00.png",
+    "status": "确认"
+  },
+  {
+    "id": "173",
+    "source": "work/research/闪光镇/dialogue.tsv:173",
+    "time": "11:13.50",
+    "speaker": "李白100",
+    "text": "[玉]神玉？！居然成为闪光平原的活动奖品了……向镇长.西斯询问一下的事情吧。",
+    "frame": "frames/ev_11m13s_50.png",
+    "status": "确认"
+  },
+  {
+    "id": "174",
+    "source": "work/research/闪光镇/dialogue.tsv:174",
+    "time": "11:15.93",
+    "speaker": "系统横幅",
+    "text": "剧情动画【第一块神玉】播放完毕。",
+    "frame": "frames/ev_11m15s_93.png",
+    "status": "确认"
+  }
+]

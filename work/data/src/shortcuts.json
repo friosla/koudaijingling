@@ -1,0 +1,27 @@
+[
+  {
+    "id": "91",
+    "source": "work/research/闪光镇/systems.tsv:35",
+    "label": "当前任务"
+  },
+  {
+    "id": "112",
+    "source": "work/research/闪光镇/systems.tsv:12",
+    "label": "工资卡"
+  },
+  {
+    "id": "94",
+    "source": "work/research/闪光镇/systems.tsv:43",
+    "label": "每日活动"
+  },
+  {
+    "id": "33",
+    "source": "work/research/闪光镇/systems.tsv:25",
+    "label": "补血"
+  },
+  {
+    "id": "35",
+    "source": "work/research/闪光镇/systems.tsv:25",
+    "label": "挂机"
+  }
+]

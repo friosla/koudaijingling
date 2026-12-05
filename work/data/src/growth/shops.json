@@ -1,0 +1,10 @@
+[
+  {
+    "id": "warehouse-expansion",
+    "source": "【平衡】本地仓库扩容券银币定价",
+    "name": "仓库",
+    "item": "仓库扩容券",
+    "price": 1000,
+    "currency": "银币"
+  }
+]

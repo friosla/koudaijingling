@@ -1,0 +1,4 @@
+[
+  {"id":"town","source":"synthetic:legacy routing metadata","name":"闪光镇","quest_units":13,"unlock_quest":0,"quest_title":"旅行的起点","forge":true},
+  {"id":"plains","source":"synthetic:legacy routing metadata","name":"闪光平原","quest_units":6,"unlock_quest":13,"quest_title":"海神与混沌","legacy_part":true}
+]

@@ -1,0 +1,105 @@
+[
+  {
+    "id": "convenience",
+    "source": "【平衡】挂机间隔、战斗损耗与快速恢复费率；video:闪光镇 BV1wf4y117fF 生命球作用；BV1oD4y1U7Q5@42:49 补血",
+    "autohunt_seconds": 8,
+    "encounter_scenes": [
+      "wild",
+      "lake",
+      "swamp",
+      "channel"
+    ],
+    "energy": 40,
+    "pet_energy": 40,
+    "skill_energy": 4,
+    "pet_turn_energy": 1,
+    "pet_hurt_factor": 0.5,
+    "healing": {
+      "hp": 0.1,
+      "energy": 1
+    },
+    "orb_capacity": {
+      "一品.生命球": 6000,
+      "二品.生命球": 15000,
+      "三品.生命球": 30000
+    },
+    "bonus_loot": {
+      "财宝.黑玛瑙": 0.35,
+      "【帽子】五品.雀羽头带 ★配方": 0.05,
+      "废报纸": 0.1
+    },
+    "sale_categories": {
+      "treasure": "卖出全部财宝",
+      "recipe": "卖出全部配方",
+      "paper": "卖出全部废报纸",
+      "orb": "卖出用光的生命球"
+    }
+  },
+  {
+    "id": "runes",
+    "source": "video:BV1g64y1c74z；video:BV1454y1y7h4@00:08–00:59",
+    "draw_prices": [
+      300,
+      600,
+      900,
+      1200
+    ],
+    "regular_draw_source": "【平衡】第四次起价格和结果权重",
+    "draw_pool": {
+      "符文(伤害)": 4,
+      "符文(攻击)": 4,
+      "符文充能石": 4,
+      "符文强化石": 3,
+      "高级符文充能石": 1,
+      "符文(火焰)": 1
+    },
+    "free_powder": {
+      "4": 200,
+      "8": 300
+    },
+    "powder_source": "video:BV1oD4y1U7Q5；video:BV15v411B7XG",
+    "socket_items": {
+      "符文(伤害)": "main",
+      "符文(攻击)": "main",
+      "符文(火焰)": "aux"
+    },
+    "double_slot_grades": [
+      "圣品",
+      "绝世"
+    ],
+    "default_value": 100,
+    "charge": {
+      "符文充能石": [
+        101,
+        1000
+      ],
+      "高级符文充能石": [
+        202,
+        2000
+      ]
+    },
+    "damage_factor": 0.012,
+    "attack_factor": 0.02,
+    "level_factor": 0.12,
+    "forge_factor": 0.03,
+    "aux_factor": 0.1,
+    "strengthen_cost": 1,
+    "balance_source": "【平衡】基础值、符文等级、武器锻造与辅助槽倍率；每级耗一枚强化石"
+  },
+  {
+    "id": "forge_extra",
+    "source": "【平衡】+4～+6 锻造费用、概率和属性；video:BV1pi4y1x7KC_p2 装备损坏",
+    "item": "锻造宝石",
+    "cost": 1,
+    "chances": [
+      0.8,
+      0.65,
+      0.5
+    ],
+    "attack_bonus": [
+      6,
+      8,
+      10
+    ]
+  }
+]

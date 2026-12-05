@@ -1,0 +1,20 @@
+[
+  {
+    "id": "mantis",
+    "source": "work/research/闪光镇/systems.tsv:28",
+    "name": "螳螂",
+    "level": 3,
+    "sprite": 116,
+    "hp": 132,
+    "attack": 26,
+    "defense": 12,
+    "skills": [
+      "普攻"
+    ],
+    "xp": 7,
+    "drops": {
+      "宠物诱饵": 1
+    },
+    "stats_source": "【平衡】闪光镇普通玩家曲线，独立于录像角色面板和伤害"
+  }
+]

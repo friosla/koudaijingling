@@ -1,0 +1,10 @@
+[
+  {
+    "id": "plains",
+    "source": "work/research/闪光平原/systems.tsv:53",
+    "pet_power_xp": 2000,
+    "pet_attack_bonus": 15,
+    "encounter_steps": 5,
+    "stats_source": "【平衡】普通玩家独立参数，未使用录像测试号属性或伤害"
+  }
+]

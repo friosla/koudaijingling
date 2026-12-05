@@ -1,0 +1,3 @@
+[
+  {"id":"chapter_routing","source":"synthetic:legacy encounter compatibility","encounters":{"wild":{"steps":3,"pool":["mantis"]},"lake":{"steps":5,"pool":["bee"]},"swamp":{"steps":5,"pool":["fox","mud","mud"]},"channel":{"steps":5,"pool":["manatee"]}},"legacy_achievement_unlock":46}
+]

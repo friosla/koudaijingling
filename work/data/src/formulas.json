@@ -1,0 +1,38 @@
+[
+  {
+    "id": "town",
+    "source": "【平衡】闪光镇普通玩家曲线，独立于录像角色面板和伤害",
+    "variance": 0.12,
+    "critical": 0.06,
+    "multiplier": 1.5,
+    "defense_factor": 0.5,
+    "weapon_factor": 0.35,
+    "skill_factor": 1.35,
+    "pet_attack": 8,
+    "escape": 0.7,
+    "capture": 0.55,
+    "encounter_steps": 3,
+    "upgrade_chance": [
+      1,
+      1,
+      1
+    ],
+    "upgrade_bonus": [
+      6,
+      8,
+      5
+    ],
+    "upgrade_item": "赠品.新手锻造宝石",
+    "upgrade_cost": 1,
+    "upgrade_source": "work/research/闪光镇/systems.tsv:16",
+    "upgrade_third_chance_source": "【平衡】样本仅见成功一次",
+    "rune_bonus": 2,
+    "vip_bonus": 0.1,
+    "mount": {
+      "hp": 200,
+      "attack": 20,
+      "defense": 0
+    },
+    "mount_source": "work/research/闪光镇/systems.tsv:51"
+  }
+]

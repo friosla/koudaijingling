@@ -1,0 +1,193 @@
+[
+  {
+    "id": "208",
+    "source": "work/research/闪光平原/dialogue.tsv:71",
+    "ordinal": 1,
+    "known": true,
+    "dialogue": [
+      1071,
+      1072,
+      1073,
+      1074
+    ],
+    "silver": 200,
+    "xp": 0,
+    "items": {
+      "神秘精灵宝箱": 1
+    }
+  },
+  {
+    "id": "232",
+    "source": "work/research/闪光平原/dialogue.tsv:106",
+    "ordinal": 2,
+    "known": true,
+    "dialogue": [
+      1106,
+      1107,
+      1108,
+      1109
+    ],
+    "silver": 0,
+    "xp": 0,
+    "items": {
+      "一品.攻击宝石碎片": 1,
+      "神秘精灵宝箱": 1
+    }
+  },
+  {
+    "id": "237",
+    "source": "work/research/闪光平原/dialogue.tsv:157",
+    "ordinal": 3,
+    "known": true,
+    "dialogue": [
+      1157,
+      1158,
+      1159
+    ],
+    "silver": 0,
+    "xp": 0,
+    "items": {
+      "一品.生命球": 1,
+      "神秘精灵宝箱": 1
+    }
+  },
+  {
+    "id": "241",
+    "source": "work/research/闪光平原/dialogue.tsv:167",
+    "ordinal": 4,
+    "known": true,
+    "dialogue": [
+      1167,
+      1168,
+      1169,
+      1170
+    ],
+    "silver": 0,
+    "xp": 0,
+    "items": {
+      "赠品.新手锻造宝石": 1
+    }
+  },
+  {
+    "id": "209",
+    "source": "work/research/闪光平原/dialogue.tsv:181",
+    "ordinal": 5,
+    "known": true,
+    "dialogue": [
+      1181,
+      1182,
+      1183
+    ],
+    "silver": 1000,
+    "xp": 0,
+    "items": {
+      "神秘精灵宝箱": 1
+    }
+  },
+  {
+    "id": "249",
+    "source": "work/research/闪光平原/dialogue.tsv:259",
+    "ordinal": 6,
+    "known": true,
+    "dialogue": [
+      1259,
+      1260,
+      1261
+    ],
+    "silver": 0,
+    "xp": 0,
+    "items": {
+      "记忆之笛": 1
+    }
+  },
+  {
+    "id": "256",
+    "source": "work/research/闪光平原/dialogue.tsv:298",
+    "ordinal": 7,
+    "known": true,
+    "dialogue": [
+      1298,
+      1299
+    ],
+    "silver": 0,
+    "xp": 200,
+    "items": {}
+  },
+  {
+    "id": "214",
+    "source": "work/research/闪光平原/dialogue.tsv:313",
+    "ordinal": 8,
+    "known": true,
+    "dialogue": [
+      1313,
+      1314,
+      1315,
+      1316
+    ],
+    "silver": 0,
+    "xp": 0,
+    "items": {
+      "财宝.紫水晶": 20,
+      "财宝.祖母绿": 20
+    }
+  },
+  {
+    "id": "246",
+    "source": "work/research/闪光平原/dialogue.tsv:337",
+    "ordinal": 9,
+    "known": true,
+    "dialogue": [
+      1337,
+      1338,
+      1339,
+      1340
+    ],
+    "silver": 0,
+    "xp": 0,
+    "items": {
+      "一品.攻击宝石碎片": 1
+    }
+  },
+  {
+    "id": "262",
+    "source": "work/research/闪光平原/dialogue.tsv:356",
+    "ordinal": 10,
+    "known": true,
+    "dialogue": [
+      1356,
+      1357
+    ],
+    "silver": 0,
+    "xp": 0,
+    "items": {
+      "精灵球": 4
+    }
+  },
+  {
+    "id": "unknown11",
+    "source": "work/research/闪光平原/H3_待核清单.md:8",
+    "ordinal": 11,
+    "known": false,
+    "dialogue": [],
+    "items": {},
+    "note": "【待核】位置与奖励未录到"
+  },
+  {
+    "id": "unknown12",
+    "source": "work/research/闪光平原/H3_待核清单.md:8",
+    "ordinal": 12,
+    "known": false,
+    "dialogue": [],
+    "items": {},
+    "note": "【待核】位置与奖励未录到"
+  },
+  {
+    "id": "unknown13",
+    "source": "work/research/闪光平原/H3_待核清单.md:8",
+    "ordinal": 13,
+    "known": false,
+    "dialogue": [],
+    "items": {},
+    "note": "【待核】位置与奖励未录到"
+  }
+]

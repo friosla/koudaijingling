@@ -1,0 +1,4 @@
+[
+  {"id":"arena-rookie","source":"synthetic:【平衡】离线 AI","name":"练习对手","level":1,"sprite":53,"hp":55,"attack":9,"defense":2,"xp":0,"drops":{},"skills":["普攻"],"partner":{"name":"练习伙伴","sprite":117,"hp":20,"attack":4,"defense":1,"skills":["普攻"]}},
+  {"id":"arena-veteran","source":"synthetic:【平衡】离线 AI","name":"进阶对手","level":8,"sprite":54,"hp":155,"attack":28,"defense":12,"xp":0,"drops":{},"skills":["普攻","迟滞"],"status_effect":{"kind":"paralysis","chance":0.08,"turns":1},"partner":{"name":"进阶伙伴","sprite":248,"hp":55,"attack":12,"defense":5,"skills":["普攻"]}}
+]

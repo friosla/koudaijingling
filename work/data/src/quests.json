@@ -1,0 +1,359 @@
+[
+  {
+    "id": "0",
+    "source": "work/research/闪光镇/quest_flow.md:10",
+    "scene": "east",
+    "npc": 0,
+    "previous": -1,
+    "dialogue": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "kills": 0,
+    "xp": 0,
+    "silver": 0,
+    "items": {},
+    "events": {
+      "6": [
+        "<a>r storyfx fire"
+      ],
+      "9": [
+        "<a>r storyfx clearfire"
+      ]
+    },
+    "events_source": "【推测】按quest_flow的可见事件顺序重构走位与时长"
+  },
+  {
+    "id": "1",
+    "source": "work/research/闪光镇/quest_flow.md:17",
+    "scene": "east",
+    "npc": 2,
+    "previous": 0,
+    "dialogue": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "kills": 0,
+    "xp": 0,
+    "silver": 0,
+    "items": {},
+    "events": {},
+    "events_source": "【推测】按quest_flow的可见事件顺序重构走位与时长"
+  },
+  {
+    "id": "2",
+    "source": "work/research/闪光镇/quest_flow.md:17",
+    "scene": "market",
+    "npc": 4,
+    "previous": 1,
+    "dialogue": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "kills": 0,
+    "xp": 120,
+    "silver": 20,
+    "items": {},
+    "events": {},
+    "events_source": "【推测】按quest_flow的可见事件顺序重构走位与时长"
+  },
+  {
+    "id": "3",
+    "source": "work/research/闪光镇/quest_flow.md:25",
+    "scene": "market",
+    "npc": 4,
+    "previous": 2,
+    "dialogue": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+    ],
+    "kills": 0,
+    "xp": 160,
+    "silver": 30,
+    "items": {
+      "三品.闪光剑": 1,
+      "一品.闪光金属": 2,
+      "一品.闪光木": 1
+    },
+    "events": {},
+    "events_source": "【推测】按quest_flow的可见事件顺序重构走位与时长"
+  },
+  {
+    "id": "4",
+    "source": "work/research/闪光镇/quest_flow.md:32",
+    "scene": "market",
+    "npc": 5,
+    "previous": 3,
+    "dialogue": [
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "kills": 0,
+    "xp": 85,
+    "silver": 15,
+    "items": {
+      "二品.闪光衬衫": 1,
+      "新手工资卡": 1
+    },
+    "events": {},
+    "events_source": "【推测】按quest_flow的可见事件顺序重构走位与时长"
+  },
+  {
+    "id": "5",
+    "source": "work/research/闪光镇/quest_flow.md:40",
+    "scene": "school",
+    "npc": 0,
+    "previous": 4,
+    "dialogue": [
+      61,
+      62,
+      63,
+      64,
+      65,
+      66
+    ],
+    "kills": 0,
+    "xp": 0,
+    "silver": 0,
+    "items": {},
+    "events": {
+      "65": [
+        "<a>m 1002 444411"
+      ]
+    },
+    "events_source": "【推测】按quest_flow的可见事件顺序重构走位与时长"
+  },
+  {
+    "id": "6",
+    "source": "work/research/闪光镇/quest_flow.md:47",
+    "scene": "school",
+    "npc": 12,
+    "previous": 5,
+    "dialogue": [
+      67,
+      68,
+      69,
+      70,
+      71,
+      72
+    ],
+    "kills": 0,
+    "xp": 0,
+    "silver": 0,
+    "items": {
+      "跳跳猪": 1
+    },
+    "events": {},
+    "events_source": "【推测】按quest_flow的可见事件顺序重构走位与时长"
+  },
+  {
+    "id": "7",
+    "source": "work/research/闪光镇/quest_flow.md:47",
+    "scene": "school",
+    "npc": 12,
+    "previous": 6,
+    "dialogue": [
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101
+    ],
+    "kills": 5,
+    "xp": 410,
+    "silver": 60,
+    "items": {
+      "飞行之羽": 10
+    },
+    "events": {},
+    "events_source": "【推测】按quest_flow的可见事件顺序重构走位与时长"
+  },
+  {
+    "id": "8",
+    "source": "work/research/闪光镇/quest_flow.md:56",
+    "scene": "north",
+    "npc": 0,
+    "previous": 7,
+    "dialogue": [
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113
+    ],
+    "kills": 0,
+    "xp": 0,
+    "silver": 0,
+    "items": {},
+    "events": {},
+    "events_source": "【推测】按quest_flow的可见事件顺序重构走位与时长"
+  },
+  {
+    "id": "9",
+    "source": "work/research/闪光镇/quest_flow.md:63",
+    "scene": "east",
+    "npc": 0,
+    "previous": 8,
+    "dialogue": [
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142
+    ],
+    "kills": 0,
+    "xp": 0,
+    "silver": 0,
+    "items": {},
+    "events": {
+      "129": [
+        "<a>m 1002 4444"
+      ],
+      "130": [
+        "<a>k 8",
+        "<a>z 8 2 0",
+        "<a>r storyfx rubble"
+      ],
+      "131": [
+        "<a>r storyfx bear"
+      ],
+      "135": [
+        "<a>m 1003 4444"
+      ]
+    },
+    "events_source": "【推测】按quest_flow的可见事件顺序重构走位与时长"
+  },
+  {
+    "id": "10",
+    "source": "work/research/闪光镇/quest_flow.md:70",
+    "scene": "mayor",
+    "npc": 25,
+    "previous": 9,
+    "dialogue": [
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162
+    ],
+    "kills": 0,
+    "xp": 327,
+    "silver": 15,
+    "items": {
+      "乡村骑士资格证": 1,
+      "坐骑：小马": 1
+    },
+    "events": {},
+    "events_source": "【推测】按quest_flow的可见事件顺序重构走位与时长"
+  },
+  {
+    "id": "11",
+    "source": "work/research/闪光镇/quest_flow.md:78",
+    "scene": "road",
+    "npc": 0,
+    "previous": 10,
+    "dialogue": [
+      166,
+      167,
+      168,
+      169,
+      170
+    ],
+    "kills": 0,
+    "xp": 0,
+    "silver": 0,
+    "items": {},
+    "events": {},
+    "events_source": "【推测】按quest_flow的可见事件顺序重构走位与时长"
+  },
+  {
+    "id": "12",
+    "source": "work/research/闪光镇/quest_flow.md:78",
+    "scene": "plaza",
+    "npc": 0,
+    "previous": 11,
+    "dialogue": [
+      171,
+      172,
+      173,
+      174
+    ],
+    "kills": 0,
+    "xp": 0,
+    "silver": 0,
+    "items": {},
+    "events": {},
+    "events_source": "【推测】按quest_flow的可见事件顺序重构走位与时长"
+  }
+]
