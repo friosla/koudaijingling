@@ -1,13 +1,13 @@
 # 口袋精灵之英雄大陆
 
-本地试玩版。使用自备的 Java ME 客户端，与本地服务端连接。项目附带闪光镇 9 张地图所需的内联图块。
+本地试玩版。使用指定版本的 Java ME 客户端，与本地服务端连接。项目附带闪光镇 9 张地图所需的内联图块。
 
 ## 准备依赖
 
 - Python 3.12 和 Pillow。
 - 完整的 JDK 17。设置 `JAVA_HOME`，或把 JDK 17 放到 `work/工具/jdk17/`。
 - MicroEmulator 2.0.4，放到 `work/工具/microemulator.jar`。
-- 自备有权使用的原版 `随手口袋.jar`，放到项目根目录。构建脚本检查 SHA-256，要求为 `7dddaaca43354863e7d749d1fde7860fa97a8eb3c236eaa1eda5333c99061f2a`。
+- 从 GitHub Release [下载原版客户端](https://github.com/friosla/koudaijingling/releases/download/client-7dddaaca/suishou-koudai.jar)。下载后把 `suishou-koudai.jar` 改名为 `随手口袋.jar`，放到项目根目录，与 `启动游戏.cmd` 同级。已有原版 JAR 也可直接使用。构建脚本要求 SHA-256 为 `7dddaaca43354863e7d749d1fde7860fa97a8eb3c236eaa1eda5333c99061f2a`。
 
 ## Windows
 
